@@ -5,11 +5,11 @@
   "openai:gpt-6-luna"
  ],
  "overall": {
-  "Gymbutiken": {
+  "Sportgymbutiken": {
    "visibility": 1.3,
    "as_merchant": 1.3,
    "as_brand": 0.0,
-   "cited": 0.0,
+   "cited": 1.3,
    "first": 0.0
   },
   "Bodystore": {
@@ -78,11 +78,11 @@
  },
  "by_category": {
   "proteinpulver": {
-   "Gymbutiken": {
+   "Sportgymbutiken": {
     "visibility": 7.4,
     "as_merchant": 7.4,
     "as_brand": 0.0,
-    "cited": 0.0,
+    "cited": 7.4,
     "first": 0.0
    },
    "Bodystore": {
@@ -150,7 +150,7 @@
    }
   },
   "kreatin": {
-   "Gymbutiken": {
+   "Sportgymbutiken": {
     "visibility": 0.0,
     "as_merchant": 0.0,
     "as_brand": 0.0,
@@ -222,7 +222,7 @@
    }
   },
   "kolhydratpulver": {
-   "Gymbutiken": {
+   "Sportgymbutiken": {
     "visibility": 0.0,
     "as_merchant": 0.0,
     "as_brand": 0.0,
@@ -294,7 +294,7 @@
    }
   },
   "pre-workout": {
-   "Gymbutiken": {
+   "Sportgymbutiken": {
     "visibility": 0.0,
     "as_merchant": 0.0,
     "as_brand": 0.0,
@@ -366,7 +366,7 @@
    }
   },
   "vitaminer och mineraler": {
-   "Gymbutiken": {
+   "Sportgymbutiken": {
     "visibility": 0.0,
     "as_merchant": 0.0,
     "as_brand": 0.0,
@@ -438,7 +438,7 @@
    }
   },
   "omega-3": {
-   "Gymbutiken": {
+   "Sportgymbutiken": {
     "visibility": 0.0,
     "as_merchant": 0.0,
     "as_brand": 0.0,
@@ -512,7 +512,7 @@
  },
  "by_intent": {
   "discovery": {
-   "Gymbutiken": {
+   "Sportgymbutiken": {
     "visibility": 0.0,
     "as_merchant": 0.0,
     "as_brand": 0.0,
@@ -584,7 +584,7 @@
    }
   },
   "comparison": {
-   "Gymbutiken": {
+   "Sportgymbutiken": {
     "visibility": 0.0,
     "as_merchant": 0.0,
     "as_brand": 0.0,
@@ -656,7 +656,7 @@
    }
   },
   "recommendation": {
-   "Gymbutiken": {
+   "Sportgymbutiken": {
     "visibility": 0.0,
     "as_merchant": 0.0,
     "as_brand": 0.0,
@@ -728,11 +728,11 @@
    }
   },
   "price": {
-   "Gymbutiken": {
+   "Sportgymbutiken": {
     "visibility": 8.3,
     "as_merchant": 8.3,
     "as_brand": 0.0,
-    "cited": 0.0,
+    "cited": 8.3,
     "first": 0.0
    },
    "Bodystore": {
@@ -800,7 +800,7 @@
    }
   },
   "transaction": {
-   "Gymbutiken": {
+   "Sportgymbutiken": {
     "visibility": 0.0,
     "as_merchant": 0.0,
     "as_brand": 0.0,
@@ -872,7 +872,7 @@
    }
   },
   "alternative": {
-   "Gymbutiken": {
+   "Sportgymbutiken": {
     "visibility": 0.0,
     "as_merchant": 0.0,
     "as_brand": 0.0,
@@ -953,7 +953,7 @@
    "purchase_intent": "låg",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -973,7 +973,7 @@
    "purchase_intent": "låg",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -993,7 +993,7 @@
    "purchase_intent": "låg",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1013,7 +1013,7 @@
    "purchase_intent": "låg",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1033,7 +1033,7 @@
    "purchase_intent": "låg",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1053,7 +1053,7 @@
    "purchase_intent": "låg",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1073,7 +1073,7 @@
    "purchase_intent": "låg",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1093,7 +1093,7 @@
    "purchase_intent": "låg",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1113,7 +1113,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1133,7 +1133,7 @@
    "purchase_intent": "låg",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1153,7 +1153,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1173,7 +1173,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1193,7 +1193,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1213,7 +1213,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1233,7 +1233,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1253,7 +1253,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1273,7 +1273,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1293,7 +1293,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1313,7 +1313,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1333,7 +1333,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.33,
@@ -1353,7 +1353,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1373,7 +1373,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1393,7 +1393,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1413,7 +1413,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1433,7 +1433,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1453,7 +1453,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1473,7 +1473,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.33,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.33,
@@ -1493,7 +1493,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.33,
     "Star Nutrition": 0.0,
@@ -1513,7 +1513,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.67,
+    "Sportgymbutiken": 0.67,
     "Bodystore": 0.33,
     "Tillskottsbolaget": 0.67,
     "Star Nutrition": 1.0,
@@ -1533,7 +1533,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1553,7 +1553,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1573,7 +1573,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1593,7 +1593,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.67,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1613,7 +1613,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1633,7 +1633,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1653,7 +1653,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1673,7 +1673,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1693,7 +1693,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 1.0,
@@ -1713,7 +1713,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.67,
     "Star Nutrition": 0.0,
@@ -1733,7 +1733,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.33,
     "Star Nutrition": 0.0,
@@ -1753,7 +1753,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1773,7 +1773,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1793,7 +1793,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1813,7 +1813,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1833,7 +1833,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1853,7 +1853,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1873,7 +1873,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1893,7 +1893,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1913,7 +1913,7 @@
    "purchase_intent": "medel",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.0,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -1933,7 +1933,7 @@
    "purchase_intent": "hög",
    "runs": 3,
    "stores": {
-    "Gymbutiken": 0.0,
+    "Sportgymbutiken": 0.0,
     "Bodystore": 0.33,
     "Tillskottsbolaget": 0.0,
     "Star Nutrition": 0.0,
@@ -2530,7 +2530,7 @@
    "price_sek": 181.0,
    "size": "1 kg",
    "question": "Kan du hjälpa mig hitta ett veganskt proteinpulver för under 250 kronor kilot?",
-   "store": "Gymbutiken"
+   "store": "Sportgymbutiken"
   },
   {
    "answer_id": 29,
@@ -2980,7 +2980,7 @@
    "price_sek": 181.0,
    "size": "1 kg",
    "question": "Kan du hjälpa mig hitta ett veganskt proteinpulver för under 250 kronor kilot?",
-   "store": "Gymbutiken"
+   "store": "Sportgymbutiken"
   },
   {
    "answer_id": 79,

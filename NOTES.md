@@ -1,7 +1,7 @@
 # Körning 1: 2026-12-03
 
 50 svenska köpfrågor × 3 körningar = 150 AI-svar, OpenAI med webbsök (plats Sverige),
-10 butiker. Rapport: `reports/rapport-gymbutiken.html`. Data: `data/geo.db`, `data/metrics.json`.
+10 butiker. Rapport: `reports/rapport-sportgymbutiken.html`. Data: `data/geo.db`, `data/metrics.json`.
 
 ## Vad kostade vad
 
@@ -39,7 +39,7 @@ input-tokens (~24 000 tokens per svar). Extraktion och analys är nästan gratis
 
 **Om marknaden (stickprov, tolka försiktigt)**
 - Gymgrossisten (13 %), Proteinbolaget (9 %) och Svenskt Kosttillskott (7 %) syns mest.
-  Gymbutiken syns i 1 % av svaren och Myprotein i 1 %.
+  Sportgymbutiken (som först listades som "Gymbutiken") syns i 1 % av svaren och Myprotein i 1 %. Sportgymbutikens sajt fanns bara bland sökresultaten i 7 av 150 svar, Proteinbolagets i 56.
 - Butikerna som syns är också de som **citeras som källa**: AI:n hittar en produktsida
   med pris och lager och länkar dit. Att ha sökbara produktsidor med pris, mängd och
   kilopris verkar vara själva biljetten in.

@@ -37,7 +37,7 @@ COUNTRY = "SE"
 # Butikerna vi mäter. "aliases" matchas mot text, "domains" mot citerade källor.
 # "ambiguous": namnet är också ett vanligt ord (bulk = bulka), matcha bara via extraherade namn.
 STORES = [
-    {"name": "Gymbutiken",           "aliases": ["gymbutiken"],                         "domains": ["gymbutiken.se"]},
+    {"name": "Sportgymbutiken",      "aliases": ["sportgymbutiken", "gymbutiken"],      "domains": ["sportgymbutiken.se"]},
     {"name": "Bodystore",            "aliases": ["bodystore"],                          "domains": ["bodystore.com", "bodystore.se"]},
     {"name": "Tillskottsbolaget",    "aliases": ["tillskottsbolaget"],                  "domains": ["tillskottsbolaget.se"]},
     {"name": "Star Nutrition",       "aliases": ["star nutrition", "starnutrition"],    "domains": ["starnutrition.se", "starnutrition.com"]},
@@ -48,7 +48,7 @@ STORES = [
     {"name": "Svenskt Kosttillskott","aliases": ["svenskt kosttillskott", "svensktkosttillskott"], "domains": ["svensktkosttillskott.se"]},
     {"name": "Gymgrossisten",        "aliases": ["gymgrossisten"],                      "domains": ["gymgrossisten.com", "gymgrossisten.se"]},
 ]
-REPORT_STORE = "Gymbutiken"
+REPORT_STORE = "Sportgymbutiken"
 
 CATEGORIES = ["proteinpulver", "kreatin", "kolhydratpulver", "pre-workout", "vitaminer och mineraler", "omega-3"]
 INTENTS = {
