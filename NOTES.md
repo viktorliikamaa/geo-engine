@@ -1,0 +1,58 @@
+# Körning 1: 2026-12-03
+
+50 svenska köpfrågor × 3 körningar = 150 AI-svar, OpenAI med webbsök (plats Sverige),
+10 butiker. Rapport: `reports/rapport-gymbutiken.html`. Data: `data/geo.db`, `data/metrics.json`.
+
+## Vad kostade vad
+
+| Steg | Modell | Anrop | Kostnad |
+|---|---|---:|---:|
+| 1. Frågor (planering) | gpt-6.1-sol | 1 | 0,04 USD |
+| 2. Observation (den mätta AI:n) | gpt-6-luna + webbsök | 150 (397 sökningar) | 4,16 USD |
+| 2. Avbrutet försök | gpt-6.1-terra + webbsök | 29 | 0,89 USD |
+| 3. Extraktion (arbetare) | gpt-6-luna | 152 | 0,02 USD |
+| 4. Klassning av källor | gpt-6-luna | 2 | 0,001 USD |
+| 5. Rapportens slutsatser (granskning) | gpt-6.1-sol | 2 | 0,02 USD |
+| **Totalt** | | | **≈ 5,13 USD** (tak 8 USD) |
+
+Utan det avbrutna terra-försöket kostar en full audit av 150 svar ≈ **4,2 USD**.
+Nästan allt (≈ 97 %) är webbsöket: 10 USD per 1000 sökningar plus sökresultaten som
+input-tokens (~24 000 tokens per svar). Extraktion och analys är nästan gratis.
+
+## Vad vi lärde oss
+
+**Om metoden**
+- **Bruset är stort.** När en butik syntes i ett svar på en fråga syntes den i bara 1 av 3
+  körningar i 22 fall, 2 av 3 i 10 fall och 3 av 3 i 10 fall. Ett enda test per fråga
+  hade gett en ganska slumpmässig bild. Andel av svar över flera körningar är rätt mått.
+- **Köpintentionen styr allt.** Upptäckts- och jämförelsefrågor ger nästan bara
+  Livsmedelsverket, NIH och forskning som källor, och nästan inga butiker. Pris- och
+  köpfrågor är där butikerna tävlar. Framtida frågeset bör väga tyngre åt dem.
+- **Kontrollskriptet funkade som tänkt:** frågesteget godkändes på första varvet, och
+  loopen kunde avbrytas och startas om utan att göra om färdiga svar.
+- **Modellen vi mäter spelar roll och kostar.** gpt-6.1-terra (förstavalet) har bara
+  50 webbsöksanrop per dygn och 10 000 tokens/minut på kontots nuvarande nivå, så vi
+  bytte till gpt-6-luna. Luna är en liten modell; svaren är bra men kan skilja sig från
+  ChatGPT-appen. När kontots nivå höjs bör vi köra om med en större modell och jämföra.
+- **API ≠ ChatGPT-appen.** Appen har shoppingkort, minne och personalisering som API:et
+  saknar. Det vi mäter är "vad en AI med webbsök hittar och säger", inte exakt appens vy.
+
+**Om marknaden (stickprov, tolka försiktigt)**
+- Gymgrossisten (13 %), Proteinbolaget (9 %) och Svenskt Kosttillskott (7 %) syns mest.
+  Gymbutiken syns i 1 % av svaren och Myprotein i 1 %.
+- Butikerna som syns är också de som **citeras som källa**: AI:n hittar en produktsida
+  med pris och lager och länkar dit. Att ha sökbara produktsidor med pris, mängd och
+  kilopris verkar vara själva biljetten in.
+- Vitaminer och omega-3 domineras av **apotek** (Apohem, Apotea, Apotek Hjärtat), inte
+  av sportbutikerna. Apotea borde vara med i konkurrentlistan för de kategorierna.
+- Prisjämförelse (Prisgrisen 7 %) och testsajter (Suppskollen, Sveriges Fitness) dyker
+  upp som källor: det är dit "Source Authority"-arbetet bör riktas.
+- Många butiker som inte fanns i listan nämns: MM Sports, Bodylab, Sportkost, XXL,
+  Hälsokraft. Nästa körning bör upptäcka butiker automatiskt i stället för att lista dem.
+
+## Nästa steg
+
+1. Lägg till Perplexity (nyckel + `api.perplexity.ai` i nätverkslistan) och jämför motorerna.
+2. Kör om med en större OpenAI-modell när rate limit tillåter.
+3. Dubbla antalet pris- och köpfrågor, och upptäck butiker automatiskt.
+4. Spara mätningen veckovis för att se trender (det är där vallgraven byggs).

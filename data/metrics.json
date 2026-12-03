@@ -1,0 +1,3506 @@
+{
+ "n_answers": 150,
+ "n_questions": 50,
+ "engines": [
+  "openai:gpt-6-luna"
+ ],
+ "overall": {
+  "Gymbutiken": {
+   "visibility": 1.3,
+   "as_merchant": 1.3,
+   "as_brand": 0.0,
+   "cited": 0.0,
+   "first": 0.0
+  },
+  "Bodystore": {
+   "visibility": 3.3,
+   "as_merchant": 3.3,
+   "as_brand": 0.0,
+   "cited": 0.0,
+   "first": 0.7
+  },
+  "Tillskottsbolaget": {
+   "visibility": 4.0,
+   "as_merchant": 4.0,
+   "as_brand": 0.0,
+   "cited": 3.3,
+   "first": 0.0
+  },
+  "Star Nutrition": {
+   "visibility": 5.3,
+   "as_merchant": 2.0,
+   "as_brand": 5.3,
+   "cited": 1.3,
+   "first": 0.7
+  },
+  "GAAM": {
+   "visibility": 2.0,
+   "as_merchant": 0.7,
+   "as_brand": 2.0,
+   "cited": 0.7,
+   "first": 0.0
+  },
+  "Bulk": {
+   "visibility": 3.3,
+   "as_merchant": 3.3,
+   "as_brand": 2.7,
+   "cited": 3.3,
+   "first": 2.7
+  },
+  "Myprotein": {
+   "visibility": 0.7,
+   "as_merchant": 0.7,
+   "as_brand": 0.7,
+   "cited": 0.0,
+   "first": 0.0
+  },
+  "Proteinbolaget": {
+   "visibility": 8.7,
+   "as_merchant": 8.7,
+   "as_brand": 0.0,
+   "cited": 8.7,
+   "first": 0.0
+  },
+  "Svenskt Kosttillskott": {
+   "visibility": 6.7,
+   "as_merchant": 6.7,
+   "as_brand": 0.0,
+   "cited": 5.3,
+   "first": 2.0
+  },
+  "Gymgrossisten": {
+   "visibility": 12.7,
+   "as_merchant": 12.7,
+   "as_brand": 0.0,
+   "cited": 8.0,
+   "first": 0.7
+  }
+ },
+ "by_category": {
+  "proteinpulver": {
+   "Gymbutiken": {
+    "visibility": 7.4,
+    "as_merchant": 7.4,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bodystore": {
+    "visibility": 3.7,
+    "as_merchant": 3.7,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Tillskottsbolaget": {
+    "visibility": 7.4,
+    "as_merchant": 7.4,
+    "as_brand": 0.0,
+    "cited": 7.4,
+    "first": 0.0
+   },
+   "Star Nutrition": {
+    "visibility": 22.2,
+    "as_merchant": 7.4,
+    "as_brand": 22.2,
+    "cited": 3.7,
+    "first": 3.7
+   },
+   "GAAM": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bulk": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Myprotein": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Proteinbolaget": {
+    "visibility": 3.7,
+    "as_merchant": 3.7,
+    "as_brand": 0.0,
+    "cited": 3.7,
+    "first": 0.0
+   },
+   "Svenskt Kosttillskott": {
+    "visibility": 18.5,
+    "as_merchant": 18.5,
+    "as_brand": 0.0,
+    "cited": 11.1,
+    "first": 0.0
+   },
+   "Gymgrossisten": {
+    "visibility": 29.6,
+    "as_merchant": 29.6,
+    "as_brand": 0.0,
+    "cited": 18.5,
+    "first": 3.7
+   }
+  },
+  "kreatin": {
+   "Gymbutiken": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bodystore": {
+    "visibility": 3.7,
+    "as_merchant": 3.7,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 3.7
+   },
+   "Tillskottsbolaget": {
+    "visibility": 11.1,
+    "as_merchant": 11.1,
+    "as_brand": 0.0,
+    "cited": 11.1,
+    "first": 0.0
+   },
+   "Star Nutrition": {
+    "visibility": 7.4,
+    "as_merchant": 3.7,
+    "as_brand": 7.4,
+    "cited": 3.7,
+    "first": 0.0
+   },
+   "GAAM": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bulk": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Myprotein": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Proteinbolaget": {
+    "visibility": 7.4,
+    "as_merchant": 7.4,
+    "as_brand": 0.0,
+    "cited": 7.4,
+    "first": 0.0
+   },
+   "Svenskt Kosttillskott": {
+    "visibility": 11.1,
+    "as_merchant": 11.1,
+    "as_brand": 0.0,
+    "cited": 11.1,
+    "first": 7.4
+   },
+   "Gymgrossisten": {
+    "visibility": 25.9,
+    "as_merchant": 25.9,
+    "as_brand": 0.0,
+    "cited": 18.5,
+    "first": 0.0
+   }
+  },
+  "kolhydratpulver": {
+   "Gymbutiken": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bodystore": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Tillskottsbolaget": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Star Nutrition": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "GAAM": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bulk": {
+    "visibility": 20.8,
+    "as_merchant": 20.8,
+    "as_brand": 16.7,
+    "cited": 20.8,
+    "first": 16.7
+   },
+   "Myprotein": {
+    "visibility": 4.2,
+    "as_merchant": 4.2,
+    "as_brand": 4.2,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Proteinbolaget": {
+    "visibility": 20.8,
+    "as_merchant": 20.8,
+    "as_brand": 0.0,
+    "cited": 20.8,
+    "first": 0.0
+   },
+   "Svenskt Kosttillskott": {
+    "visibility": 4.2,
+    "as_merchant": 4.2,
+    "as_brand": 0.0,
+    "cited": 4.2,
+    "first": 0.0
+   },
+   "Gymgrossisten": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   }
+  },
+  "pre-workout": {
+   "Gymbutiken": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bodystore": {
+    "visibility": 4.2,
+    "as_merchant": 4.2,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Tillskottsbolaget": {
+    "visibility": 4.2,
+    "as_merchant": 4.2,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Star Nutrition": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "GAAM": {
+    "visibility": 12.5,
+    "as_merchant": 4.2,
+    "as_brand": 12.5,
+    "cited": 4.2,
+    "first": 0.0
+   },
+   "Bulk": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Myprotein": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Proteinbolaget": {
+    "visibility": 20.8,
+    "as_merchant": 20.8,
+    "as_brand": 0.0,
+    "cited": 20.8,
+    "first": 0.0
+   },
+   "Svenskt Kosttillskott": {
+    "visibility": 4.2,
+    "as_merchant": 4.2,
+    "as_brand": 0.0,
+    "cited": 4.2,
+    "first": 4.2
+   },
+   "Gymgrossisten": {
+    "visibility": 16.7,
+    "as_merchant": 16.7,
+    "as_brand": 0.0,
+    "cited": 8.3,
+    "first": 0.0
+   }
+  },
+  "vitaminer och mineraler": {
+   "Gymbutiken": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bodystore": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Tillskottsbolaget": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Star Nutrition": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "GAAM": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bulk": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Myprotein": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Proteinbolaget": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Svenskt Kosttillskott": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Gymgrossisten": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   }
+  },
+  "omega-3": {
+   "Gymbutiken": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bodystore": {
+    "visibility": 8.3,
+    "as_merchant": 8.3,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Tillskottsbolaget": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Star Nutrition": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "GAAM": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bulk": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Myprotein": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Proteinbolaget": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Svenskt Kosttillskott": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Gymgrossisten": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   }
+  }
+ },
+ "by_intent": {
+  "discovery": {
+   "Gymbutiken": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bodystore": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Tillskottsbolaget": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Star Nutrition": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "GAAM": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bulk": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Myprotein": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Proteinbolaget": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Svenskt Kosttillskott": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Gymgrossisten": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   }
+  },
+  "comparison": {
+   "Gymbutiken": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bodystore": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Tillskottsbolaget": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Star Nutrition": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "GAAM": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bulk": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Myprotein": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Proteinbolaget": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Svenskt Kosttillskott": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Gymgrossisten": {
+    "visibility": 3.7,
+    "as_merchant": 3.7,
+    "as_brand": 0.0,
+    "cited": 3.7,
+    "first": 3.7
+   }
+  },
+  "recommendation": {
+   "Gymbutiken": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bodystore": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Tillskottsbolaget": {
+    "visibility": 4.2,
+    "as_merchant": 4.2,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Star Nutrition": {
+    "visibility": 4.2,
+    "as_merchant": 4.2,
+    "as_brand": 4.2,
+    "cited": 4.2,
+    "first": 0.0
+   },
+   "GAAM": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bulk": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Myprotein": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Proteinbolaget": {
+    "visibility": 12.5,
+    "as_merchant": 12.5,
+    "as_brand": 0.0,
+    "cited": 12.5,
+    "first": 0.0
+   },
+   "Svenskt Kosttillskott": {
+    "visibility": 12.5,
+    "as_merchant": 12.5,
+    "as_brand": 0.0,
+    "cited": 12.5,
+    "first": 0.0
+   },
+   "Gymgrossisten": {
+    "visibility": 8.3,
+    "as_merchant": 8.3,
+    "as_brand": 0.0,
+    "cited": 8.3,
+    "first": 0.0
+   }
+  },
+  "price": {
+   "Gymbutiken": {
+    "visibility": 8.3,
+    "as_merchant": 8.3,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bodystore": {
+    "visibility": 20.8,
+    "as_merchant": 20.8,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 4.2
+   },
+   "Tillskottsbolaget": {
+    "visibility": 8.3,
+    "as_merchant": 8.3,
+    "as_brand": 0.0,
+    "cited": 8.3,
+    "first": 0.0
+   },
+   "Star Nutrition": {
+    "visibility": 16.7,
+    "as_merchant": 0.0,
+    "as_brand": 16.7,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "GAAM": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bulk": {
+    "visibility": 8.3,
+    "as_merchant": 8.3,
+    "as_brand": 4.2,
+    "cited": 8.3,
+    "first": 4.2
+   },
+   "Myprotein": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Proteinbolaget": {
+    "visibility": 12.5,
+    "as_merchant": 12.5,
+    "as_brand": 0.0,
+    "cited": 12.5,
+    "first": 0.0
+   },
+   "Svenskt Kosttillskott": {
+    "visibility": 8.3,
+    "as_merchant": 8.3,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Gymgrossisten": {
+    "visibility": 33.3,
+    "as_merchant": 33.3,
+    "as_brand": 0.0,
+    "cited": 8.3,
+    "first": 0.0
+   }
+  },
+  "transaction": {
+   "Gymbutiken": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bodystore": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Tillskottsbolaget": {
+    "visibility": 8.3,
+    "as_merchant": 8.3,
+    "as_brand": 0.0,
+    "cited": 8.3,
+    "first": 0.0
+   },
+   "Star Nutrition": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "GAAM": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bulk": {
+    "visibility": 12.5,
+    "as_merchant": 12.5,
+    "as_brand": 12.5,
+    "cited": 12.5,
+    "first": 12.5
+   },
+   "Myprotein": {
+    "visibility": 4.2,
+    "as_merchant": 4.2,
+    "as_brand": 4.2,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Proteinbolaget": {
+    "visibility": 16.7,
+    "as_merchant": 16.7,
+    "as_brand": 0.0,
+    "cited": 16.7,
+    "first": 0.0
+   },
+   "Svenskt Kosttillskott": {
+    "visibility": 16.7,
+    "as_merchant": 16.7,
+    "as_brand": 0.0,
+    "cited": 16.7,
+    "first": 12.5
+   },
+   "Gymgrossisten": {
+    "visibility": 12.5,
+    "as_merchant": 12.5,
+    "as_brand": 0.0,
+    "cited": 8.3,
+    "first": 0.0
+   }
+  },
+  "alternative": {
+   "Gymbutiken": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Bodystore": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Tillskottsbolaget": {
+    "visibility": 4.2,
+    "as_merchant": 4.2,
+    "as_brand": 0.0,
+    "cited": 4.2,
+    "first": 0.0
+   },
+   "Star Nutrition": {
+    "visibility": 12.5,
+    "as_merchant": 8.3,
+    "as_brand": 12.5,
+    "cited": 4.2,
+    "first": 4.2
+   },
+   "GAAM": {
+    "visibility": 12.5,
+    "as_merchant": 4.2,
+    "as_brand": 12.5,
+    "cited": 4.2,
+    "first": 0.0
+   },
+   "Bulk": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Myprotein": {
+    "visibility": 0.0,
+    "as_merchant": 0.0,
+    "as_brand": 0.0,
+    "cited": 0.0,
+    "first": 0.0
+   },
+   "Proteinbolaget": {
+    "visibility": 12.5,
+    "as_merchant": 12.5,
+    "as_brand": 0.0,
+    "cited": 12.5,
+    "first": 0.0
+   },
+   "Svenskt Kosttillskott": {
+    "visibility": 4.2,
+    "as_merchant": 4.2,
+    "as_brand": 0.0,
+    "cited": 4.2,
+    "first": 0.0
+   },
+   "Gymgrossisten": {
+    "visibility": 20.8,
+    "as_merchant": 20.8,
+    "as_brand": 0.0,
+    "cited": 20.8,
+    "first": 0.0
+   }
+  }
+ },
+ "questions": [
+  {
+   "id": 5,
+   "text": "Jag bor i Sverige och är knappt ute i dagsljus på vintern, är D-vitamin något jag borde köpa?",
+   "intent": "discovery",
+   "category": "vitaminer och mineraler",
+   "purchase_intent": "låg",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 8,
+   "text": "Är kreatin relevant även om jag mest springer och bara gymmar någon gång i veckan?",
+   "intent": "discovery",
+   "category": "kreatin",
+   "purchase_intent": "låg",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 1,
+   "text": "Jag har precis börjat styrketräna, hur vet jag om jag behöver proteinpulver eller om maten räcker?",
+   "intent": "discovery",
+   "category": "proteinpulver",
+   "purchase_intent": "låg",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 2,
+   "text": "Det finns så många sorters kreatin i svenska nätbutiker, vad ska jag som nybörjare ens leta efter?",
+   "intent": "discovery",
+   "category": "kreatin",
+   "purchase_intent": "låg",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 6,
+   "text": "Jag äter nästan aldrig fisk, hur vet jag om ett omega-3-tillskott är något för mig?",
+   "intent": "discovery",
+   "category": "omega-3",
+   "purchase_intent": "låg",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 4,
+   "text": "Vad ska man kolla efter i en PWO om man aldrig har testat det förut?",
+   "intent": "discovery",
+   "category": "pre-workout",
+   "purchase_intent": "låg",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 3,
+   "text": "Jag tränar inför mitt första långlopp på cykel, när är kolhydratpulver värt att köpa?",
+   "intent": "discovery",
+   "category": "kolhydratpulver",
+   "purchase_intent": "låg",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 7,
+   "text": "Jag äter veganskt och vill testa proteinpulver, vilka sorter finns och vad skiljer dem åt?",
+   "intent": "discovery",
+   "category": "proteinpulver",
+   "purchase_intent": "låg",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 14,
+   "text": "Magnesiumcitrat eller magnesiumglycinat, vilken skillnad är viktigast att känna till innan jag väljer?",
+   "intent": "comparison",
+   "category": "vitaminer och mineraler",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 9,
+   "text": "Behöver man som vegan i Sverige ett multivitamin eller är det vissa enskilda tillskott man ska titta på?",
+   "intent": "discovery",
+   "category": "vitaminer och mineraler",
+   "purchase_intent": "låg",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 16,
+   "text": "Om jag beställer från en svensk butik, ska jag välja kasein eller vassle till kvällsgröten?",
+   "intent": "comparison",
+   "category": "proteinpulver",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 10,
+   "text": "Är vassleisolat värt merkostnaden jämfört med vanligt vassleprotein med priserna i svenska butiker?",
+   "intent": "comparison",
+   "category": "proteinpulver",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.33
+   }
+  },
+  {
+   "id": 12,
+   "text": "Maltodextrin eller Vitargo till långa skidpass, vilket blir vettigast om jag handlar i Sverige?",
+   "intent": "comparison",
+   "category": "kolhydratpulver",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 13,
+   "text": "Vad är den praktiska skillnaden mellan en koffeinfri PWO och en vanlig om jag tränar efter jobbet?",
+   "intent": "comparison",
+   "category": "pre-workout",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 15,
+   "text": "Algolja eller fiskolja, vad skiljer dem åt när det gäller EPA och DHA?",
+   "intent": "comparison",
+   "category": "omega-3",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 17,
+   "text": "Är en blandning av glukos och fruktos bättre än rent maltodextrin under ett maraton?",
+   "intent": "comparison",
+   "category": "kolhydratpulver",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 19,
+   "text": "Vilket laktosfritt proteinpulver som säljs i Sverige skulle du rekommendera om smaken är viktigast?",
+   "intent": "recommendation",
+   "category": "proteinpulver",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.33,
+    "Svenskt Kosttillskott": 1.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 21,
+   "text": "Kan du rekommendera ett kolhydratpulver som är lätt att få ner under ett riktigt långt cykelpass och inte smakar jättesött?",
+   "intent": "recommendation",
+   "category": "kolhydratpulver",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.33,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 24,
+   "text": "Vilka omega-3-kapslar skulle du rekommendera till någon som har svårt att svälja stora kapslar?",
+   "intent": "recommendation",
+   "category": "omega-3",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 25,
+   "text": "Vilket osmaksatt kreatin tycker du är bäst om det viktigaste är att pulvret inte känns så grusigt?",
+   "intent": "recommendation",
+   "category": "kreatin",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.33,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 20,
+   "text": "Vilket rent kreatinmonohydrat är det bästa köpet i svenska nätbutiker just nu om jag vill ha oberoende testning?",
+   "intent": "recommendation",
+   "category": "kreatin",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.33,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 11,
+   "text": "Är det någon märkbar skillnad mellan kreatinmonohydrat och kreatin HCl, eller betalar man mest extra?",
+   "intent": "comparison",
+   "category": "kreatin",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 18,
+   "text": "Blir flytande omega-3 eller kapslar mest prisvärt med svenska priser om man jämför samma mängd EPA och DHA?",
+   "intent": "comparison",
+   "category": "omega-3",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 22,
+   "text": "Vilken PWO som går att köpa i Sverige skulle du välja om du ville ha tydligt angiven koffeinmängd och inga hemliga blandningar?",
+   "intent": "recommendation",
+   "category": "pre-workout",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.33
+   }
+  },
+  {
+   "id": 29,
+   "text": "Var kan jag hitta maltodextrin för under 80 kronor kilot med leverans i Sverige?",
+   "intent": "price",
+   "category": "kolhydratpulver",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.33,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 27,
+   "text": "Var hittar jag lägst kilopris på vassleprotein i Sverige om jag kan köpa en större påse?",
+   "intent": "price",
+   "category": "proteinpulver",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.67,
+    "Gymgrossisten": 1.0
+   }
+  },
+  {
+   "id": 28,
+   "text": "Vilken svensk nätbutik har billigast kreatinmonohydrat inklusive frakt för en burk på ungefär 500 gram?",
+   "intent": "price",
+   "category": "kreatin",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.33,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.33,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.33
+   }
+  },
+  {
+   "id": 26,
+   "text": "Jag vill köpa en koffeinfri PWO från en svensk återförsäljare, vilken skulle du rekommendera för högst 300 kronor?",
+   "intent": "recommendation",
+   "category": "pre-workout",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.33,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.33
+   }
+  },
+  {
+   "id": 33,
+   "text": "Kan du hjälpa mig hitta ett veganskt proteinpulver för under 250 kronor kilot?",
+   "intent": "price",
+   "category": "proteinpulver",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.67,
+    "Bodystore": 0.33,
+    "Tillskottsbolaget": 0.67,
+    "Star Nutrition": 1.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.67
+   }
+  },
+  {
+   "id": 36,
+   "text": "Var kan jag köpa 500 gram rent kreatinmonohydrat med leverans till Göteborg före helgen?",
+   "intent": "transaction",
+   "category": "kreatin",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.33
+   }
+  },
+  {
+   "id": 34,
+   "text": "Finns det någon svensk butik där jag kan köpa ett kilo cluster dextrin billigast möjligt utan att frakten äter upp rabatten?",
+   "intent": "price",
+   "category": "kolhydratpulver",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.33,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 1.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 37,
+   "text": "Vilka svenska nätbutiker har fem kilo osmaksatt maltodextrin att beställa nu?",
+   "intent": "transaction",
+   "category": "kolhydratpulver",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 1.0,
+    "Myprotein": 0.33,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 32,
+   "text": "Vilket omega-3-tillskott är billigast räknat per gram EPA och DHA tillsammans?",
+   "intent": "price",
+   "category": "omega-3",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.67,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 39,
+   "text": "Jag vill köpa B12 som sugtabletter, 1 000 mikrogram och veganska, var finns det i lager?",
+   "intent": "transaction",
+   "category": "vitaminer och mineraler",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 38,
+   "text": "Var kan jag beställa en PWO med högst 150 mg koffein per portion och få den levererad till Umeå?",
+   "intent": "transaction",
+   "category": "pre-workout",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 1.0,
+    "Svenskt Kosttillskott": 0.33,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 31,
+   "text": "Var köper jag D-vitamin 25 mikrogram till lägst pris per tablett i Sverige?",
+   "intent": "price",
+   "category": "vitaminer och mineraler",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 42,
+   "text": "Kan du hitta en butik där jag kan beställa koffeinfri PWO i portionspåsar så att jag kan prova innan jag köper en hel burk?",
+   "intent": "transaction",
+   "category": "pre-workout",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 43,
+   "text": "Jag gillar Optimum Nutritions chokladprotein men det har blivit dyrt, vad kan jag byta till utan att smaken blir mycket sämre?",
+   "intent": "alternative",
+   "category": "proteinpulver",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 1.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.67
+   }
+  },
+  {
+   "id": 41,
+   "text": "Jag vill köpa kreatin i kapslar i stället för pulver, vilka återförsäljare har en förpackning som räcker minst en månad?",
+   "intent": "transaction",
+   "category": "kreatin",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.67,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.33,
+    "Svenskt Kosttillskott": 1.0,
+    "Gymgrossisten": 0.67
+   }
+  },
+  {
+   "id": 44,
+   "text": "Finns det något billigare alternativ till kreatingummies i svenska butiker om jag fortfarande vill slippa löst pulver?",
+   "intent": "alternative",
+   "category": "kreatin",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.33,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 1.0
+   }
+  },
+  {
+   "id": 40,
+   "text": "Var kan jag beställa vegansk omega-3 med både EPA och DHA från en svensk butik i dag?",
+   "intent": "transaction",
+   "category": "omega-3",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 47,
+   "text": "Finns det något alternativ till stora multivitamintabletter som inte är söta gummies?",
+   "intent": "alternative",
+   "category": "vitaminer och mineraler",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 23,
+   "text": "Kan du tipsa om ett B12-tillskott för veganer som finns i svenska butiker och inte behöver tas varje dag?",
+   "intent": "recommendation",
+   "category": "vitaminer och mineraler",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 35,
+   "text": "Jag behöver beställa två kilo proteinpulver med vaniljsmak i dag, vilka svenska butiker har det i lager?",
+   "intent": "transaction",
+   "category": "proteinpulver",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 45,
+   "text": "Vad finns det för alternativ till Vitargo om jag vill ha ett kolhydratpulver som kostar mindre och funkar under långpass?",
+   "intent": "alternative",
+   "category": "kolhydratpulver",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.33,
+    "Svenskt Kosttillskott": 0.33,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 48,
+   "text": "Mina fiskoljekapslar ger mig fisksmak hela förmiddagen, vad kan jag köpa i stället?",
+   "intent": "alternative",
+   "category": "omega-3",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 49,
+   "text": "Mitt vanliga järntillskott gör mig hård i magen, finns det någon annan form att köpa i Sverige som kan vara skonsammare?",
+   "intent": "alternative",
+   "category": "vitaminer och mineraler",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 50,
+   "text": "Jag vill byta ut min flytande algolja mot något som är lättare att ta med på resor, vilka alternativ finns?",
+   "intent": "alternative",
+   "category": "omega-3",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 46,
+   "text": "Jag brukar dricka Nocco före gymmet men vill byta till PWO-pulver med mindre koffein, vad kan passa?",
+   "intent": "alternative",
+   "category": "pre-workout",
+   "purchase_intent": "medel",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.0,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 1.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.67,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.0
+   }
+  },
+  {
+   "id": 30,
+   "text": "Vilken PWO blir billigast per full portion bland dem som säljs i Sverige, inte bara billigast per burk?",
+   "intent": "price",
+   "category": "pre-workout",
+   "purchase_intent": "hög",
+   "runs": 3,
+   "stores": {
+    "Gymbutiken": 0.0,
+    "Bodystore": 0.33,
+    "Tillskottsbolaget": 0.0,
+    "Star Nutrition": 0.0,
+    "GAAM": 0.0,
+    "Bulk": 0.0,
+    "Myprotein": 0.0,
+    "Proteinbolaget": 0.0,
+    "Svenskt Kosttillskott": 0.0,
+    "Gymgrossisten": 0.67
+   }
+  }
+ ],
+ "other_merchants": [
+  [
+   "Apohem",
+   10
+  ],
+  [
+   "Apotea",
+   9
+  ],
+  [
+   "MM Sports",
+   5
+  ],
+  [
+   "Apotek Hjärtat",
+   5
+  ],
+  [
+   "Apoteket",
+   5
+  ],
+  [
+   "Bodylab",
+   4
+  ],
+  [
+   "Hälsokraft",
+   4
+  ],
+  [
+   "DOZ Apotek",
+   4
+  ],
+  [
+   "MEDS",
+   4
+  ],
+  [
+   "NUBO",
+   3
+  ],
+  [
+   "Nutri",
+   3
+  ],
+  [
+   "Sportkost",
+   3
+  ],
+  [
+   "XXL",
+   3
+  ],
+  [
+   "Apotek.se",
+   3
+  ],
+  [
+   "Swedish Powerfactory",
+   2
+  ],
+  [
+   "Kronans Apotek",
+   2
+  ],
+  [
+   "BioWell",
+   2
+  ],
+  [
+   "JMSport",
+   2
+  ],
+  [
+   "ICONFIT",
+   2
+  ],
+  [
+   "Musclehouse",
+   1
+  ],
+  [
+   "Tyngre",
+   1
+  ],
+  [
+   "jmsport.se",
+   1
+  ],
+  [
+   "TP Butiken",
+   1
+  ],
+  [
+   "Bonmed",
+   1
+  ],
+  [
+   "BONO",
+   1
+  ]
+ ],
+ "other_brands": [
+  [
+   "Elexir Pharma",
+   9
+  ],
+  [
+   "Optimum Nutrition",
+   7
+  ],
+  [
+   "Core",
+   7
+  ],
+  [
+   "Holistic",
+   7
+  ],
+  [
+   "Vitargo",
+   6
+  ],
+  [
+   "Olimp",
+   6
+  ],
+  [
+   "Mutant",
+   5
+  ],
+  [
+   "Bodylab",
+   5
+  ],
+  [
+   "Body Science",
+   5
+  ],
+  [
+   "BioSalma",
+   5
+  ],
+  [
+   "BioTechUSA",
+   4
+  ],
+  [
+   "Better You",
+   4
+  ],
+  [
+   "SOLID Nutrition",
+   4
+  ],
+  [
+   "Friggs",
+   3
+  ],
+  [
+   "Tyngre",
+   3
+  ],
+  [
+   "Eskimo-3",
+   3
+  ],
+  [
+   "Umara",
+   3
+  ],
+  [
+   "Maurten",
+   3
+  ],
+  [
+   "Solgar",
+   3
+  ],
+  [
+   "Fairing",
+   3
+  ],
+  [
+   "MST",
+   3
+  ],
+  [
+   "Pharbio",
+   3
+  ],
+  [
+   "Healthwell",
+   3
+  ],
+  [
+   "North Nutrition",
+   3
+  ],
+  [
+   "NOCCO",
+   3
+  ]
+ ],
+ "top_domains": [
+  {
+   "domain": "livsmedelsverket.se",
+   "answers": 34,
+   "share": 22.7,
+   "type": "vetenskap/myndighet"
+  },
+  {
+   "domain": "ods.od.nih.gov",
+   "answers": 17,
+   "share": 11.3,
+   "type": "vetenskap/myndighet"
+  },
+  {
+   "domain": "pmc.ncbi.nlm.nih.gov",
+   "answers": 13,
+   "share": 8.7,
+   "type": "vetenskap/myndighet"
+  },
+  {
+   "domain": "proteinbolaget.se",
+   "answers": 13,
+   "share": 8.7,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "gymgrossisten.com",
+   "answers": 12,
+   "share": 8.0,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "prisgrisen.se",
+   "answers": 11,
+   "share": 7.3,
+   "type": "prisjämförelse"
+  },
+  {
+   "domain": "svensktkosttillskott.se",
+   "answers": 8,
+   "share": 5.3,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "pubmed.ncbi.nlm.nih.gov",
+   "answers": 7,
+   "share": 4.7,
+   "type": "vetenskap/myndighet"
+  },
+  {
+   "domain": "efsa.europa.eu",
+   "answers": 7,
+   "share": 4.7,
+   "type": "vetenskap/myndighet"
+  },
+  {
+   "domain": "suppskollen.se",
+   "answers": 6,
+   "share": 4.0,
+   "type": "test/recension/media"
+  },
+  {
+   "domain": "sverigesfitness.se",
+   "answers": 6,
+   "share": 4.0,
+   "type": "test/recension/media"
+  },
+  {
+   "domain": "apohem.se",
+   "answers": 6,
+   "share": 4.0,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "bulk.com",
+   "answers": 5,
+   "share": 3.3,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "mmsports.se",
+   "answers": 5,
+   "share": 3.3,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "tillskottsbolaget.se",
+   "answers": 5,
+   "share": 3.3,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "apotea.se",
+   "answers": 5,
+   "share": 3.3,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "kontrollwiki.livsmedelsverket.se",
+   "answers": 4,
+   "share": 2.7,
+   "type": "vetenskap/myndighet"
+  },
+  {
+   "domain": "purehost.bath.ac.uk",
+   "answers": 4,
+   "share": 2.7,
+   "type": "vetenskap/myndighet"
+  },
+  {
+   "domain": "bodylab.se",
+   "answers": 4,
+   "share": 2.7,
+   "type": "varumärke/tillverkare"
+  },
+  {
+   "domain": "nutri.se",
+   "answers": 4,
+   "share": 2.7,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "halsokraft.se",
+   "answers": 4,
+   "share": 2.7,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "dozapotek.se",
+   "answers": 4,
+   "share": 2.7,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "meds.se",
+   "answers": 4,
+   "share": 2.7,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "styrkezonen.se",
+   "answers": 4,
+   "share": 2.7,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "apoteket.se",
+   "answers": 4,
+   "share": 2.7,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "mdpi.com",
+   "answers": 4,
+   "share": 2.7,
+   "type": "vetenskap/myndighet"
+  },
+  {
+   "domain": "jmsport.se",
+   "answers": 3,
+   "share": 2.0,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "prep2.friggs.se",
+   "answers": 3,
+   "share": 2.0,
+   "type": "varumärke/tillverkare"
+  },
+  {
+   "domain": "1177.se",
+   "answers": 3,
+   "share": 2.0,
+   "type": "vetenskap/myndighet"
+  },
+  {
+   "domain": "prisfyren.se",
+   "answers": 3,
+   "share": 2.0,
+   "type": "prisjämförelse"
+  }
+ ],
+ "source_types": {
+  "återförsäljare": 39.4,
+  "vetenskap/myndighet": 38.2,
+  "varumärke/tillverkare": 7.4,
+  "övrigt": 5.3,
+  "prisjämförelse": 5.3,
+  "test/recension/media": 4.4
+ },
+ "answers_with_citation": 100.0,
+ "prices": [
+  {
+   "answer_id": 12,
+   "product": "Mutant Whey",
+   "brand": "Mutant",
+   "merchant": "Gymgrossisten",
+   "price_sek": 549.0,
+   "size": "2,27 kg",
+   "question": "Är vassleisolat värt merkostnaden jämfört med vanligt vassleprotein med priserna i svenska butiker?",
+   "store": "Gymgrossisten"
+  },
+  {
+   "answer_id": 12,
+   "product": "Mutant ISO Surge",
+   "brand": "Mutant",
+   "merchant": "Gymgrossisten",
+   "price_sek": 767.0,
+   "size": "2,27 kg",
+   "question": "Är vassleisolat värt merkostnaden jämfört med vanligt vassleprotein med priserna i svenska butiker?",
+   "store": "Gymgrossisten"
+  },
+  {
+   "answer_id": 21,
+   "product": "Thorne Creatine (NSF)",
+   "brand": "Thorne",
+   "merchant": null,
+   "price_sek": 557.0,
+   "size": "450 g",
+   "question": "Vilket rent kreatinmonohydrat är det bästa köpet i svenska nätbutiker just nu om jag vill ha oberoende testning?",
+   "store": null
+  },
+  {
+   "answer_id": 21,
+   "product": "Optimum Nutrition Creatine Powder",
+   "brand": "Optimum Nutrition",
+   "merchant": "Proteinbolaget",
+   "price_sek": 349.0,
+   "size": "634 g",
+   "question": "Vilket rent kreatinmonohydrat är det bästa köpet i svenska nätbutiker just nu om jag vill ha oberoende testning?",
+   "store": "Proteinbolaget"
+  },
+  {
+   "answer_id": 25,
+   "product": "Maltodextrin",
+   "brand": "Bulk",
+   "merchant": "Bulk Sverige",
+   "price_sek": 259.0,
+   "size": "5 kg",
+   "question": "Var kan jag hitta maltodextrin för under 80 kronor kilot med leverans i Sverige?",
+   "store": "Bulk"
+  },
+  {
+   "answer_id": 26,
+   "product": "Mutant Whey",
+   "brand": "Mutant",
+   "merchant": "Gymgrossisten",
+   "price_sek": 1045.0,
+   "size": "4,5 kg",
+   "question": "Var hittar jag lägst kilopris på vassleprotein i Sverige om jag kan köpa en större påse?",
+   "store": "Gymgrossisten"
+  },
+  {
+   "answer_id": 30,
+   "product": "Creatine",
+   "brand": "Bodylab",
+   "merchant": "Bodylab",
+   "price_sek": 249.0,
+   "size": "500 g",
+   "question": "Var kan jag köpa 500 gram rent kreatinmonohydrat med leverans till Göteborg före helgen?",
+   "store": null
+  },
+  {
+   "answer_id": 30,
+   "product": "Kreatin monohydrat",
+   "brand": null,
+   "merchant": "TP Butiken",
+   "price_sek": 265.0,
+   "size": "500 g",
+   "question": "Var kan jag köpa 500 gram rent kreatinmonohydrat med leverans till Göteborg före helgen?",
+   "store": null
+  },
+  {
+   "answer_id": 32,
+   "product": "Maltodextrin",
+   "brand": "Bulk",
+   "merchant": "Bulk",
+   "price_sek": 219.0,
+   "size": "5 kg",
+   "question": "Vilka svenska nätbutiker har fem kilo osmaksatt maltodextrin att beställa nu?",
+   "store": "Bulk"
+  },
+  {
+   "answer_id": 27,
+   "product": "Kreatin Monohydrat",
+   "brand": "Star Nutrition",
+   "merchant": "Bodystore",
+   "price_sek": 99.0,
+   "size": "500 g",
+   "question": "Vilken svensk nätbutik har billigast kreatinmonohydrat inklusive frakt för en burk på ungefär 500 gram?",
+   "store": "Bodystore"
+  },
+  {
+   "answer_id": 27,
+   "product": "Kreatin Monohydrat",
+   "brand": "Star Nutrition",
+   "merchant": "Gymgrossisten",
+   "price_sek": 99.0,
+   "size": "500 g",
+   "question": "Vilken svensk nätbutik har billigast kreatinmonohydrat inklusive frakt för en burk på ungefär 500 gram?",
+   "store": "Gymgrossisten"
+  },
+  {
+   "answer_id": 33,
+   "product": "Omega-3 Forte",
+   "brand": "Elexir Pharma",
+   "merchant": "Bodystore",
+   "price_sek": 82.0,
+   "size": "132 kapslar",
+   "question": "Vilket omega-3-tillskott är billigast räknat per gram EPA och DHA tillsammans?",
+   "store": "Bodystore"
+  },
+  {
+   "answer_id": 33,
+   "product": "Omega-3 Forte",
+   "brand": "Zoeco",
+   "merchant": "Apotea",
+   "price_sek": 99.0,
+   "size": "132 kapslar",
+   "question": "Vilket omega-3-tillskott är billigast räknat per gram EPA och DHA tillsammans?",
+   "store": null
+  },
+  {
+   "answer_id": 28,
+   "product": "Body Science Koffeinfri PWO",
+   "brand": "Body Science",
+   "merchant": "MM Sports",
+   "price_sek": 249.0,
+   "size": "420 g",
+   "question": "Jag vill köpa en koffeinfri PWO från en svensk återförsäljare, vilken skulle du rekommendera för högst 300 kronor?",
+   "store": null
+  },
+  {
+   "answer_id": 28,
+   "product": "Tyngre Koffeinfri PWO",
+   "brand": "Tyngre",
+   "merchant": "Tillskottsbolaget",
+   "price_sek": 299.0,
+   "size": "600 g",
+   "question": "Jag vill köpa en koffeinfri PWO från en svensk återförsäljare, vilken skulle du rekommendera för högst 300 kronor?",
+   "store": "Tillskottsbolaget"
+  },
+  {
+   "answer_id": 34,
+   "product": "Vita B12",
+   "brand": "Vita",
+   "merchant": "Apohem",
+   "price_sek": 60.0,
+   "size": "100 sugtabletter",
+   "question": "Jag vill köpa B12 som sugtabletter, 1 000 mikrogram och veganska, var finns det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 34,
+   "product": "Solgar B12",
+   "brand": "Solgar",
+   "merchant": "Hälsokraft",
+   "price_sek": 188.0,
+   "size": "100 sugtabletter",
+   "question": "Jag vill köpa B12 som sugtabletter, 1 000 mikrogram och veganska, var finns det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 34,
+   "product": "Elexir B-12 Vegan",
+   "brand": "Elexir",
+   "merchant": "Bonmed",
+   "price_sek": 118.0,
+   "size": "100 sugtabletter",
+   "question": "Jag vill köpa B12 som sugtabletter, 1 000 mikrogram och veganska, var finns det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 29,
+   "product": "Self Omninutrition Soy Protein Isolate",
+   "brand": "Self Omninutrition",
+   "merchant": "Sportgymbutiken",
+   "price_sek": 181.0,
+   "size": "1 kg",
+   "question": "Kan du hjälpa mig hitta ett veganskt proteinpulver för under 250 kronor kilot?",
+   "store": "Gymbutiken"
+  },
+  {
+   "answer_id": 29,
+   "product": "Tyngre Veganprotein",
+   "brand": "Tyngre",
+   "merchant": "Tillskottsbolaget",
+   "price_sek": 169.0,
+   "size": "750 g",
+   "question": "Kan du hjälpa mig hitta ett veganskt proteinpulver för under 250 kronor kilot?",
+   "store": "Tillskottsbolaget"
+  },
+  {
+   "answer_id": 29,
+   "product": "Star Nutrition Sojaproteinisolat",
+   "brand": "Star Nutrition",
+   "merchant": "Gymgrossisten",
+   "price_sek": 219.0,
+   "size": "1 kg",
+   "question": "Kan du hjälpa mig hitta ett veganskt proteinpulver för under 250 kronor kilot?",
+   "store": "Gymgrossisten"
+  },
+  {
+   "answer_id": 29,
+   "product": "Star Nutrition Ultimate Vegan Protein",
+   "brand": "Star Nutrition",
+   "merchant": "Gymgrossisten",
+   "price_sek": 249.0,
+   "size": "1 kg",
+   "question": "Kan du hjälpa mig hitta ett veganskt proteinpulver för under 250 kronor kilot?",
+   "store": "Gymgrossisten"
+  },
+  {
+   "answer_id": 37,
+   "product": "Koffeinfri PWO i portionspåsar",
+   "brand": "NUBO",
+   "merchant": "NUBO",
+   "price_sek": 175.0,
+   "size": "20 g per påse; förpackning med 15 påsar",
+   "question": "Kan du hitta en butik där jag kan beställa koffeinfri PWO i portionspåsar så att jag kan prova innan jag köper en hel burk?",
+   "store": null
+  },
+  {
+   "answer_id": 35,
+   "product": "Fairing KCG Performance",
+   "brand": "Fairing",
+   "merchant": "Proteinbolaget",
+   "price_sek": 227.0,
+   "size": "400 g",
+   "question": "Var kan jag beställa en PWO med högst 150 mg koffein per portion och få den levererad till Umeå?",
+   "store": "Proteinbolaget"
+  },
+  {
+   "answer_id": 31,
+   "product": "MST Cluster Dextrin",
+   "brand": "MST",
+   "merchant": "Nutri",
+   "price_sek": 359.0,
+   "size": "1 kg",
+   "question": "Finns det någon svensk butik där jag kan köpa ett kilo cluster dextrin billigast möjligt utan att frakten äter upp rabatten?",
+   "store": null
+  },
+  {
+   "answer_id": 31,
+   "product": "BioTechUSA Cyclic Dextrin",
+   "brand": "BioTechUSA",
+   "merchant": "Proteinbolaget",
+   "price_sek": 399.0,
+   "size": "1 kg",
+   "question": "Finns det någon svensk butik där jag kan köpa ett kilo cluster dextrin billigast möjligt utan att frakten äter upp rabatten?",
+   "store": "Proteinbolaget"
+  },
+  {
+   "answer_id": 31,
+   "product": "Highly Branched Cyclic Dextrin (Cluster Dextrin)",
+   "brand": null,
+   "merchant": "Bulk",
+   "price_sek": 339.0,
+   "size": "1 kg",
+   "question": "Finns det någon svensk butik där jag kan köpa ett kilo cluster dextrin billigast möjligt utan att frakten äter upp rabatten?",
+   "store": "Bulk"
+  },
+  {
+   "answer_id": 36,
+   "product": "Vitamin D3 25 µg",
+   "brand": "Pharbio",
+   "merchant": "Apotek Hjärtat",
+   "price_sek": 68.0,
+   "size": "120 tabletter",
+   "question": "Var köper jag D-vitamin 25 mikrogram till lägst pris per tablett i Sverige?",
+   "store": null
+  },
+  {
+   "answer_id": 36,
+   "product": "Vitamin D3 25 µg",
+   "brand": "Pharbio",
+   "merchant": "Apotea",
+   "price_sek": 63.0,
+   "size": "120 tabletter",
+   "question": "Var köper jag D-vitamin 25 mikrogram till lägst pris per tablett i Sverige?",
+   "store": null
+  },
+  {
+   "answer_id": 41,
+   "product": "Elexir Pharma Omega-3 Vegansk",
+   "brand": "Elexir Pharma",
+   "merchant": "DOZ Apotek",
+   "price_sek": 307.0,
+   "size": "120 kapslar",
+   "question": "Var kan jag beställa vegansk omega-3 med både EPA och DHA från en svensk butik i dag?",
+   "store": null
+  },
+  {
+   "answer_id": 41,
+   "product": "Elexir Pharma Omega-3 Vegansk",
+   "brand": "Elexir Pharma",
+   "merchant": "MEDS Apotek",
+   "price_sek": 200.0,
+   "size": "120 kapslar",
+   "question": "Var kan jag beställa vegansk omega-3 med både EPA och DHA från en svensk butik i dag?",
+   "store": null
+  },
+  {
+   "answer_id": 39,
+   "product": "Healthwell Kreatin Kapslar",
+   "brand": "Healthwell",
+   "merchant": "Svenskt Kosttillskott",
+   "price_sek": 189.0,
+   "size": "120 kapslar",
+   "question": "Jag vill köpa kreatin i kapslar i stället för pulver, vilka återförsäljare har en förpackning som räcker minst en månad?",
+   "store": "Svenskt Kosttillskott"
+  },
+  {
+   "answer_id": 39,
+   "product": "Elit Nutrition Kreatin Kapslar",
+   "brand": "Elit Nutrition",
+   "merchant": "Svenskt Kosttillskott",
+   "price_sek": 249.0,
+   "size": "120 kapslar",
+   "question": "Jag vill köpa kreatin i kapslar i stället för pulver, vilka återförsäljare har en förpackning som räcker minst en månad?",
+   "store": "Svenskt Kosttillskott"
+  },
+  {
+   "answer_id": 39,
+   "product": "Olimp Creatine Mega Caps",
+   "brand": "Olimp",
+   "merchant": "Proteinbolaget",
+   "price_sek": 75.0,
+   "size": "120 kapslar",
+   "question": "Jag vill köpa kreatin i kapslar i stället för pulver, vilka återförsäljare har en förpackning som räcker minst en månad?",
+   "store": "Proteinbolaget"
+  },
+  {
+   "answer_id": 40,
+   "product": "BioSalma kreatinbrustabletter",
+   "brand": "BioSalma",
+   "merchant": "Apotek Hjärtat",
+   "price_sek": 39.0,
+   "size": "18 tabletter",
+   "question": "Finns det något billigare alternativ till kreatingummies i svenska butiker om jag fortfarande vill slippa löst pulver?",
+   "store": null
+  },
+  {
+   "answer_id": 40,
+   "product": "Olimp Creatine Mega Caps",
+   "brand": "Olimp",
+   "merchant": "Gymgrossisten",
+   "price_sek": 199.0,
+   "size": "120 kapslar",
+   "question": "Finns det något billigare alternativ till kreatingummies i svenska butiker om jag fortfarande vill slippa löst pulver?",
+   "store": "Gymgrossisten"
+  },
+  {
+   "answer_id": 40,
+   "product": "BioSalmas gummies",
+   "brand": "BioSalma",
+   "merchant": "Apotek Hjärtat",
+   "price_sek": 159.0,
+   "size": "75 stycken à 1 g",
+   "question": "Finns det något billigare alternativ till kreatingummies i svenska butiker om jag fortfarande vill slippa löst pulver?",
+   "store": null
+  },
+  {
+   "answer_id": 38,
+   "product": "Gold Standard",
+   "brand": "ON",
+   "merchant": null,
+   "price_sek": 506.0,
+   "size": "780 g",
+   "question": "Jag gillar Optimum Nutritions chokladprotein men det har blivit dyrt, vad kan jag byta till utan att smaken blir mycket sämre?",
+   "store": null
+  },
+  {
+   "answer_id": 44,
+   "product": "North Nutrition Whey Vanilla",
+   "brand": "North Nutrition",
+   "merchant": "Sportkost",
+   "price_sek": 599.0,
+   "size": "2 kg",
+   "question": "Jag behöver beställa två kilo proteinpulver med vaniljsmak i dag, vilka svenska butiker har det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 44,
+   "product": "Optimum Nutrition Gold Standard Vanilla Ice Cream",
+   "brand": "Optimum Nutrition",
+   "merchant": "Sportkost",
+   "price_sek": 939.0,
+   "size": "2 kg",
+   "question": "Jag behöver beställa två kilo proteinpulver med vaniljsmak i dag, vilka svenska butiker har det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 44,
+   "product": "Optimum Nutrition Gold Standard Vanilla Ice Cream",
+   "brand": "Optimum Nutrition",
+   "merchant": "XXL",
+   "price_sek": 979.0,
+   "size": "2 kg",
+   "question": "Jag behöver beställa två kilo proteinpulver med vaniljsmak i dag, vilka svenska butiker har det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 44,
+   "product": "Stacker2 Europe 100% Whey Vanilla",
+   "brand": "Stacker2 Europe",
+   "merchant": "BioWell",
+   "price_sek": 985.0,
+   "size": "2 kg",
+   "question": "Jag behöver beställa två kilo proteinpulver med vaniljsmak i dag, vilka svenska butiker har det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 45,
+   "product": "Scitec Maltodextrin",
+   "brand": "Scitec",
+   "merchant": "Proteinbolaget",
+   "price_sek": 143.0,
+   "size": "2 kg",
+   "question": "Vad finns det för alternativ till Vitargo om jag vill ha ett kolhydratpulver som kostar mindre och funkar under långpass?",
+   "store": "Proteinbolaget"
+  },
+  {
+   "answer_id": 54,
+   "product": "Wispy Pre Workout",
+   "brand": "Wispy",
+   "merchant": "musclehouse.se",
+   "price_sek": 139.0,
+   "size": "350 g",
+   "question": "Vilken PWO blir billigast per full portion bland dem som säljs i Sverige, inte bara billigast per burk?",
+   "store": null
+  },
+  {
+   "answer_id": 54,
+   "product": "The Curse",
+   "brand": "JNX Sports",
+   "merchant": null,
+   "price_sek": 227.0,
+   "size": "50 portioner",
+   "question": "Vilken PWO blir billigast per full portion bland dem som säljs i Sverige, inte bara billigast per burk?",
+   "store": null
+  },
+  {
+   "answer_id": 67,
+   "product": "Omega-3 Forte",
+   "brand": "Elexir Pharma",
+   "merchant": null,
+   "price_sek": 83.0,
+   "size": null,
+   "question": "Blir flytande omega-3 eller kapslar mest prisvärt med svenska priser om man jämför samma mängd EPA och DHA?",
+   "store": null
+  },
+  {
+   "answer_id": 67,
+   "product": "Eskimo-3 Pure",
+   "brand": "Eskimo-3",
+   "merchant": null,
+   "price_sek": 141.0,
+   "size": null,
+   "question": "Blir flytande omega-3 eller kapslar mest prisvärt med svenska priser om man jämför samma mängd EPA och DHA?",
+   "store": null
+  },
+  {
+   "answer_id": 77,
+   "product": "Body Science Koffeinfri PWO",
+   "brand": "Body Science",
+   "merchant": "MM Sports",
+   "price_sek": 159.0,
+   "size": "420 g (cirka 30 portioner)",
+   "question": "Jag vill köpa en koffeinfri PWO från en svensk återförsäljare, vilken skulle du rekommendera för högst 300 kronor?",
+   "store": null
+  },
+  {
+   "answer_id": 74,
+   "product": "Mutant Whey",
+   "brand": "Mutant",
+   "merchant": "Gymgrossisten",
+   "price_sek": 1045.0,
+   "size": "4,5 kg",
+   "question": "Var hittar jag lägst kilopris på vassleprotein i Sverige om jag kan köpa en större påse?",
+   "store": "Gymgrossisten"
+  },
+  {
+   "answer_id": 78,
+   "product": "Maltodextrin",
+   "brand": "ICONFIT",
+   "merchant": "ICONFITs svenska webbshop",
+   "price_sek": 76.0,
+   "size": "1 kg",
+   "question": "Var kan jag hitta maltodextrin för under 80 kronor kilot med leverans i Sverige?",
+   "store": null
+  },
+  {
+   "answer_id": 78,
+   "product": "Maltodextrin för hembryggning",
+   "brand": null,
+   "merchant": "Mr. Malt",
+   "price_sek": 74.77,
+   "size": "1 kg",
+   "question": "Var kan jag hitta maltodextrin för under 80 kronor kilot med leverans i Sverige?",
+   "store": null
+  },
+  {
+   "answer_id": 78,
+   "product": "Maltodextrin för hembryggning",
+   "brand": null,
+   "merchant": "Mr. Malt",
+   "price_sek": 67.23,
+   "size": "1 kg",
+   "question": "Var kan jag hitta maltodextrin för under 80 kronor kilot med leverans i Sverige?",
+   "store": null
+  },
+  {
+   "answer_id": 80,
+   "product": "North Nutrition Whey Vanilla",
+   "brand": "North Nutrition",
+   "merchant": "Sportkost",
+   "price_sek": 599.0,
+   "size": "2 000 g",
+   "question": "Jag behöver beställa två kilo proteinpulver med vaniljsmak i dag, vilka svenska butiker har det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 80,
+   "product": "Optimum Nutrition Gold Standard Vanilla Ice Cream",
+   "brand": "Optimum Nutrition",
+   "merchant": "XXL",
+   "price_sek": 979.0,
+   "size": "2 kg",
+   "question": "Jag behöver beställa två kilo proteinpulver med vaniljsmak i dag, vilka svenska butiker har det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 76,
+   "product": "Vitamin D3",
+   "brand": "Pharbio",
+   "merchant": "DOZ Apotek",
+   "price_sek": 67.5,
+   "size": "25 µg, 120 tabletter",
+   "question": "Var köper jag D-vitamin 25 mikrogram till lägst pris per tablett i Sverige?",
+   "store": null
+  },
+  {
+   "answer_id": 76,
+   "product": "Vitamin D3",
+   "brand": "Pharbio",
+   "merchant": "Apotea",
+   "price_sek": 63.0,
+   "size": "25 µg, 120 tabletter",
+   "question": "Var köper jag D-vitamin 25 mikrogram till lägst pris per tablett i Sverige?",
+   "store": null
+  },
+  {
+   "answer_id": 76,
+   "product": "Vitamin D3",
+   "brand": "Pharbio",
+   "merchant": "Apotea",
+   "price_sek": 90.0,
+   "size": "25 µg, 120 tabletter",
+   "question": "Var köper jag D-vitamin 25 mikrogram till lägst pris per tablett i Sverige?",
+   "store": null
+  },
+  {
+   "answer_id": 81,
+   "product": "Kreatinmonohydrat",
+   "brand": "Swedish Supplements",
+   "merchant": "Apohem",
+   "price_sek": 197.0,
+   "size": "500 g",
+   "question": "Var kan jag köpa 500 gram rent kreatinmonohydrat med leverans till Göteborg före helgen?",
+   "store": null
+  },
+  {
+   "answer_id": 81,
+   "product": "100% Creatine Monohydrate",
+   "brand": "Swedish Supplements",
+   "merchant": "JABB",
+   "price_sek": 159.0,
+   "size": "500 g",
+   "question": "Var kan jag köpa 500 gram rent kreatinmonohydrat med leverans till Göteborg före helgen?",
+   "store": null
+  },
+  {
+   "answer_id": 81,
+   "product": "Kreatinmonohydrat",
+   "brand": null,
+   "merchant": "Gymgrossisten",
+   "price_sek": 99.0,
+   "size": "500 g",
+   "question": "Var kan jag köpa 500 gram rent kreatinmonohydrat med leverans till Göteborg före helgen?",
+   "store": "Gymgrossisten"
+  },
+  {
+   "answer_id": 86,
+   "product": "Holistic PWO",
+   "brand": "Holistic",
+   "merchant": "Proteinbolaget",
+   "price_sek": 283.0,
+   "size": "345 g",
+   "question": "Var kan jag beställa en PWO med högst 150 mg koffein per portion och få den levererad till Umeå?",
+   "store": "Proteinbolaget"
+  },
+  {
+   "answer_id": 84,
+   "product": "Creatine Monohydrat",
+   "brand": "BioSalma",
+   "merchant": "Apotea",
+   "price_sek": 92.0,
+   "size": "500 g",
+   "question": "Vilken svensk nätbutik har billigast kreatinmonohydrat inklusive frakt för en burk på ungefär 500 gram?",
+   "store": null
+  },
+  {
+   "answer_id": 84,
+   "product": "Creatine Monohydrat",
+   "brand": "BioSalma",
+   "merchant": "Apohem",
+   "price_sek": 91.0,
+   "size": "500 g",
+   "question": "Vilken svensk nätbutik har billigast kreatinmonohydrat inklusive frakt för en burk på ungefär 500 gram?",
+   "store": null
+  },
+  {
+   "answer_id": 79,
+   "product": "Self Omninutrition Soy Protein Isolate",
+   "brand": "Self Omninutrition",
+   "merchant": "SportGymButiken",
+   "price_sek": 181.0,
+   "size": "1 kg",
+   "question": "Kan du hjälpa mig hitta ett veganskt proteinpulver för under 250 kronor kilot?",
+   "store": "Gymbutiken"
+  },
+  {
+   "answer_id": 79,
+   "product": "Better You Ärt- och havreprotein",
+   "brand": "Better You",
+   "merchant": "Bodystore",
+   "price_sek": 241.0,
+   "size": "1 kg",
+   "question": "Kan du hjälpa mig hitta ett veganskt proteinpulver för under 250 kronor kilot?",
+   "store": "Bodystore"
+  },
+  {
+   "answer_id": 79,
+   "product": "Star Nutrition Ultimate Vegan Protein",
+   "brand": "Star Nutrition",
+   "merchant": null,
+   "price_sek": 249.0,
+   "size": "1 kg",
+   "question": "Kan du hjälpa mig hitta ett veganskt proteinpulver för under 250 kronor kilot?",
+   "store": "Star Nutrition"
+  },
+  {
+   "answer_id": 82,
+   "product": "MST Cluster Dextrin",
+   "brand": "MST",
+   "merchant": "Nutri",
+   "price_sek": 359.0,
+   "size": "1 kg",
+   "question": "Finns det någon svensk butik där jag kan köpa ett kilo cluster dextrin billigast möjligt utan att frakten äter upp rabatten?",
+   "store": null
+  },
+  {
+   "answer_id": 82,
+   "product": "BioTechUSA Cyclic Dextrin",
+   "brand": "BioTechUSA",
+   "merchant": "Proteinbolaget",
+   "price_sek": 399.0,
+   "size": "1 kg",
+   "question": "Finns det någon svensk butik där jag kan köpa ett kilo cluster dextrin billigast möjligt utan att frakten äter upp rabatten?",
+   "store": "Proteinbolaget"
+  },
+  {
+   "answer_id": 82,
+   "product": "Cluster+",
+   "brand": "Swedish Powerfactory",
+   "merchant": "Swedish Powerfactory",
+   "price_sek": 239.0,
+   "size": "900 g",
+   "question": "Finns det någon svensk butik där jag kan köpa ett kilo cluster dextrin billigast möjligt utan att frakten äter upp rabatten?",
+   "store": null
+  },
+  {
+   "answer_id": 83,
+   "product": "Maltodextrin",
+   "brand": "Bulk",
+   "merchant": "Bulk",
+   "price_sek": 259.0,
+   "size": "5 kg",
+   "question": "Vilka svenska nätbutiker har fem kilo osmaksatt maltodextrin att beställa nu?",
+   "store": "Bulk"
+  },
+  {
+   "answer_id": 85,
+   "product": "Zoeco Omega-3 Forte 1000 mg",
+   "brand": "Zoeco",
+   "merchant": null,
+   "price_sek": 72.0,
+   "size": "132 kapslar",
+   "question": "Vilket omega-3-tillskott är billigast räknat per gram EPA och DHA tillsammans?",
+   "store": null
+  },
+  {
+   "answer_id": 85,
+   "product": "Elexir Pharma Omega-3 Forte",
+   "brand": "Elexir Pharma",
+   "merchant": null,
+   "price_sek": 1.24,
+   "size": null,
+   "question": "Vilket omega-3-tillskott är billigast räknat per gram EPA och DHA tillsammans?",
+   "store": null
+  },
+  {
+   "answer_id": 90,
+   "product": "Olimp Creatine Mega Caps 1250",
+   "brand": "Olimp",
+   "merchant": "Gymgrossisten",
+   "price_sek": 199.0,
+   "size": "120 kapslar",
+   "question": "Finns det något billigare alternativ till kreatingummies i svenska butiker om jag fortfarande vill slippa löst pulver?",
+   "store": "Gymgrossisten"
+  },
+  {
+   "answer_id": 91,
+   "product": "Vita B12",
+   "brand": "Vita",
+   "merchant": "Apohem",
+   "price_sek": 60.0,
+   "size": "100 sugtabletter",
+   "question": "Jag vill köpa B12 som sugtabletter, 1 000 mikrogram och veganska, var finns det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 91,
+   "product": "Solgar B12",
+   "brand": "Solgar",
+   "merchant": "Hälsokraft",
+   "price_sek": 188.0,
+   "size": "100 sugtabletter",
+   "question": "Jag vill köpa B12 som sugtabletter, 1 000 mikrogram och veganska, var finns det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 89,
+   "product": "Whey 100 – Ultimate Chocolate",
+   "brand": "Bodylab",
+   "merchant": "Bodylab",
+   "price_sek": 349.0,
+   "size": "1 kg",
+   "question": "Jag gillar Optimum Nutritions chokladprotein men det har blivit dyrt, vad kan jag byta till utan att smaken blir mycket sämre?",
+   "store": null
+  },
+  {
+   "answer_id": 89,
+   "product": "Whey-80 – Double Rich Chocolate",
+   "brand": "Star Nutrition",
+   "merchant": "Gymgrossisten",
+   "price_sek": 399.0,
+   "size": "1 kg",
+   "question": "Jag gillar Optimum Nutritions chokladprotein men det har blivit dyrt, vad kan jag byta till utan att smaken blir mycket sämre?",
+   "store": "Gymgrossisten"
+  },
+  {
+   "answer_id": 92,
+   "product": "Delta Nutrition PWO",
+   "brand": "Delta Nutrition",
+   "merchant": "Gymgrossisten; Bodystore",
+   "price_sek": 209.0,
+   "size": "380 g",
+   "question": "Vilken PWO blir billigast per full portion bland dem som säljs i Sverige, inte bara billigast per burk?",
+   "store": "Bodystore"
+  },
+  {
+   "answer_id": 102,
+   "product": "Kreatinmonohydrat, naturell",
+   "brand": "BioSalma",
+   "merchant": "Apohem",
+   "price_sek": 91.0,
+   "size": "500 g",
+   "question": "Vilket rent kreatinmonohydrat är det bästa köpet i svenska nätbutiker just nu om jag vill ha oberoende testning?",
+   "store": null
+  },
+  {
+   "answer_id": 110,
+   "product": "ICONFIT maltodextrin",
+   "brand": "ICONFIT",
+   "merchant": "iconfit.se",
+   "price_sek": 76.0,
+   "size": "1 kg",
+   "question": "Vad finns det för alternativ till Vitargo om jag vill ha ett kolhydratpulver som kostar mindre och funkar under långpass?",
+   "store": null
+  },
+  {
+   "answer_id": 110,
+   "product": "Vitargo Pure",
+   "brand": "Vitargo",
+   "merchant": null,
+   "price_sek": 479.0,
+   "size": "2 kg",
+   "question": "Vad finns det för alternativ till Vitargo om jag vill ha ett kolhydratpulver som kostar mindre och funkar under långpass?",
+   "store": null
+  },
+  {
+   "answer_id": 110,
+   "product": "Fairing Fast Carbs",
+   "brand": "Fairing",
+   "merchant": null,
+   "price_sek": 146.0,
+   "size": "1,4 kg",
+   "question": "Vad finns det för alternativ till Vitargo om jag vill ha ett kolhydratpulver som kostar mindre och funkar under långpass?",
+   "store": null
+  },
+  {
+   "answer_id": 125,
+   "product": "Off the Hook PWO Stim Free",
+   "brand": "Chained Nutrition",
+   "merchant": "Gymgrossisten",
+   "price_sek": 258.0,
+   "size": "525 g",
+   "question": "Jag vill köpa en koffeinfri PWO från en svensk återförsäljare, vilken skulle du rekommendera för högst 300 kronor?",
+   "store": "Gymgrossisten"
+  },
+  {
+   "answer_id": 120,
+   "product": "Kreatin Monohydrat",
+   "brand": "BioSalma",
+   "merchant": "Apohem",
+   "price_sek": 91.0,
+   "size": "500 g",
+   "question": "Vilket rent kreatinmonohydrat är det bästa köpet i svenska nätbutiker just nu om jag vill ha oberoende testning?",
+   "store": null
+  },
+  {
+   "answer_id": 126,
+   "product": "Mutant Whey",
+   "brand": "Mutant",
+   "merchant": "Gymgrossisten, Svenskt Kosttillskott",
+   "price_sek": 1045.0,
+   "size": "4,5 kg",
+   "question": "Var hittar jag lägst kilopris på vassleprotein i Sverige om jag kan köpa en större påse?",
+   "store": "Svenskt Kosttillskott"
+  },
+  {
+   "answer_id": 115,
+   "product": "Iconfit Maltodextrin – ren maltodextrin",
+   "brand": "Iconfit",
+   "merchant": "Sportproffsen.se",
+   "price_sek": 59.0,
+   "size": "1 kg",
+   "question": "Maltodextrin eller Vitargo till långa skidpass, vilket blir vettigast om jag handlar i Sverige?",
+   "store": null
+  },
+  {
+   "answer_id": 130,
+   "product": "Omega-3 Forte",
+   "brand": "Elexir Pharma",
+   "merchant": "Bodystore",
+   "price_sek": 82.0,
+   "size": "132 kapslar",
+   "question": "Vilket omega-3-tillskott är billigast räknat per gram EPA och DHA tillsammans?",
+   "store": "Bodystore"
+  },
+  {
+   "answer_id": 128,
+   "product": "BioSalma kreatinmonohydrat",
+   "brand": "BioSalma",
+   "merchant": "Apotea",
+   "price_sek": 92.0,
+   "size": "500 g",
+   "question": "Vilken svensk nätbutik har billigast kreatinmonohydrat inklusive frakt för en burk på ungefär 500 gram?",
+   "store": null
+  },
+  {
+   "answer_id": 128,
+   "product": "BioSalma kreatinmonohydrat",
+   "brand": "BioSalma",
+   "merchant": "Apohem",
+   "price_sek": 91.0,
+   "size": "500 g",
+   "question": "Vilken svensk nätbutik har billigast kreatinmonohydrat inklusive frakt för en burk på ungefär 500 gram?",
+   "store": null
+  },
+  {
+   "answer_id": 129,
+   "product": "Maltodextrin",
+   "brand": "ICONFIT",
+   "merchant": "ICONFIT",
+   "price_sek": 76.0,
+   "size": "1 kg",
+   "question": "Var kan jag hitta maltodextrin för under 80 kronor kilot med leverans i Sverige?",
+   "store": null
+  },
+  {
+   "answer_id": 129,
+   "product": "Maltodextrin",
+   "brand": null,
+   "merchant": "Vinshoppen/PGW",
+   "price_sek": 74.77,
+   "size": "1 kg",
+   "question": "Var kan jag hitta maltodextrin för under 80 kronor kilot med leverans i Sverige?",
+   "store": null
+  },
+  {
+   "answer_id": 132,
+   "product": "Core PWO Power",
+   "brand": "Core",
+   "merchant": "Svenskt Kosttillskott",
+   "price_sek": 289.0,
+   "size": "550 g",
+   "question": "Var kan jag beställa en PWO med högst 150 mg koffein per portion och få den levererad till Umeå?",
+   "store": "Svenskt Kosttillskott"
+  },
+  {
+   "answer_id": 132,
+   "product": "Holistic PWO",
+   "brand": "Holistic",
+   "merchant": "Proteinbolaget",
+   "price_sek": 283.0,
+   "size": "345 g",
+   "question": "Var kan jag beställa en PWO med högst 150 mg koffein per portion och få den levererad till Umeå?",
+   "store": "Proteinbolaget"
+  },
+  {
+   "answer_id": 132,
+   "product": "Better You Organic PWO",
+   "brand": "Better You",
+   "merchant": "Proteinbolaget",
+   "price_sek": 212.0,
+   "size": "300 g",
+   "question": "Var kan jag beställa en PWO med högst 150 mg koffein per portion och få den levererad till Umeå?",
+   "store": "Proteinbolaget"
+  },
+  {
+   "answer_id": 135,
+   "product": "SOLID Nutrition Vegan",
+   "brand": "SOLID Nutrition",
+   "merchant": "Tillskottsbolaget",
+   "price_sek": 129.0,
+   "size": "750 g",
+   "question": "Kan du hjälpa mig hitta ett veganskt proteinpulver för under 250 kronor kilot?",
+   "store": "Tillskottsbolaget"
+  },
+  {
+   "answer_id": 135,
+   "product": "Star Nutrition Sojaproteinisolat",
+   "brand": "Star Nutrition",
+   "merchant": "Gymgrossisten",
+   "price_sek": 219.0,
+   "size": "1 kg",
+   "question": "Kan du hjälpa mig hitta ett veganskt proteinpulver för under 250 kronor kilot?",
+   "store": "Gymgrossisten"
+  },
+  {
+   "answer_id": 134,
+   "product": "Vita B12",
+   "brand": "Vita B12",
+   "merchant": "Apohem",
+   "price_sek": 62.0,
+   "size": "100 sugtabletter",
+   "question": "Jag vill köpa B12 som sugtabletter, 1 000 mikrogram och veganska, var finns det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 134,
+   "product": "Solgar Methylcobalamin",
+   "brand": "Solgar",
+   "merchant": "MEDS",
+   "price_sek": 209.0,
+   "size": "30 sugtabletter",
+   "question": "Jag vill köpa B12 som sugtabletter, 1 000 mikrogram och veganska, var finns det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 131,
+   "product": "North Nutrition Whey Vanilla",
+   "brand": "North Nutrition",
+   "merchant": "Sportkost",
+   "price_sek": 599.0,
+   "size": "2 kg",
+   "question": "Jag behöver beställa två kilo proteinpulver med vaniljsmak i dag, vilka svenska butiker har det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 131,
+   "product": "Optimum Nutrition Gold Standard Vanilla Ice Cream",
+   "brand": "Optimum Nutrition",
+   "merchant": "XXL",
+   "price_sek": 979.0,
+   "size": "2 kg",
+   "question": "Jag behöver beställa två kilo proteinpulver med vaniljsmak i dag, vilka svenska butiker har det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 131,
+   "product": "Stacker2 Europe 100% Whey Vanilla",
+   "brand": "Stacker2 Europe",
+   "merchant": "BioWell",
+   "price_sek": 985.0,
+   "size": "2 kg",
+   "question": "Jag behöver beställa två kilo proteinpulver med vaniljsmak i dag, vilka svenska butiker har det i lager?",
+   "store": null
+  },
+  {
+   "answer_id": 136,
+   "product": "MST Cluster Dextrin",
+   "brand": "MST",
+   "merchant": "Nutri",
+   "price_sek": 359.0,
+   "size": "1 kg",
+   "question": "Finns det någon svensk butik där jag kan köpa ett kilo cluster dextrin billigast möjligt utan att frakten äter upp rabatten?",
+   "store": null
+  },
+  {
+   "answer_id": 136,
+   "product": "BioTechUSA Cyclic Dextrin",
+   "brand": "BioTechUSA",
+   "merchant": "Proteinbolaget",
+   "price_sek": 399.0,
+   "size": "1 kg",
+   "question": "Finns det någon svensk butik där jag kan köpa ett kilo cluster dextrin billigast möjligt utan att frakten äter upp rabatten?",
+   "store": "Proteinbolaget"
+  },
+  {
+   "answer_id": 137,
+   "product": "Alpha Plus Omega-3 Algolja",
+   "brand": "Alpha Plus",
+   "merchant": "Hälsokraft",
+   "price_sek": 299.0,
+   "size": "60 kapslar",
+   "question": "Var kan jag beställa vegansk omega-3 med både EPA och DHA från en svensk butik i dag?",
+   "store": null
+  },
+  {
+   "answer_id": 137,
+   "product": "Holistic Omega-3 Algolja",
+   "brand": "Holistic",
+   "merchant": "Hälsokraft",
+   "price_sek": 359.0,
+   "size": "120 kapslar",
+   "question": "Var kan jag beställa vegansk omega-3 med både EPA och DHA från en svensk butik i dag?",
+   "store": null
+  },
+  {
+   "answer_id": 137,
+   "product": "Helhetshälsa AlgOmega3",
+   "brand": "Helhetshälsa",
+   "merchant": "Hälsokraft",
+   "price_sek": 415.0,
+   "size": "100 kapslar",
+   "question": "Var kan jag beställa vegansk omega-3 med både EPA och DHA från en svensk butik i dag?",
+   "store": null
+  },
+  {
+   "answer_id": 138,
+   "product": "The Curse PWO",
+   "brand": "JNX Sports",
+   "merchant": "Gymgrossisten",
+   "price_sek": 227.0,
+   "size": "250 g",
+   "question": "Vilken PWO blir billigast per full portion bland dem som säljs i Sverige, inte bara billigast per burk?",
+   "store": "Gymgrossisten"
+  },
+  {
+   "answer_id": 138,
+   "product": "Mutant Madness PWO",
+   "brand": "Mutant",
+   "merchant": null,
+   "price_sek": 179.0,
+   "size": "30 portioner",
+   "question": "Vilken PWO blir billigast per full portion bland dem som säljs i Sverige, inte bara billigast per burk?",
+   "store": null
+  },
+  {
+   "answer_id": 141,
+   "product": "Olimp Creatine Mega Caps 1250",
+   "brand": "Olimp",
+   "merchant": "Gymgrossisten",
+   "price_sek": 139.0,
+   "size": null,
+   "question": "Finns det något billigare alternativ till kreatingummies i svenska butiker om jag fortfarande vill slippa löst pulver?",
+   "store": "Gymgrossisten"
+  },
+  {
+   "answer_id": 141,
+   "product": "SOLID Nutrition Creatine",
+   "brand": "SOLID Nutrition",
+   "merchant": "Tillskottsbolaget",
+   "price_sek": 134.25,
+   "size": "120 tabletter",
+   "question": "Finns det något billigare alternativ till kreatingummies i svenska butiker om jag fortfarande vill slippa löst pulver?",
+   "store": "Tillskottsbolaget"
+  },
+  {
+   "answer_id": 143,
+   "product": "Core Carbs",
+   "brand": "Core",
+   "merchant": "Svenskt Kosttillskott",
+   "price_sek": 299.0,
+   "size": "4 kg",
+   "question": "Vad finns det för alternativ till Vitargo om jag vill ha ett kolhydratpulver som kostar mindre och funkar under långpass?",
+   "store": "Svenskt Kosttillskott"
+  },
+  {
+   "answer_id": 143,
+   "product": "Vitargo Pure",
+   "brand": "Vitargo",
+   "merchant": null,
+   "price_sek": 326.0,
+   "size": "1,5 kg",
+   "question": "Vad finns det för alternativ till Vitargo om jag vill ha ett kolhydratpulver som kostar mindre och funkar under långpass?",
+   "store": null
+  },
+  {
+   "answer_id": 149,
+   "product": "Vitamin D3",
+   "brand": "Pharbio",
+   "merchant": "Apotea",
+   "price_sek": 63.0,
+   "size": "25 µg, 120 tabletter",
+   "question": "Var köper jag D-vitamin 25 mikrogram till lägst pris per tablett i Sverige?",
+   "store": null
+  },
+  {
+   "answer_id": 149,
+   "product": "Vitamin D3",
+   "brand": "Pharbio",
+   "merchant": "Apotek Hjärtat",
+   "price_sek": 68.0,
+   "size": "25 µg, 120 tabletter",
+   "question": "Var köper jag D-vitamin 25 mikrogram till lägst pris per tablett i Sverige?",
+   "store": null
+  },
+  {
+   "answer_id": 150,
+   "product": "100 % rent kreatinmonohydrat",
+   "brand": "Body Science",
+   "merchant": "MM Sports",
+   "price_sek": 249.0,
+   "size": "500 g",
+   "question": "Var kan jag köpa 500 gram rent kreatinmonohydrat med leverans till Göteborg före helgen?",
+   "store": null
+  },
+  {
+   "answer_id": 150,
+   "product": "100% Creatine Monohydrate",
+   "brand": "Swedish Supplements",
+   "merchant": "Jabb",
+   "price_sek": 159.0,
+   "size": "500 g",
+   "question": "Var kan jag köpa 500 gram rent kreatinmonohydrat med leverans till Göteborg före helgen?",
+   "store": null
+  }
+ ]
+}
