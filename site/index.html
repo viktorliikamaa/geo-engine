@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kenning – studio för AI-sök</title>
+<meta name="description" content="Kenning är en studio för AI-sök. Vi mäter hur ChatGPT rekommenderar butiker i din kategori, bygger om det som får AI:n att välja någon annan och mäter igen. Börja med en gratis koll.">
+<meta name="theme-color" content="#0E1A16">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E1A16'/%3E%3Cpath d='M11 7v18M11 18l8-8' stroke='%23F4F1EA' stroke-width='3.2' stroke-linecap='round'/%3E%3Ccircle cx='21' cy='23' r='3' fill='%23FF5A1F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* BRAND  Kenning, studio för AI-sök. En kenning är fornnordisk poesi: en sak namnges genom att beskrivas.
+          Det är precis vad en AI gör när den beskriver ett behov och namnger en butik.
+   VOICE  lugn, exakt, bevis före löften. Siffror i stället för adjektiv. Vi lovar aldrig placering.
+   COLOUR ink #0E1A16 (tallsvart), paper #F4F1EA, fjord #1F4D45, signal #FF5A1F = "du" och det som ska ses
+   TYPE   Inter Tight (rubriker), Instrument Serif kursiv (ett betonat ord), Inter (text), JetBrains Mono (data, etiketter)
+   MARK   ett k vars arm slutar i en orange punkt: källan som AI:n citerar */
+:root{
+  --ink:#0E1A16;--ink2:#15241F;--paper:#F4F1EA;--paper2:#EAE5D9;--card:#FFFFFF;
+  --fjord:#1F4D45;--moss:#A9C2B5;--signal:#FF5A1F;--signal-ink:#C2410C;
+  --mute:#5A645F;--mute-d:#9BA8A1;--line:#D9D3C5;--line-d:#2A3A34;
+  --sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --display:"Inter Tight",Inter,system-ui,sans-serif;
+  --serif:"Instrument Serif",Georgia,serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.03em;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,84px)}
+h2{font-size:clamp(30px,4vw,52px)}
+h3{font-size:20px;letter-spacing:-.015em;line-height:1.2}
+em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(56px,8vw,120px) max(5vw,18px)}
+.dark{background:var(--ink);color:var(--paper)}
+.alt{background:var(--paper2)}
+.eyebrow{font:500 12.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:10px;margin-bottom:22px;color:var(--mute)}
+.dark .eyebrow{color:var(--moss)}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--signal)}
+.lead{font-size:clamp(17px,1.4vw,19px);color:var(--mute);max-width:60ch;margin-top:20px}
+.dark .lead{color:var(--mute-d)}
+.nw{white-space:nowrap}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 56px;align-items:end}
+.head .lead{margin-top:0}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--ink) 92%,transparent);backdrop-filter:blur(10px);color:var(--paper);border-bottom:1px solid var(--line-d)}
+.nav .wrap{display:flex;align-items:center;gap:24px;padding:14px max(5vw,18px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand b{font:600 22px/1 var(--display);letter-spacing:-.04em}
+.brand small{font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--moss);border-left:1px solid var(--line-d);padding-left:10px}
+.nav nav{display:flex;gap:26px;margin-left:auto;font-size:14.5px}
+.nav nav a{text-decoration:none;color:var(--mute-d);padding:8px 0}
+.nav nav a:hover{color:var(--paper)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:0;background:var(--signal);color:var(--ink);font:600 16px/1 var(--sans);text-decoration:none;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn:hover{background:#FF7240;transform:translateY(-1px)}
+.btn .ar{font-family:var(--mono)}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor}
+.btn.ghost:hover{background:color-mix(in srgb,currentColor 8%,transparent)}
+.btn.inkb{background:var(--ink);color:var(--paper)}
+.btn.inkb:hover{background:var(--fjord)}
+.nav .btn{min-height:40px;padding:0 16px;font-size:14.5px}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding-top:clamp(56px,7vw,104px)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line-d) 1px,transparent 1px),linear-gradient(90deg,var(--line-d) 1px,transparent 1px);background-size:56px 56px;opacity:.35;mask-image:radial-gradient(ellipse 80% 70% at 70% 0%,#000 20%,transparent 75%);pointer-events:none}
+.hero::after{content:"";position:absolute;width:620px;height:620px;right:-160px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(255,90,31,.20),transparent 65%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{max-width:14ch}
+.hero h1 em.s{color:var(--signal)}
+.herogrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,3vw,36px);margin-top:clamp(36px,5vw,64px);align-items:stretch}
+.chat{background:var(--ink2);border:1px solid var(--line-d);border-radius:20px;padding:clamp(18px,2.4vw,28px);display:flex;flex-direction:column;gap:14px}
+.chat .meta{font:500 12px/1.4 var(--mono);letter-spacing:.04em;color:var(--mute-d);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;text-transform:uppercase}
+.chat .meta i{font-style:normal;color:var(--moss)}
+.q{align-self:flex-end;background:var(--paper);color:var(--ink);border-radius:18px 18px 4px 18px;padding:11px 15px;max-width:88%;font-weight:500}
+.a{border-radius:18px 18px 18px 4px;background:color-mix(in srgb,var(--paper) 6%,transparent);border:1px solid var(--line-d);padding:15px 17px;font-size:15.5px;color:#DDE3DF}
+.a b{color:var(--paper)}
+.a p+p{margin-top:10px}
+.src{display:inline-block;font:500 12px/1.6 var(--mono);color:var(--moss);border:1px solid var(--line-d);border-radius:99px;padding:0 9px;margin-left:2px}
+.miss{margin-top:auto;border:1px dashed var(--signal);background:rgba(255,90,31,.07);border-radius:14px;padding:14px 16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:start}
+.miss b{color:var(--signal);font:600 34px/1 var(--display);letter-spacing:-.03em;grid-row:span 2}
+.miss span{font-size:14.5px}
+.miss small{font-size:13px;color:var(--mute-d)}
+.order{background:var(--paper);color:var(--ink);border-radius:20px;padding:clamp(20px,2.6vw,30px);box-shadow:0 30px 80px -30px rgba(0,0,0,.6)}
+.order .tag{font:500 11.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--signal-ink)}
+.order h2{font-size:28px;margin-top:10px}
+.order .sub{color:var(--mute);margin:8px 0 18px;font-size:15px}
+.f{display:grid;gap:14px}
+.f label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+.f .opt{font-weight:400;color:var(--mute)}
+input[type=text],input[type=url],input[type=email]{width:100%;min-height:48px;font:16px var(--sans);padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);transition:border-color .15s}
+input[type=text]:focus,input[type=url]:focus,input[type=email]:focus{border-color:var(--ink);outline:none;box-shadow:0 0 0 3px rgba(255,90,31,.25)}
+input[aria-invalid=true]{border-color:var(--signal-ink)}
+.comp{display:grid;gap:8px}
+.comp .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.f .chk{display:flex;font-weight:400;margin:0;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--mute);line-height:1.45}
+.f .chk input{width:20px;height:20px;margin-top:0;flex:none;accent-color:var(--ink)}
+.f .btn{width:100%;min-height:54px;font-size:17px}
+.err{color:var(--signal-ink);font-size:14px}
+.err:empty{display:none}
+.done{display:none}
+.done h3{font-size:26px;margin:10px 0 10px}
+.done p{color:var(--mute)}
+.order.sent .f{display:none}
+.order.sent .done{display:block}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(48px,6vw,88px);border-top:1px solid var(--line-d)}
+.stat{padding:22px 22px 0 0}
+.stat+.stat{padding-left:22px;border-left:1px solid var(--line-d)}
+.stat b{display:block;font:600 clamp(34px,3.6vw,48px)/1 var(--display);letter-spacing:-.04em;color:var(--paper)}
+.stat b.o{color:var(--signal)}
+.stat span{display:block;margin-top:10px;font-size:14px;color:var(--mute-d);max-width:26ch}
+.stat cite{display:block;margin-top:6px;font:400 11.5px/1.4 var(--mono);font-style:normal;color:#6F7D76}
+
+/* studio */
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(36px,5vw,64px);border-top:1px solid var(--ink)}
+.pillar{padding:28px 28px 8px 0}
+.pillar+.pillar{padding-left:28px;border-left:1px solid var(--line)}
+.pillar .n{font:500 12.5px/1 var(--mono);color:var(--signal-ink);letter-spacing:.08em}
+.pillar h3{font-size:clamp(26px,2.6vw,34px);letter-spacing:-.03em;margin:18px 0 6px}
+.pillar .k{font:500 12.5px/1.4 var(--mono);color:var(--mute);text-transform:uppercase;letter-spacing:.08em}
+.pillar p{color:var(--mute);margin-top:14px;font-size:15.5px}
+.pillar ul{margin:16px 0 0;padding:0;list-style:none;font-size:14.5px}
+.pillar li{padding:8px 0;border-top:1px solid var(--line)}
+.pillar li::before{content:"→";font-family:var(--mono);color:var(--signal-ink);margin-right:10px}
+
+/* case */
+.casecard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,40px);margin-top:clamp(32px,4vw,52px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px)}
+.casecard h3{margin-bottom:20px}
+.bars{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 3.4em;gap:14px;align-items:center}
+.row .nm{font-weight:500;font-size:15px}
+.row.me .nm{color:var(--signal-ink);font-weight:600}
+.trk{height:26px;background:var(--paper);border-radius:6px;overflow:hidden}
+.trk i{display:block;height:100%;background:var(--fjord);border-radius:6px}
+.row.me .trk{outline:1.5px dashed var(--signal);outline-offset:-1.5px;background:rgba(255,90,31,.06)}
+.row .v{text-align:right;font:500 16px var(--mono);font-variant-numeric:tabular-nums}
+.row.me .v{color:var(--signal-ink)}
+.note{font-size:13.5px;color:var(--mute);margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.gaps{display:grid;gap:0}
+.gap{padding:16px 0;border-top:1px solid var(--line)}
+.gap:first-of-type{border-top:0;padding-top:0}
+.gap .gn{font:500 12px/1 var(--mono);color:var(--signal-ink);letter-spacing:.08em}
+.gap q{font-weight:600;display:block;margin-top:8px;quotes:"”" "”"}
+.gap p{color:var(--mute);font-size:15px;margin-top:6px}
+.gap p b{color:var(--ink);font-weight:600}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(32px,4vw,52px)}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.step .n{font:500 32px/1 var(--display);color:var(--signal);letter-spacing:-.03em}
+.step h3{margin:22px 0 8px}
+.step p{color:var(--mute);font-size:15px}
+.gets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;margin:36px 0 0;padding:0;list-style:none}
+.gets li{padding:12px 0 12px 30px;position:relative;border-top:1px solid var(--line);font-size:15.5px}
+.gets li::before{content:"";position:absolute;left:2px;top:19px;width:13px;height:7px;border-left:2px solid var(--signal-ink);border-bottom:2px solid var(--signal-ink);transform:rotate(-45deg)}
+
+/* pris */
+.ladder{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:clamp(32px,4vw,52px)}
+.tier{background:var(--ink2);border:1px solid var(--line-d);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.tier.free{background:var(--paper);color:var(--ink);border-color:transparent}
+.tier .lvl{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--moss)}
+.tier.free .lvl{color:var(--signal-ink)}
+.tier h3{font-size:21px}
+.price{font:600 clamp(28px,2.6vw,34px)/1.05 var(--display);letter-spacing:-.03em}
+.price small{font:500 14px var(--sans);letter-spacing:0;color:var(--mute-d)}
+.was{font-size:13.5px;color:var(--signal)}
+.was s{opacity:.75;color:var(--mute-d)}
+.tier ul{margin:4px 0 0;padding:0;list-style:none;font-size:14.5px;color:#CBD3CF}
+.tier.free ul{color:var(--mute)}
+.tier li{padding:7px 0;border-top:1px solid var(--line-d)}
+.tier.free li{border-color:var(--line)}
+.tier .more{margin-top:auto;padding-top:8px;font-size:13.5px;color:var(--mute-d)}
+.tier .btn{margin-top:auto}
+.vat{font-size:13.5px;color:var(--mute-d);margin-top:18px}
+
+/* metod */
+.method{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(32px,4vw,52px)}
+.mcard{border-top:1px solid var(--ink);padding-top:22px}
+.mcard p{color:var(--mute);font-size:15.5px;margin-top:10px}
+.runs{display:flex;gap:6px;margin-bottom:18px;height:30px}
+.runs i{width:30px;height:30px;border-radius:8px;background:var(--line)}
+.runs i.on{background:var(--fjord)}
+.runs.q3 i{border-radius:50%}
+.runs.q3 i.on{background:var(--signal)}
+.src-line{font-size:13px;color:var(--mute);margin-top:32px;max-width:90ch}
+
+/* faq */
+.faqgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:32px 64px;align-items:start}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:17px;padding:20px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 22px/1 var(--mono);color:var(--signal-ink)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding-bottom:20px;max-width:68ch}
+
+/* slut */
+.final{background:var(--signal);color:var(--ink)}
+.final .wrap{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px}
+.final h2{max-width:16ch;font-size:clamp(36px,5vw,68px)}
+.final p{margin-top:16px;max-width:46ch;font-size:17px}
+footer{background:var(--ink);color:var(--mute-d);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer .brand b{color:var(--paper)}
+
+@media (max-width:1040px){.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0;padding-left:0}.stat{padding-bottom:22px}}
+@media (max-width:860px){.herogrid,.casecard,.head,.faqgrid{grid-template-columns:minmax(0,1fr)}.pillars,.method,.gets{grid-template-columns:minmax(0,1fr)}.pillar+.pillar{padding-left:0;border-left:0;border-top:1px solid var(--line)}.nav nav{display:none}.nav .btn{margin-left:auto}.brand small{display:none}}
+@media (max-width:560px){.ladder,.steps{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,7em) minmax(0,1fr) 3em}.q{max-width:100%}.comp .three{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:minmax(0,1fr)}.stat+.stat{border-left:0;padding-left:0;border-top:1px solid var(--line-d)}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Kenning, till början">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#F4F1EA"/><path d="M11 7v18M11 18l8-8" stroke="#0E1A16" stroke-width="3.2" stroke-linecap="round"/><circle cx="21" cy="23" r="3" fill="#FF5A1F"/></svg>
+      <b data-brand>kenning</b>
+      <small>AI search studio</small>
+    </a>
+    <nav aria-label="Huvudmeny">
+      <a href="#studio">Studion</a>
+      <a href="#exempel">Case</a>
+      <a href="#priser">Priser</a>
+      <a href="#metod">Metod</a>
+      <a href="#fragor">Frågor</a>
+    </nav>
+    <a class="btn" href="#bestall">Gratis koll</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="band dark hero" aria-labelledby="h1">
+  <div class="wrap">
+    <p class="eyebrow">Studio för AI-sök · e-handel</p>
+    <h1 id="h1">Bli <em class="s">svaret</em> när kunden frågar AI.</h1>
+    <p class="lead">Vi är en studio för AI engineering och marknadsföring. Vi mäter hur ChatGPT rekommenderar butiker i din kategori, bygger om det som får AI:n att välja någon annan, och mäter igen. Börja med en gratis koll: 30 riktiga köpfrågor, du mot tre konkurrenter.</p>
+
+    <div class="herogrid">
+      <figure class="chat" style="margin:0" aria-label="Ett sparat AI-svar från en riktig mätning">
+        <div class="meta"><span><i>●</i> Sparat AI-svar, ordagrant</span><span class="nw">4 dec 2026 · webbsök · SE</span></div>
+        <div class="q">Vilken PWO ger lägst pris per portion om burken får kosta högst 350 kr?</div>
+        <div class="a">
+          <p><b>Delta Nutrition PWO, 380 g</b> ser ut att ge lägst pris: <b>209 kr ÷ 72 portioner ≈ 2,90 kr per portion</b>. Priset är under din gräns på 350 kr. <span class="src">gymgrossisten.com</span></p>
+          <p>Obs: jämförelsen räknar en liten portion på cirka <b>79 mg koffein</b>. Om du tar en större dos blir priset per träningspass högre. <span class="src">styrkezonen.se</span></p>
+        </div>
+        <div class="miss">
+          <b>0/30</b>
+          <span>Butiken vi mätte säljer exakt samma PWO, men nämndes inte i ett enda av 30 svar.</span>
+          <small>Konkurrenten som fick rekommendationen syntes i 20&nbsp;%. Butikens namn är dolt.</small>
+        </div>
+      </figure>
+
+      <div class="order" id="bestall">
+        <form class="f" id="auditForm" novalidate>
+          <div>
+            <span class="tag">Gratis · inget säljmöte</span>
+            <h2>Se din siffra</h2>
+            <p class="sub">Tar en minut. Rapporten kommer på mejl inom två arbetsdagar.</p>
+          </div>
+          <div>
+            <label for="store">Din butiks webbadress</label>
+            <input id="store" name="store_url" type="url" inputmode="url" autocomplete="url" placeholder="dinbutik.se" required>
+          </div>
+          <div>
+            <label for="email">Din e-post</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="namn@dinbutik.se" required>
+          </div>
+          <div class="comp">
+            <label for="c1" style="margin:0">Upp till 3 konkurrenter <span class="opt">(valfritt, annars väljer vi)</span></label>
+            <div class="three">
+              <input id="c1" name="competitor_1" type="text" placeholder="konkurrent1.se" aria-label="Konkurrent 1">
+              <input id="c2" name="competitor_2" type="text" placeholder="konkurrent2.se" aria-label="Konkurrent 2">
+              <input id="c3" name="competitor_3" type="text" placeholder="konkurrent3.se" aria-label="Konkurrent 3">
+            </div>
+          </div>
+          <div class="hp" aria-hidden="true"><label for="website">Lämna tomt</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+          <label class="chk" for="consent"><input id="consent" name="consent" type="checkbox" required><span>Ni får använda min e-post för att skicka rapporten och höra av er om den. Inga nyhetsbrev.</span></label>
+          <p class="err" id="formErr" role="alert"></p>
+          <button class="btn" type="submit" id="submitBtn">Beställ gratis koll <span class="ar">→</span></button>
+        </form>
+        <div class="done" id="done" role="status" aria-live="polite">
+          <span class="tag">Mottaget</span>
+          <h3>Tack, nu börjar vi mäta.</h3>
+          <p>Vi ställer 30 köpfrågor om <b id="doneStore">din butik</b> och hör av oss till <b id="doneEmail">dig</b> inom två arbetsdagar med rapporten och de sparade AI-svaren.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>50&nbsp;%</b><span>av svenskarna har handlat med hjälp av AI de senaste tre månaderna</span><cite>Nepa, 2026</cite></div>
+      <div class="stat"><b>19&nbsp;%</b><span>av 189 testade svenska e-handlare nämndes aldrig av AI</span><cite>KLOTA, nov 2026</cite></div>
+      <div class="stat"><b>&lt;1/100</b><span>körningar av samma fråga gav exakt samma lista av varumärken</span><cite>SparkToro</cite></div>
+      <div class="stat"><b class="o">0&nbsp;%</b><span>synlighet för butiken i vårt case, trots samma sortiment</span><cite>Kenning, dec 2026</cite></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="studio" aria-labelledby="h-studio">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Studion</p>
+        <h2 id="h-studio">Mät. Bygg. <em class="s">Bevisa.</em></h2>
+      </div>
+      <p class="lead">AI-assistenter är ett nytt skyltfönster, och de väljer vilka butiker som får plats. Vi kombinerar en egen mätmotor, AI engineering och marknadsföring i ett och samma team, så att du slipper köpa ett verktyg av en leverantör och åtgärderna av en annan.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar">
+        <span class="n">01</span>
+        <h3>Mät</h3>
+        <span class="k">Observation engine</span>
+        <p>Vår motor ställer svenska köpfrågor till AI med webbsök, flera gånger per fråga, och sparar varje svar, länk och pris.</p>
+        <ul><li>Andel svar där du nämns, mot konkurrenter</li><li>Vilka källor AI:n litar på i din kategori</li><li>Frågorna du förlorar, och till vem</li></ul>
+      </div>
+      <div class="pillar">
+        <span class="n">02</span>
+        <h3>Bygg</h3>
+        <span class="k">AI engineering + innehåll</span>
+        <p>Vi gör om det som får AI:n att välja någon annan: produktdata, strukturerad data, jämförpriser, guider och källor den kan citera.</p>
+        <ul><li>Produktsidor som går att citera</li><li>Schema, flöden och tekniska signaler</li><li>Omnämnanden på sajterna AI:n läser</li></ul>
+      </div>
+      <div class="pillar">
+        <span class="n">03</span>
+        <h3>Bevisa</h3>
+        <span class="k">Samma frågor, ny mätning</span>
+        <p>Efter varje insats mäter vi om med exakt samma frågor. Du ser vad som flyttat, i procent och i ordagranna svar.</p>
+        <ul><li>Före och efter, fråga för fråga</li><li>Veckovis trend i bevakningen</li><li>Inga löften om placering, bara mätning</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="exempel" aria-labelledby="h-ex">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Case · kosttillskott · dec 2026</p>
+        <h2 id="h-ex">0&nbsp;% för butiken. 23&nbsp;% för konkurrenten.</h2>
+      </div>
+      <p class="lead">Så såg gratiskollen ut för en svensk butik med kosttillskott. Samma sortiment som konkurrenterna, men AI:n skickade kunderna någon annanstans.</p>
+    </div>
+    <div class="casecard">
+      <div>
+        <h3>Andel av 30 AI-svar där butiken nämns</h3>
+        <div class="bars" id="bars"></div>
+        <p class="note">AI:ns sökning hittade butikens sajt i 3&nbsp;% av svaren, konkurrent A:s i 50&nbsp;%. Butikerna som syns är de som AI:n kan citera som källa: en produktsida med pris, mängd och lagerstatus.</p>
+      </div>
+      <div>
+        <h3>Tre luckor rapporten pekade ut</h3>
+        <div class="gaps">
+          <div class="gap"><span class="gn">LUCKA 01</span><q>Vilken PWO ger lägst pris per portion om burken får kosta högst 350 kr?</q><p>Samma PWO fanns i butiken, men sidan visade inte pris per portion. <b>Åtgärd:</b> visa ca 10,78 kr per portion intill priset.</p></div>
+          <div class="gap"><span class="gn">LUCKA 02</span><q>Finns det något billigare alternativ till Optimum Nutritions kreatinpulver?</q><p>AI:n jämför kilopris. Butikens sida visade inget jämförpris. <b>Åtgärd:</b> kilopris intill pris och förpackningsstorlek.</p></div>
+          <div class="gap"><span class="gn">LUCKA 03</span><q>Vilka svenska nätbutiker säljer kasein i mindre påsar med leverans till ombud?</q><p>Sidan sa inget om ombudsleverans. <b>Åtgärd:</b> skriv ut leveranssätt på produktsidan och länka villkoren.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="sa-funkar-det" aria-labelledby="h-how">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Gratiskollen</p>
+        <h2 id="h-how">Från adress till rapport på två arbetsdagar.</h2>
+      </div>
+      <p class="lead">Du fyller i en adress. Vi gör resten och skickar en rapport du kan agera på direkt, utan inloggning och utan säljmöte.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="n">01</span><h3>Du fyller i</h3><p>Butikens adress och upp till tre konkurrenter. Vet du inte vilka? Då tar vi de som syns mest i din kategori.</p></div>
+      <div class="step"><span class="n">02</span><h3>Vi läser sortimentet</h3><p>Motorn går igenom din sajt och skriver 30 frågor en svensk kund ställer före ett köp. Inga butiksnamn i frågorna.</p></div>
+      <div class="step"><span class="n">03</span><h3>Vi frågar AI:n</h3><p>Frågorna ställs till en AI med webbsök, plats Sverige. Varje svar, länk och pris sparas.</p></div>
+      <div class="step"><span class="n">04</span><h3>Du får rapporten</h3><p>Din siffra, vem som syns i stället och tre luckor med åtgärder, plus en kort video där vi går igenom den.</p></div>
+    </div>
+    <ul class="gets">
+      <li>Din synlighet i procent, mot tre konkurrenter</li>
+      <li>Vilka köpfrågor du förlorar, och till vem</li>
+      <li>Vilka sajter AI:n litar på i din kategori</li>
+      <li>Tre luckor med konkreta åtgärder</li>
+      <li>De sparade AI-svaren, ordagrant</li>
+      <li>Ingen bindning, inget säljmöte</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band dark" id="priser" aria-labelledby="h-pris">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Priser</p>
+        <h2 id="h-pris">Börja gratis. Ta nästa steg när <em class="s">siffran</em> säger det.</h2>
+      </div>
+      <p class="lead">Samma mätmotor under varje steg, så du ser exakt vad som flyttat. Fasta priser i kronor.</p>
+    </div>
+    <div class="ladder">
+      <article class="tier free">
+        <span class="lvl">Steg 0</span>
+        <h3>Gratis AI-synlighetskoll</h3>
+        <div class="price">0 kr</div>
+        <ul><li>30 köpfrågor, en körning</li><li>Du mot 3 konkurrenter</li><li>3 luckor med åtgärder</li><li>Sparade AI-svar och video</li></ul>
+        <a class="btn inkb" href="#bestall">Beställ gratis <span class="ar">→</span></a>
+      </article>
+      <article class="tier">
+        <span class="lvl">Steg 1</span>
+        <h3>Full AI-audit</h3>
+        <div class="price">2 900 kr <small>engång</small></div>
+        <div class="was">Lanseringspris för de 5 första, sedan <s class="nw">4 900 kr</s></div>
+        <ul><li>100 köpfrågor × 3 körningar</li><li>Upp till 8 konkurrenter</li><li>Synlighet per kategori och köpintention</li><li>10 prioriterade åtgärder</li><li>45 min genomgång</li></ul>
+        <p class="more">Pengarna tillbaka om du inte får minst 5 åtgärder du inte redan kände till.</p>
+      </article>
+      <article class="tier">
+        <span class="lvl">Steg 2</span>
+        <h3>Optimeringsprojekt</h3>
+        <div class="price"><span class="nw">15–30</span> <small>tkr</small></div>
+        <ul><li>Vi genomför åtgärderna på 6–8 veckor</li><li>Produktsidor, strukturerad data, FAQ och guider</li><li>Bas: upp till 20 sidor, 15 000 kr</li><li>Plus: upp till 50 sidor och källarbete, 30 000 kr</li><li>Ny mätning efter 8 veckor</li></ul>
+        <p class="more">Har synligheten inte ökat jobbar vi vidare utan kostnad i upp till 4 veckor. Audit-priset avräknas inom 30 dagar.</p>
+      </article>
+      <article class="tier">
+        <span class="lvl">Steg 3</span>
+        <h3>Bevakning</h3>
+        <div class="price"><span class="nw">3–10</span> <small>tkr / mån</small></div>
+        <ul><li>Start 3 000 kr: 50 frågor, 5 konkurrenter, 1 åtgärd/mån</li><li>Standard 6 000 kr: 100 frågor, ChatGPT + Perplexity, larm, 2 åtgärder/mån</li><li>Pro 10 000 kr: 200 frågor, flera kategorier, månadsmöte, 4 åtgärder/mån</li></ul>
+        <p class="more">Veckovis mätning och trend. Ingen bindning, en månads uppsägning.</p>
+      </article>
+    </div>
+    <p class="vat">Alla priser exklusive moms.</p>
+  </div>
+</section>
+
+<section class="band" id="metod" aria-labelledby="h-met">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Metod</p>
+        <h2 id="h-met">Varför du kan lita på siffran.</h2>
+      </div>
+      <p class="lead">AI-svar varierar från gång till gång. Därför mäter vi andel av svaren över flera körningar, och visar alltid själva svaren.</p>
+    </div>
+    <div class="method">
+      <div class="mcard">
+        <div class="runs" aria-hidden="true"><i class="on"></i><i></i><i class="on"></i></div>
+        <h3>Samma fråga, flera gånger</h3>
+        <p>I vår första mätning syntes en butik ofta bara i 1 av 3 körningar av samma fråga. Ett enda test ger en slumpmässig bild, så de betalda stegen kör varje fråga tre gånger.</p>
+      </div>
+      <div class="mcard">
+        <div class="runs" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+        <h3>Svaren sparas ordagrant</h3>
+        <p>Du ser exakt vad AI:n svarade, vilka butiker och priser den nämnde och vilka sidor den länkade till. Ingen poäng från en svart låda.</p>
+      </div>
+      <div class="mcard">
+        <div class="runs q3" aria-hidden="true"><i class="on"></i></div>
+        <h3>Vi lovar ingen placering</h3>
+        <p>Ingen kan lova en plats i ChatGPT. Vi lovar mätning, åtgärder och en ny mätning som visar om det fungerade. Hälsopåståenden skriver vi bara enligt EU:s godkända lista.</p>
+      </div>
+    </div>
+    <p class="src-line">Källor: Nepa (2026), KLOTA-test av 189 svenska e-handlare (nov 2026), SparkToro om variation i AI-svar. Case-siffrorna kommer från vår egen mätning i december 2026.</p>
+  </div>
+</section>
+
+<section class="band alt" id="fragor" aria-labelledby="h-faq">
+  <div class="wrap faqgrid">
+    <div>
+      <p class="eyebrow">Frågor</p>
+      <h2 id="h-faq">Vanliga frågor.</h2>
+      <p class="lead">Hittar du inte svaret? Mejla <span data-contact>hej@kenning.studio</span>.</p>
+    </div>
+    <div class="faq">
+      <details><summary>Vilken AI mäter ni?</summary><p>I dag OpenAI:s modell med webbsök, inställd på Sverige, alltså samma typ av sökning som ChatGPT gör när någon frågar var man ska köpa. Perplexity läggs till i bevakningen. Svar via API kan skilja sig något från ChatGPT-appen, som har minne och personalisering, och det skriver vi i varje rapport.</p></details>
+      <details><summary>Är det verkligen gratis?</summary><p>Ja. Kollen kostar oss några kronor att köra. Vi gör den för att du ska se problemet själv. Vill du gå vidare finns en full audit, annars har du fått rapporten ändå.</p></details>
+      <details><summary>Vad betyder Kenning?</summary><p>En kenning är ett grepp i fornnordisk poesi där något namnges genom att beskrivas, som "valarnas väg" för havet. Det är precis vad en AI gör: kunden beskriver ett behov och AI:n namnger en butik. Vi ser till att det blir din.</p></details>
+      <details><summary>Hur skiljer ni er från verktyg som Profound, Peec eller Otterly?</summary><p>De säljer en instrumentpanel och du gör jobbet själv. Vi är en studio: vi mäter med en egen motor på svenska köpfrågor mot dina konkurrenter, säger vad som ska ändras och kan göra jobbet åt dig, till fast pris i kronor.</p></details>
+      <details><summary>Och från en vanlig SEO-byrå?</summary><p>SEO handlar om att ranka i en lista med länkar. AI-sök handlar om att bli nämnd och citerad i ett svar. Signalerna överlappar delvis, men AI:n väger produktdata, jämförbarhet och omnämnanden på andra sajter tyngre än länkar. Det är där vi jobbar.</p></details>
+      <details><summary>Vad händer med min e-post och mina uppgifter?</summary><p>Vi använder dem bara för att göra och skicka rapporten och för att följa upp den. Vi skickar inga nyhetsbrev och säljer inga uppgifter. Hör av dig så raderar vi dem.</p></details>
+      <details><summary>Måste jag ge er inloggning till butiken?</summary><p>Nej. Gratiskollen och den fulla auditen bygger bara på det som syns publikt, precis som för AI:n.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band final" aria-labelledby="h-end">
+  <div class="wrap">
+    <div>
+      <h2 id="h-end">Se din siffra innan konkurrenten gör det.</h2>
+      <p>30 köpfrågor, tre konkurrenter, tre luckor att åtgärda. Gratis och utan säljmöte.</p>
+    </div>
+    <a class="btn inkb" href="#bestall">Beställ gratis koll <span class="ar">→</span></a>
+  </div>
+</section>
+
+</main>
+
+<footer class="band" style="padding-block:36px">
+  <div class="wrap">
+    <span class="brand"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#F4F1EA"/><path d="M11 7v18M11 18l8-8" stroke="#0E1A16" stroke-width="3.2" stroke-linecap="round"/><circle cx="21" cy="23" r="3" fill="#FF5A1F"/></svg><b data-brand>kenning</b></span>
+    <span>AI search studio · Innovation, AI engineering och marknadsföring för e-handel</span>
+    <span>Kontakt: <span data-contact>hej@kenning.studio</span></span>
+  </div>
+</footer>
+
+<script>
+{
+  // Ändra här när namn och domän är bestämda.
+  const SITE = {
+    brand: "kenning",
+    contact: "hej@kenning.studio",   // platshållare, domänen är inte köpt
+    endpoint: "/api/audit-request"   // stubben i site/server.py; null = förhandsvisning utan att något skickas
+  };
+  document.querySelectorAll("[data-brand]").forEach(el => el.textContent = SITE.brand);
+  document.querySelectorAll("[data-contact]").forEach(el => el.textContent = SITE.contact);
+
+  const caseData = [
+    {name: "Konkurrent A", v: 23},
+    {name: "Konkurrent B", v: 20},
+    {name: "Konkurrent C", v: 10},
+    {name: "Butiken", v: 0, me: true}
+  ];
+  const max = 25;
+  document.getElementById("bars").innerHTML = caseData.map(d =>
+    `<div class="row${d.me ? " me" : ""}"><span class="nm">${d.name}</span><span class="trk"><i style="width:${d.v / max * 100}%"></i></span><span class="v">${d.v}&nbsp;%</span></div>`
+  ).join("");
+
+  const form = document.getElementById("auditForm");
+  const err = document.getElementById("formErr");
+  const btn = document.getElementById("submitBtn");
+  const btnHTML = btn.innerHTML;
+  const order = document.querySelector(".order");
+
+  const cleanDomain = s => s.trim().toLowerCase()
+    .replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/[\/?#].*$/, "");
+  const validDomain = d => /^[a-z0-9åäö-]+(\.[a-z0-9åäö-]+)+$/.test(d);
+
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    err.textContent = "";
+    const fd = new FormData(form);
+    const store = cleanDomain(fd.get("store_url") || "");
+    const email = String(fd.get("email") || "").trim();
+    const comps = ["competitor_1", "competitor_2", "competitor_3"]
+      .map(k => cleanDomain(String(fd.get(k) || ""))).filter(Boolean);
+    const bad = [];
+    const storeEl = document.getElementById("store"), emailEl = document.getElementById("email");
+    storeEl.setAttribute("aria-invalid", !validDomain(store));
+    emailEl.setAttribute("aria-invalid", !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email));
+    if (!validDomain(store)) bad.push("butikens webbadress");
+    if (emailEl.getAttribute("aria-invalid") === "true") bad.push("en giltig e-post");
+    if (comps.some(c => !validDomain(c))) bad.push("konkurrenter som webbadresser, t.ex. konkurrent.se");
+    if (!document.getElementById("consent").checked) bad.push("ett kryss i rutan om e-post");
+    if (bad.length) { err.textContent = "Fyll i " + bad.join(", ") + "."; return; }
+
+    const payload = {store_url: store, email, competitors: comps,
+      website: fd.get("website") || "", page: location.pathname, sent_at: new Date().toString()};
+    btn.disabled = true; btn.textContent = "Skickar…";
+    try {
+      if (SITE.endpoint) {
+        const r = await fetch(SITE.endpoint, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(payload)});
+        if (!r.ok) throw new Error(String(r.status));
+      }
+      document.getElementById("doneStore").textContent = store;
+      document.getElementById("doneEmail").textContent = email;
+      order.classList.add("sent");
+      order.scrollIntoView({block: "nearest"});
+    } catch (x) {
+      err.textContent = "Det gick inte att skicka just nu. Mejla oss på " + SITE.contact + " så kör vi kollen ändå.";
+    } finally {
+      btn.disabled = false; btn.innerHTML = btnHTML;
+    }
+  });
+}
+</script>
+</body>
+</html>
