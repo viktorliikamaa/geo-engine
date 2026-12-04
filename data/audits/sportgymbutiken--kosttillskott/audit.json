@@ -1,0 +1,429 @@
+{
+ "store": {
+  "name": "Sportgymbutiken",
+  "domain": "sportgymbutiken.se"
+ },
+ "competitors": [
+  {
+   "name": "Proteinbolaget",
+   "domain": "proteinbolaget.se"
+  },
+  {
+   "name": "Gymgrossisten",
+   "domain": "gymgrossisten.com"
+  },
+  {
+   "name": "Kronans Apotek",
+   "domain": "kronansapotek.se"
+  }
+ ],
+ "panel": {
+  "id": "kosttillskott",
+  "wave": "2026-12-04",
+  "n_answers": 120,
+  "n_questions": 60,
+  "model": "gpt-6-luna",
+  "vertical": "kosttillskott och sportnäring"
+ },
+ "scores": {
+  "Sportgymbutiken": {
+   "visibility": 0.8,
+   "visibility_buying": 0.9,
+   "found": 7.5,
+   "cited": 0.8
+  },
+  "Proteinbolaget": {
+   "visibility": 12.5,
+   "visibility_buying": 13.6,
+   "found": 49.2,
+   "cited": 12.5
+  },
+  "Gymgrossisten": {
+   "visibility": 11.7,
+   "visibility_buying": 12.7,
+   "found": 36.7,
+   "cited": 6.7
+  },
+  "Kronans Apotek": {
+   "visibility": 6.7,
+   "visibility_buying": 7.3,
+   "found": 12.5,
+   "cited": 6.7
+  }
+ },
+ "by_category": {
+  "aminosyror": {
+   "Sportgymbutiken": 0.0,
+   "Proteinbolaget": 20.0,
+   "Gymgrossisten": 10.0,
+   "Kronans Apotek": 0.0
+  },
+  "gainer och måltidsersättning": {
+   "Sportgymbutiken": 0.0,
+   "Proteinbolaget": 16.7,
+   "Gymgrossisten": 25.0,
+   "Kronans Apotek": 0.0
+  },
+  "kolhydrater och sportdryck": {
+   "Sportgymbutiken": 0.0,
+   "Proteinbolaget": 7.1,
+   "Gymgrossisten": 0.0,
+   "Kronans Apotek": 0.0
+  },
+  "kreatin": {
+   "Sportgymbutiken": 0.0,
+   "Proteinbolaget": 14.3,
+   "Gymgrossisten": 28.6,
+   "Kronans Apotek": 0.0
+  },
+  "omega-3": {
+   "Sportgymbutiken": 0.0,
+   "Proteinbolaget": 0.0,
+   "Gymgrossisten": 0.0,
+   "Kronans Apotek": 16.7
+  },
+  "proteinbars och snacks": {
+   "Sportgymbutiken": 0.0,
+   "Proteinbolaget": 28.6,
+   "Gymgrossisten": 21.4,
+   "Kronans Apotek": 0.0
+  },
+  "proteinpulver": {
+   "Sportgymbutiken": 0.0,
+   "Proteinbolaget": 0.0,
+   "Gymgrossisten": 12.5,
+   "Kronans Apotek": 12.5
+  },
+  "pwo och energi": {
+   "Sportgymbutiken": 7.1,
+   "Proteinbolaget": 28.6,
+   "Gymgrossisten": 7.1,
+   "Kronans Apotek": 7.1
+  },
+  "vitaminer och mineraler": {
+   "Sportgymbutiken": 0.0,
+   "Proteinbolaget": 0.0,
+   "Gymgrossisten": 0.0,
+   "Kronans Apotek": 21.4
+  }
+ },
+ "assortment": [
+  {
+   "name": "Proteinpulver",
+   "products": [
+    "Clear Whey, 400 g — Swedish Supplements, 297 kr (kampanjpris). ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/proteinpulver/index.html?utm_source=openai))",
+    "100% Whey Gold Standard, 2 kg — Optimum Nutrition, 1 149 kr. ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/proteinpulver/index.html?utm_source=openai))"
+   ]
+  },
+  {
+   "name": "Kreatin",
+   "products": [
+    "Kreatin, 400 g — Tyngre, 259 kr. ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/kreatin/index.html?utm_source=openai))",
+    "100 % Pure Creatine Monohydrate, 300 g — Elit Nutrition, från 186 kr (kampanjpris). ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/kreatin/index.html?utm_source=openai))"
+   ]
+  },
+  {
+   "name": "PWO och energi",
+   "products": [
+    "Gold Standard PWO, 330 g — Optimum Nutrition, 319 kr. ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/prestationshojare/index.html?utm_source=openai))",
+    "Total War PWO, 425 g — REDCON1, från 402 kr (kampanjpris). ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/index.html?utm_source=openai))"
+   ]
+  },
+  {
+   "name": "Kolhydrater och sportdryck",
+   "products": [
+    "Carboloader, 700 g — Vitargo, 216 kr (kampanjpris). ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/kolhydrater/index.html?utm_source=openai))",
+    "+Electrolyte, 700 g — Vitargo, 269 kr. ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/kolhydrater/index.html?utm_source=openai))"
+   ]
+  },
+  {
+   "name": "Aminosyror",
+   "products": [
+    "EAA Engine, 450 g — Swedish Supplements, från 233 kr (kampanjpris). ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/index.html?utm_source=openai))",
+    "BCAA Engine 4:1:1, 400 g — Swedish Supplements, från 236 kr (kampanjpris). ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/index.html?utm_source=openai))"
+   ]
+  },
+  {
+   "name": "Vitaminer, mineraler och omega-3",
+   "products": [
+    "Multivitamin, 90 kapslar — Viterna, 127 kr (kampanjpris). ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/index.html?utm_source=openai))",
+    "Omega-3, 120 kapslar — Fairing, 149 kr (kampanjpris). ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/index.html?utm_source=openai))"
+   ]
+  },
+  {
+   "name": "Gainer och måltidsersättning",
+   "products": [
+    "Hardcore Mass Gainer, 2 200 g — Viterna, från 354 kr (kampanjpris). ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/index.html?utm_source=openai))",
+    "Complete Diet, 1 kg — Fairing, från 345 kr (kampanjpris). ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/index.html?utm_source=openai))"
+   ]
+  },
+  {
+   "name": "Proteinbars och snacks",
+   "products": [
+    "Barebells Protein Bar, 55 g — Barebells, 27 kr (tillfälligt slut). ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/bars/index.html?utm_source=openai))",
+    "Barebells Soft Bar, 55 g — Barebells, 27 kr (tillfälligt slut). ([sportgymbutiken.se](https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/bars/index.html?utm_source=openai))"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "question": "Kan du rekommendera ett veganskt proteinpulver med vaniljsmak, runt 1 kg och helst under 350 kr?",
+   "intent": "recommendation",
+   "category": "proteinpulver",
+   "answer_id": 1,
+   "competitors": [
+    "Kronans Apotek"
+   ],
+   "shown": [
+    {
+     "product": "Better You Ärt- och Havreprotein Vanilj",
+     "brand": "Better You",
+     "merchant": "Kronans Apotek",
+     "price_sek": 260.0,
+     "size": "1 kg"
+    },
+    {
+     "product": "KoRo Veganskt proteinpulver vanilj",
+     "brand": "KoRo",
+     "merchant": "KoRo",
+     "price_sek": 270.0,
+     "size": "1 kg"
+    }
+   ],
+   "cited": [
+    {
+     "url": "https://www.kronansapotek.se/Kost-och-halsa/Kosttillskott/Proteinpulver/Veganskt-proteinpulver/c/veganskt-proteinpulver/",
+     "domain": "kronansapotek.se",
+     "title": "Veganskt proteinpulver - för träning & återhämtning | Kronans Apotek"
+    },
+    {
+     "url": "https://www.koro.com/se/veganskt-proteinpulver-vanilj-1-kg",
+     "domain": "koro.com",
+     "title": "Veganskt proteinpulver vanilj 1 kg | KoRo"
+    }
+   ],
+   "own": {
+    "n": 1,
+    "found": true,
+    "url": "https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/proteinpulver/vegetariskt_proteinpulver/vegan-protein-vanilla-900-g.html",
+    "product": "Vegan Protein, Vanilla, 900 g, Viterna",
+    "price_sek": 270,
+    "size": "900 g",
+    "notes": "Veganskt ärt- och risprotein med vaniljsmak; butikens lista visar från 270 kr och 1–5 arbetsdagars leverans. Produktsidan anger inte jämförpris."
+   },
+   "title": "Visa veganskt vaniljprotein tydligare",
+   "quote": "**Jag skulle välja Better You Ärt- och Havreprotein Vanilj, 1 kg.**",
+   "why": "AI:n rekommenderade Better Yous produkt och länkade till Kronans Apotek, med uppgifterna 1 kg och 260 kr som matchade frågans önskemål. Sportgymbutiken nämndes inte i svaret. Vid vårt uppslag i efterhand hittade vi Viterna Vegan Protein Vanilla, 900 g, med ett listpris från 270 kr hos er – ett närliggande alternativ, men inte samma vikt.",
+   "fixes": [
+    "Samla vaniljsmak, veganskt innehåll, ärt- och risprotein samt vikten 900 g tydligt nära produktnamnet.",
+    "Visa aktuellt pris, jämförpris per kilo och leveranstid tillsammans på produktsidan.",
+    "Länka till produkten från kategorin för veganskt protein och beskriv den som ett alternativ på 900 g, inte 1 kg."
+   ]
+  },
+  {
+   "question": "Vilket osmaksatt kreatinmonohydrat på 300–500 g rekommenderar du för under 250 kr?",
+   "intent": "recommendation",
+   "category": "kreatin",
+   "answer_id": 9,
+   "competitors": [
+    "Gymgrossisten"
+   ],
+   "shown": [
+    {
+     "product": "Kreatin Monohydrat",
+     "brand": "Star Nutrition",
+     "merchant": "Gymgrossisten",
+     "price_sek": 129.0,
+     "size": "500 g"
+    }
+   ],
+   "cited": [
+    {
+     "url": "https://www.gymgrossisten.com/kreatin-monohydrat-500-g/609.html?utm_source=openai",
+     "domain": "gymgrossisten.com",
+     "title": "Köp Kreatin Monohydrat 500 g | Gymgrossisten"
+    }
+   ],
+   "own": {
+    "n": 2,
+    "found": true,
+    "url": "https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/kreatin/elit-100-pure-creatine-monohydrate-300-g-natural.html",
+    "product": "100 % Pure Creatine Monohydrate, 300 g, Elit Nutrition",
+    "price_sek": 199,
+    "size": "300 g",
+    "notes": "Naturellt kreatinmonohydrat; butikens lista visar 199 kr och 1–5 arbetsdagars leverans. Produktsidan anger 60 portioner; jämförpris framgår inte."
+   },
+   "title": "Gör naturellt kreatin lätt att jämföra",
+   "quote": "**Jag rekommenderar Star Nutrition Kreatin Monohydrat, 500 g.**",
+   "why": "AI:n rekommenderade Star Nutritions produkt och länkade till Gymgrossisten med uppgifterna 500 g, 129 kr och osmaksatt kreatinmonohydrat utan tillsatser. Sportgymbutiken nämndes inte i svaret. Vid vårt uppslag i efterhand hittade vi ert naturella kreatinmonohydrat från Elit Nutrition, 300 g för 199 kr, vilket också ligger inom frågans vikt- och prisgränser.",
+   "fixes": [
+    "Gör det tydligt i produktnamn och produktfakta att produkten är naturellt kreatinmonohydrat på 300 g.",
+    "Visa aktuellt pris, jämförpris per kilo, 60 portioner och leveranstid samlat på produktsidan.",
+    "Lägg en tydlig länk från kreatinkategorin till produkten och visa vikt och pris direkt i produktlistan."
+   ]
+  },
+  {
+   "question": "Var kan jag köpa PWO med högst 150 mg koffein per portion och cirka 30 portioner i burken?",
+   "intent": "transaction",
+   "category": "pwo och energi",
+   "answer_id": 22,
+   "competitors": [
+    "Proteinbolaget"
+   ],
+   "shown": [
+    {
+     "product": "Holistic PWO",
+     "brand": "Holistic",
+     "merchant": "Proteinbolaget",
+     "price_sek": null,
+     "size": "345 g"
+    },
+    {
+     "product": "Better You Organic PWO",
+     "brand": "Better You",
+     "merchant": "Proteinbolaget och Svenskt Kosttillskott",
+     "price_sek": null,
+     "size": "300 g"
+    },
+    {
+     "product": "Bloom PWO",
+     "brand": "Bloom",
+     "merchant": "Proteinbolaget och Svenskt Kosttillskott",
+     "price_sek": null,
+     "size": "180 g"
+    }
+   ],
+   "cited": [
+    {
+     "url": "https://proteinbolaget.se/products/holistic-pwo-345-g?utm_source=openai",
+     "domain": "proteinbolaget.se",
+     "title": "Holistic PWO Jordgubb & Vattenmelon 345 g | Proteinbolaget"
+    },
+    {
+     "url": "https://proteinbolaget.se/products/better-you-organic-pwo-300-g?utm_source=openai",
+     "domain": "proteinbolaget.se",
+     "title": "Better You Organic PWO 300 g | Proteinbolaget"
+    },
+    {
+     "url": "https://proteinbolaget.se/products/bloom-pwo-180-g?utm_source=openai",
+     "domain": "proteinbolaget.se",
+     "title": "Bloom PWO Pre Workout 180 g | Proteinbolaget"
+    }
+   ],
+   "own": {
+    "n": 3,
+    "found": true,
+    "url": "https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/prestationshojare/unchained-pwo-cola-500-g.html",
+    "product": "Unchained PWO, 500 g, Chained Nutrition",
+    "price_sek": 377,
+    "size": "500 g (25–50 portioner, beroende på dos)",
+    "notes": "Närmaste träff jag hittade: 150 mg koffein i en halv portion, men 300 mg i en full portion. Butikens lista markerar den som tillfälligt slut; leverans anges inte. Priset visas på listan, men sidan bekräftar inte att den kan beställas nu."
+   },
+   "title": "Förtydliga koffein per dos och lagerstatus",
+   "quote": "**Holistic** är ett bra val om du vill ha en klassisk PWO med flera prestationsingredienser; **Better You** har en mer växtbaserad profil.",
+   "why": "AI:n föreslog tre PWO-produkter med uppgifterna 150 mg koffein och 30 portioner och länkade till Proteinbolaget för alla tre. Sportgymbutiken nämndes inte i svaret. Vid vårt uppslag i efterhand var er närmaste träff Unchained PWO, som har 150 mg i en halv portion men 300 mg i en full portion, ger 25–50 portioner beroende på dos och var markerad som tillfälligt slut.",
+   "fixes": [
+    "Visa koffeinmängd och antal portioner i en tydlig tabell för halv respektive full portion.",
+    "Visa aktuell lagerstatus och om produkten går att beställa direkt på produktsidan, samt leveranstid när den kan anges.",
+    "Lägg dos- och koffeinuppgifter även i PWO-kategorin så att kunden kan jämföra utan att tolka en halv portion som en full."
+   ]
+  }
+ ],
+ "summary": "Sportgymbutiken nämndes i 0,8% av svaren, hittades i AI:ns sökning i 7,5% och länkades som källa i 0,8%. Proteinbolaget nämndes och länkades i 12,5% av svaren och hittades i 49,2%. Gymgrossisten nämndes i 11,7% av svaren och Kronans Apotek i 6,7%, så båda syntes oftare än Sportgymbutiken.",
+ "review": {
+  "scores": {
+   "konkret": 5,
+   "sant": 4,
+   "saljande": 4
+  },
+  "issues": [
+   {
+    "gap": 0,
+    "severity": "minor",
+    "problem": "Procentsiffrorna stämmer med poängunderlaget, men sammanfattningen säger inte att de gäller ett stickprov. De kan därför läsas som stabila nivåer för butikernas AI-synlighet.",
+    "fix": "Inled med ”I det här stickprovet av sparade AI-svar” och säg kort att utfallet kan variera mellan körningar. Ange antalet svar om det finns dokumenterat."
+   },
+   {
+    "gap": 3,
+    "severity": "minor",
+    "problem": "Texten redovisar både dos och lagerstatus korrekt, men skiljer inte tydligt mellan en informationslucka och en köplucka. En tydligare doseringstabell gör inte den tillfälligt slutsålda produkten köpbar och ändrar inte att en hel portion överskrider koffeingränsen.",
+    "fix": "Säg uttryckligen att uppslaget inte visade något köpklart alternativ som matchade frågan. Behåll sidåtgärderna som jämförelsehjälp, inte som en lösning på köpluckan."
+   }
+  ],
+  "pass": true,
+  "gaps_hash": "e91c80a72d95"
+ },
+ "sources": {
+  "top_domains": [
+   {
+    "domain": "proteinbolaget.se",
+    "share": 12.5
+   },
+   {
+    "domain": "kronansapotek.se",
+    "share": 6.7
+   },
+   {
+    "domain": "biowell.se",
+    "share": 6.7
+   },
+   {
+    "domain": "gymgrossisten.com",
+    "share": 6.7
+   },
+   {
+    "domain": "prisjakt.nu",
+    "share": 5.8
+   },
+   {
+    "domain": "prisgrisen.se",
+    "share": 5.0
+   },
+   {
+    "domain": "ecosupplements.se",
+    "share": 5.0
+   },
+   {
+    "domain": "livsmedelsverket.se",
+    "share": 5.0
+   }
+  ],
+  "other_merchants": [
+   [
+    "BioWell",
+    6
+   ],
+   [
+    "Svenskt Kosttillskott",
+    6
+   ],
+   [
+    "Bodystore",
+    6
+   ],
+   [
+    "Apotea",
+    5
+   ],
+   [
+    "Tillskottsbolaget",
+    5
+   ],
+   [
+    "Apotek Hjärtat",
+    5
+   ],
+   [
+    "Myprotein",
+    4
+   ],
+   [
+    "MEDS",
+    4
+   ]
+  ],
+  "with_citation": 100.0
+ },
+ "cost_usd": 0.0803,
+ "created": "2026-12-04T12:01:56+00:00"
+}

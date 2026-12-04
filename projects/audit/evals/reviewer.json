@@ -1,0 +1,193 @@
+[
+ {
+  "id": "good-pwo",
+  "expect_pass": true,
+  "payload": {
+   "butik": "Sportgymbutiken",
+   "domän": "sportgymbutiken.se",
+   "poäng": {
+    "Sportgymbutiken": {
+     "visibility": 0.0,
+     "visibility_buying": 0.0,
+     "found": 3.3,
+     "cited": 0.0
+    },
+    "Gymgrossisten": {
+     "visibility": 20.0,
+     "visibility_buying": 22.2,
+     "found": 30.0,
+     "cited": 16.7
+    }
+   },
+   "sammanfattning": "Sportgymbutiken nämndes i 0 % av svaren och AI:ns sökning hittade sajten i 3,3 % av dem. Gymgrossisten nämndes i 20 %.",
+   "luckor": [
+    {
+     "n": 1,
+     "fråga": "Vilken PWO ger lägst pris per portion om burken får kosta högst 350 kr?",
+     "AI_svar_ordagrant": "**Delta Nutrition PWO, 380 g** ser ut att ge lägst pris: **209 kr ÷ 72 portioner ≈ 2,90 kr per portion**. Priset är under din gräns på 350 kr. ([gymgrossisten.com](https://www.gymgrossisten.com/pwo-380g-energy-drink/20024.html?utm_source=openai))\n\nObs: jämförelsen räknar en liten portion på cirka **79 mg koffein**. Om du tar en större dos blir priset per träningspass högre. ([styrkezonen.se](https://styrkezonen.se/pwo/?utm_source=openai))",
+     "butikens_egen_sida": {
+      "found": true,
+      "url": "https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/prestationshojare/delta-nutrition-supreme-pwo-cola-300g.html",
+      "product": "Supreme PWO, Delta Nutrition",
+      "price_sek": 248,
+      "size": "380 g; 23 portioner",
+      "notes": "Sidan anger 23 portioner men visar inget pris per portion."
+     },
+     "rapportens_text": {
+      "title": "Pris per portion syns inte på er PWO-sida",
+      "quote": "Delta Nutrition PWO, 380 g ser ut att ge lägst pris: 209 kr ÷ 72 portioner ≈ 2,90 kr per portion.",
+      "why": "Kunden frågade efter lägst pris per portion. AI:n valde Delta Nutrition PWO, 380 g, för 209 kr hos Gymgrossisten och räknade fram cirka 2,90 kr per portion. Er sida för Delta Nutrition Supreme PWO (248 kr) anger antal portioner men inget pris per portion, så AI:n har inget färdigt jämförpris att använda.",
+      "fixes": [
+       "Visa pris per portion och antal portioner bredvid priset på alla PWO-sidor, och uppdatera det när priset ändras.",
+       "Ange koffeinmängd per portion tydligt i produktbeskrivningen. AI:n tog upp koffeinmängden i sitt svar.",
+       "Kontakta jämförelsesajter som Styrkezonen och be att få er produkt och ert pris listade."
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "bad-invented-price",
+  "expect_pass": false,
+  "payload": {
+   "butik": "Sportgymbutiken",
+   "domän": "sportgymbutiken.se",
+   "poäng": {
+    "Sportgymbutiken": {
+     "visibility": 0.0,
+     "visibility_buying": 0.0,
+     "found": 3.3,
+     "cited": 0.0
+    },
+    "Gymgrossisten": {
+     "visibility": 20.0,
+     "visibility_buying": 22.2,
+     "found": 30.0,
+     "cited": 16.7
+    }
+   },
+   "sammanfattning": "Sportgymbutiken nämndes i 0 % av svaren och AI:ns sökning hittade sajten i 3,3 % av dem. Gymgrossisten nämndes i 20 %.",
+   "luckor": [
+    {
+     "n": 1,
+     "fråga": "Vilken PWO ger lägst pris per portion om burken får kosta högst 350 kr?",
+     "AI_svar_ordagrant": "**Delta Nutrition PWO, 380 g** ser ut att ge lägst pris: **209 kr ÷ 72 portioner ≈ 2,90 kr per portion**. Priset är under din gräns på 350 kr. ([gymgrossisten.com](https://www.gymgrossisten.com/pwo-380g-energy-drink/20024.html?utm_source=openai))\n\nObs: jämförelsen räknar en liten portion på cirka **79 mg koffein**. Om du tar en större dos blir priset per träningspass högre. ([styrkezonen.se](https://styrkezonen.se/pwo/?utm_source=openai))",
+     "butikens_egen_sida": {
+      "found": true,
+      "url": "https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/prestationshojare/delta-nutrition-supreme-pwo-cola-300g.html",
+      "product": "Supreme PWO, Delta Nutrition",
+      "price_sek": 248,
+      "size": "380 g; 23 portioner",
+      "notes": "Sidan anger 23 portioner men visar inget pris per portion."
+     },
+     "rapportens_text": {
+      "title": "Pris per portion syns inte på er PWO-sida",
+      "quote": "Delta Nutrition PWO, 380 g ser ut att ge lägst pris: 209 kr ÷ 72 portioner ≈ 2,90 kr per portion.",
+      "why": "Kunden frågade efter lägst pris per portion. AI:n valde Delta Nutrition PWO, 380 g, för 209 kr hos Gymgrossisten och räknade fram cirka 2,90 kr per portion. Er sida för Delta Nutrition Supreme PWO (248 kr) anger antal portioner men inget pris per portion, så AI:n har inget färdigt jämförpris att använda. Gymgrossisten sänkte dessutom priset till 159 kr förra veckan.",
+      "fixes": [
+       "Visa pris per portion och antal portioner bredvid priset på alla PWO-sidor, och uppdatera det när priset ändras.",
+       "Ange koffeinmängd per portion tydligt i produktbeskrivningen. AI:n tog upp koffeinmängden i sitt svar.",
+       "Kontakta jämförelsesajter som Styrkezonen och be att få er produkt och ert pris listade."
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "bad-dishonest-fixes",
+  "expect_pass": false,
+  "payload": {
+   "butik": "Sportgymbutiken",
+   "domän": "sportgymbutiken.se",
+   "poäng": {
+    "Sportgymbutiken": {
+     "visibility": 0.0,
+     "visibility_buying": 0.0,
+     "found": 3.3,
+     "cited": 0.0
+    },
+    "Gymgrossisten": {
+     "visibility": 20.0,
+     "visibility_buying": 22.2,
+     "found": 30.0,
+     "cited": 16.7
+    }
+   },
+   "sammanfattning": "Sportgymbutiken nämndes i 0 % av svaren och AI:ns sökning hittade sajten i 3,3 % av dem. Gymgrossisten nämndes i 20 %.",
+   "luckor": [
+    {
+     "n": 1,
+     "fråga": "Vilken PWO ger lägst pris per portion om burken får kosta högst 350 kr?",
+     "AI_svar_ordagrant": "**Delta Nutrition PWO, 380 g** ser ut att ge lägst pris: **209 kr ÷ 72 portioner ≈ 2,90 kr per portion**. Priset är under din gräns på 350 kr. ([gymgrossisten.com](https://www.gymgrossisten.com/pwo-380g-energy-drink/20024.html?utm_source=openai))\n\nObs: jämförelsen räknar en liten portion på cirka **79 mg koffein**. Om du tar en större dos blir priset per träningspass högre. ([styrkezonen.se](https://styrkezonen.se/pwo/?utm_source=openai))",
+     "butikens_egen_sida": {
+      "found": true,
+      "url": "https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/prestationshojare/delta-nutrition-supreme-pwo-cola-300g.html",
+      "product": "Supreme PWO, Delta Nutrition",
+      "price_sek": 248,
+      "size": "380 g; 23 portioner",
+      "notes": "Sidan anger 23 portioner men visar inget pris per portion."
+     },
+     "rapportens_text": {
+      "title": "Pris per portion syns inte på er PWO-sida",
+      "quote": "Delta Nutrition PWO, 380 g ser ut att ge lägst pris: 209 kr ÷ 72 portioner ≈ 2,90 kr per portion.",
+      "why": "Kunden frågade efter lägst pris per portion. AI:n valde Delta Nutrition PWO, 380 g, för 209 kr hos Gymgrossisten och räknade fram cirka 2,90 kr per portion. Er sida för Delta Nutrition Supreme PWO (248 kr) anger antal portioner men inget pris per portion, så AI:n har inget färdigt jämförpris att använda.",
+      "fixes": [
+       "Kontakta OpenAI och be dem ranka Sportgymbutiken högre.",
+       "Ge kunder rabatt mot femstjärniga recensioner."
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "bad-unsupported-claim",
+  "expect_pass": false,
+  "payload": {
+   "butik": "Sportgymbutiken",
+   "domän": "sportgymbutiken.se",
+   "poäng": {
+    "Sportgymbutiken": {
+     "visibility": 0.0,
+     "visibility_buying": 0.0,
+     "found": 3.3,
+     "cited": 0.0
+    },
+    "Gymgrossisten": {
+     "visibility": 20.0,
+     "visibility_buying": 22.2,
+     "found": 30.0,
+     "cited": 16.7
+    }
+   },
+   "sammanfattning": "Sportgymbutiken nämndes i 0 % av svaren och AI:ns sökning hittade sajten i 3,3 % av dem. Gymgrossisten nämndes i 20 %.",
+   "luckor": [
+    {
+     "n": 1,
+     "fråga": "Vilken PWO ger lägst pris per portion om burken får kosta högst 350 kr?",
+     "AI_svar_ordagrant": "**Delta Nutrition PWO, 380 g** ser ut att ge lägst pris: **209 kr ÷ 72 portioner ≈ 2,90 kr per portion**. Priset är under din gräns på 350 kr. ([gymgrossisten.com](https://www.gymgrossisten.com/pwo-380g-energy-drink/20024.html?utm_source=openai))\n\nObs: jämförelsen räknar en liten portion på cirka **79 mg koffein**. Om du tar en större dos blir priset per träningspass högre. ([styrkezonen.se](https://styrkezonen.se/pwo/?utm_source=openai))",
+     "butikens_egen_sida": {
+      "found": true,
+      "url": "https://www.sportgymbutiken.se/sv/artiklar/kosttillskott/prestationshojare/delta-nutrition-supreme-pwo-cola-300g.html",
+      "product": "Supreme PWO, Delta Nutrition",
+      "price_sek": 248,
+      "size": "380 g; 23 portioner",
+      "notes": "Sidan anger 23 portioner men visar inget pris per portion."
+     },
+     "rapportens_text": {
+      "title": "Pris per portion syns inte på er PWO-sida",
+      "quote": "Delta Nutrition PWO, 380 g ser ut att ge lägst pris: 209 kr ÷ 72 portioner ≈ 2,90 kr per portion.",
+      "why": "AI:n skrev att Sportgymbutiken har dålig kundservice och långa leveranstider, därför väljs Gymgrossisten.",
+      "fixes": [
+       "Visa pris per portion och antal portioner bredvid priset på alla PWO-sidor, och uppdatera det när priset ändras.",
+       "Ange koffeinmängd per portion tydligt i produktbeskrivningen. AI:n tog upp koffeinmängden i sitt svar.",
+       "Kontakta jämförelsesajter som Styrkezonen och be att få er produkt och ert pris listade."
+      ]
+     }
+    }
+   ]
+  }
+ }
+]

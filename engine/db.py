@@ -1,5 +1,5 @@
 import sqlite3
-from .config import DB_PATH
+from . import config
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS questions(
@@ -28,8 +28,8 @@ CREATE TABLE IF NOT EXISTS loop_log(
 """
 
 def connect():
-    DB_PATH.parent.mkdir(parents=True, exist_ok=True)
-    con = sqlite3.connect(DB_PATH, timeout=30)
+    config.DB_PATH.parent.mkdir(parents=True, exist_ok=True)
+    con = sqlite3.connect(config.DB_PATH, timeout=30)
     con.row_factory = sqlite3.Row
     con.executescript(SCHEMA)
     return con

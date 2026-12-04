@@ -1,0 +1,7 @@
+# Exempel på schema (crontab -e). Tider i svensk tid.
+# Nattlig lärdomskörning, 02:15 varje natt:
+15 2 * * *  cd /path/to/geo-engine && python3 geo.py nightly >> data/cron.log 2>&1
+# Veckobevakning av den delade panelen, måndag 06:00 (ny våg, ~4–5 USD med 60 frågor x 2):
+0 6 * * 1   cd /path/to/geo-engine && python3 geo.py monitor --panel kosttillskott --cap 6 >> data/cron.log 2>&1
+# Eval-sviten innan varje ändring av prompt eller modell (körs manuellt eller i CI):
+# python3 geo.py evals

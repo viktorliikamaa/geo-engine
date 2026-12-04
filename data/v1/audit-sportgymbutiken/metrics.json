@@ -1,0 +1,171 @@
+{
+ "n_answers": 30,
+ "n_questions": 30,
+ "stores": {
+  "Sportgymbutiken": {
+   "visibility": 0.0,
+   "visibility_buying": 0.0,
+   "found": 3.3,
+   "cited": 0.0,
+   "first": 0.0
+  },
+  "Gymgrossisten": {
+   "visibility": 20.0,
+   "visibility_buying": 22.2,
+   "found": 30.0,
+   "cited": 16.7,
+   "first": 0.0
+  },
+  "Proteinbolaget": {
+   "visibility": 23.3,
+   "visibility_buying": 22.2,
+   "found": 50.0,
+   "cited": 23.3,
+   "first": 3.3
+  },
+  "Tillskottsbolaget": {
+   "visibility": 10.0,
+   "visibility_buying": 11.1,
+   "found": 20.0,
+   "cited": 10.0,
+   "first": 0.0
+  }
+ },
+ "by_category": {
+  "aminosyror": {
+   "Sportgymbutiken": 0.0,
+   "Gymgrossisten": 25.0,
+   "Proteinbolaget": 25.0,
+   "Tillskottsbolaget": 0.0
+  },
+  "gainers & måltider": {
+   "Sportgymbutiken": 0.0,
+   "Gymgrossisten": 25.0,
+   "Proteinbolaget": 25.0,
+   "Tillskottsbolaget": 0.0
+  },
+  "kreatin": {
+   "Sportgymbutiken": 0.0,
+   "Gymgrossisten": 20.0,
+   "Proteinbolaget": 20.0,
+   "Tillskottsbolaget": 0.0
+  },
+  "protein": {
+   "Sportgymbutiken": 0.0,
+   "Gymgrossisten": 0.0,
+   "Proteinbolaget": 40.0,
+   "Tillskottsbolaget": 20.0
+  },
+  "pwo": {
+   "Sportgymbutiken": 0.0,
+   "Gymgrossisten": 50.0,
+   "Proteinbolaget": 25.0,
+   "Tillskottsbolaget": 50.0
+  },
+  "sportnäring": {
+   "Sportgymbutiken": 0.0,
+   "Gymgrossisten": 0.0,
+   "Proteinbolaget": 25.0,
+   "Tillskottsbolaget": 0.0
+  },
+  "vitaminer": {
+   "Sportgymbutiken": 0.0,
+   "Gymgrossisten": 25.0,
+   "Proteinbolaget": 0.0,
+   "Tillskottsbolaget": 0.0
+  }
+ },
+ "other_merchants": [
+  [
+   "Svenskt Kosttillskott",
+   6
+  ],
+  [
+   "Bodystore",
+   3
+  ],
+  [
+   "Apotek Hjärtat",
+   3
+  ],
+  [
+   "MM Sports",
+   2
+  ],
+  [
+   "Apotea",
+   2
+  ],
+  [
+   "Bulk",
+   2
+  ],
+  [
+   "KoRo",
+   1
+  ],
+  [
+   "Apohem",
+   1
+  ]
+ ],
+ "top_domains": [
+  {
+   "domain": "proteinbolaget.se",
+   "share": 23,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "svensktkosttillskott.se",
+   "share": 20,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "gymgrossisten.com",
+   "share": 17,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "styrkezonen.se",
+   "share": 13,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "apotekhjartat.se",
+   "share": 10,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "tillskottsbolaget.se",
+   "share": 10,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "mmsports.se",
+   "share": 7,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "apotea.se",
+   "share": 7,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "apotek.se",
+   "share": 7,
+   "type": "återförsäljare"
+  },
+  {
+   "domain": "gymshoppen.se",
+   "share": 7,
+   "type": "återförsäljare"
+  }
+ ],
+ "source_types": {
+  "återförsäljare": 62,
+  "varumärke/tillverkare": 15,
+  "vetenskap/myndighet": 12,
+  "prisjämförelse": 6,
+  "test/recension/media": 4
+ }
+}

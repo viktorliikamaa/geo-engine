@@ -1,0 +1,413 @@
+{
+ "store": {
+  "name": "Svenskt Kosttillskott",
+  "domain": "svensktkosttillskott.se"
+ },
+ "competitors": [
+  {
+   "name": "Proteinbolaget",
+   "domain": "proteinbolaget.se"
+  },
+  {
+   "name": "Gymgrossisten",
+   "domain": "gymgrossisten.com"
+  },
+  {
+   "name": "Kronans Apotek",
+   "domain": "kronansapotek.se"
+  }
+ ],
+ "panel": {
+  "id": "kosttillskott",
+  "wave": "2026-12-04",
+  "n_answers": 120,
+  "n_questions": 60,
+  "model": "gpt-6-luna",
+  "vertical": "kosttillskott och sportnäring"
+ },
+ "scores": {
+  "Svenskt Kosttillskott": {
+   "visibility": 5.0,
+   "visibility_buying": 5.5,
+   "found": 18.3,
+   "cited": 3.3
+  },
+  "Proteinbolaget": {
+   "visibility": 12.5,
+   "visibility_buying": 13.6,
+   "found": 49.2,
+   "cited": 12.5
+  },
+  "Gymgrossisten": {
+   "visibility": 11.7,
+   "visibility_buying": 12.7,
+   "found": 36.7,
+   "cited": 6.7
+  },
+  "Kronans Apotek": {
+   "visibility": 6.7,
+   "visibility_buying": 7.3,
+   "found": 12.5,
+   "cited": 6.7
+  }
+ },
+ "by_category": {
+  "aminosyror": {
+   "Svenskt Kosttillskott": 20.0,
+   "Proteinbolaget": 20.0,
+   "Gymgrossisten": 10.0,
+   "Kronans Apotek": 0.0
+  },
+  "gainer och måltidsersättning": {
+   "Svenskt Kosttillskott": 0.0,
+   "Proteinbolaget": 16.7,
+   "Gymgrossisten": 25.0,
+   "Kronans Apotek": 0.0
+  },
+  "kolhydrater och sportdryck": {
+   "Svenskt Kosttillskott": 0.0,
+   "Proteinbolaget": 7.1,
+   "Gymgrossisten": 0.0,
+   "Kronans Apotek": 0.0
+  },
+  "kreatin": {
+   "Svenskt Kosttillskott": 0.0,
+   "Proteinbolaget": 14.3,
+   "Gymgrossisten": 28.6,
+   "Kronans Apotek": 0.0
+  },
+  "omega-3": {
+   "Svenskt Kosttillskott": 8.3,
+   "Proteinbolaget": 0.0,
+   "Gymgrossisten": 0.0,
+   "Kronans Apotek": 16.7
+  },
+  "proteinbars och snacks": {
+   "Svenskt Kosttillskott": 7.1,
+   "Proteinbolaget": 28.6,
+   "Gymgrossisten": 21.4,
+   "Kronans Apotek": 0.0
+  },
+  "proteinpulver": {
+   "Svenskt Kosttillskott": 6.2,
+   "Proteinbolaget": 0.0,
+   "Gymgrossisten": 12.5,
+   "Kronans Apotek": 12.5
+  },
+  "pwo och energi": {
+   "Svenskt Kosttillskott": 7.1,
+   "Proteinbolaget": 28.6,
+   "Gymgrossisten": 7.1,
+   "Kronans Apotek": 7.1
+  },
+  "vitaminer och mineraler": {
+   "Svenskt Kosttillskott": 0.0,
+   "Proteinbolaget": 0.0,
+   "Gymgrossisten": 0.0,
+   "Kronans Apotek": 21.4
+  }
+ },
+ "assortment": [
+  {
+   "name": "Proteinpulver",
+   "products": [
+    "Core Whey Protein, 1 kg – 399 kr. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/proteintillskott/protein-pulver?utm_source=openai))",
+    "Core Casein, 750 g – 299 kr. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/proteintillskott/protein-pulver?utm_source=openai))",
+    "Healthwell Ärtprotein EKO, 500 g – 179 kr. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/proteintillskott/protein-pulver?utm_source=openai))"
+   ]
+  },
+  {
+   "name": "Kreatin",
+   "products": [
+    "RAW Creatine Monohydrate, 500 g – 239 kr. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/traningstillskott/fore-traning/kreatin?utm_source=openai))",
+    "Holistic Kreatin, 400 g – 283 kr. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/traningstillskott/fore-traning/kreatin?utm_source=openai))"
+   ]
+  },
+  {
+   "name": "PWO och energi",
+   "products": [
+    "Core PWO Zero, 180 g – 181 kr (visat kampanjpris). ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/traningstillskott/fore-traning/pwo?utm_source=openai))",
+    "RAW Rampage, 500 g – 236 kr (visat kampanjpris). ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/traningstillskott/fore-traning/pwo?utm_source=openai))"
+   ]
+  },
+  {
+   "name": "Aminosyror",
+   "products": [
+    "Core EAA Powder, 400 g – 202 kr (visat kampanjpris). ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/traningstillskott/aminosyror/eaa?utm_source=openai))",
+    "RAW Extreme EAA, 400 g – 202 kr (visat kampanjpris). ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/traningstillskott/aminosyror/eaa?utm_source=openai))"
+   ]
+  },
+  {
+   "name": "Vitaminer och mineraler",
+   "products": [
+    "Healthwell Multivitamin Kvinna, 90 kaps – 239 kr. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/vitamin-och-mineraltillskott?utm_source=openai))",
+    "Core Vitamin C 1000+, 90 tabletter – 169 kr. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/vitamin-och-mineraltillskott?utm_source=openai))"
+   ]
+  },
+  {
+   "name": "Omega-3",
+   "products": [
+    "Healthwell Omega-3 Fiskolja, 120 kaps – 99 kr. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/healthwell-omega-3-fiskolja?utm_source=openai))",
+    "Core Omega-3+, 120 kaps – 155 kr. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/core-omega-3-plus?utm_source=openai))"
+   ]
+  },
+  {
+   "name": "Kolhydrater och sportdryck",
+   "products": [
+    "Core Sports Drink+, 1 kg – 259 kr. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/traningstillskott/under-traning/sportdryck?utm_source=openai))",
+    "Vitargo +Electrolyte, 750 g – 283 kr. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/traningstillskott/under-traning/sportdryck?utm_source=openai))"
+   ]
+  },
+  {
+   "name": "Gainer, måltidsersättning och bars",
+   "products": [
+    "Core Gainer, 1,6 kg – 289 kr. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/traningstillskott/efter-traning/gainers?utm_source=openai))",
+    "Complete Meal Jordgubb, pris från 229 kr (storlek framgick inte i listningen). ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/diet/maltidsersattning?utm_source=openai))",
+    "Core Protein Bar 2.0, 1 st – 24 kr. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/traningstillskott/efter-traning?utm_source=openai))"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "question": "Kan du rekommendera ett veganskt proteinpulver med vaniljsmak, runt 1 kg och helst under 350 kr?",
+   "intent": "recommendation",
+   "category": "proteinpulver",
+   "answer_id": 1,
+   "competitors": [
+    "Kronans Apotek"
+   ],
+   "shown": [
+    {
+     "product": "Better You Ärt- och Havreprotein Vanilj",
+     "brand": "Better You",
+     "merchant": "Kronans Apotek",
+     "price_sek": 260.0,
+     "size": "1 kg"
+    },
+    {
+     "product": "KoRo Veganskt proteinpulver vanilj",
+     "brand": "KoRo",
+     "merchant": "KoRo",
+     "price_sek": 270.0,
+     "size": "1 kg"
+    }
+   ],
+   "cited": [
+    {
+     "url": "https://www.kronansapotek.se/Kost-och-halsa/Kosttillskott/Proteinpulver/Veganskt-proteinpulver/c/veganskt-proteinpulver/",
+     "domain": "kronansapotek.se",
+     "title": "Veganskt proteinpulver - för träning & återhämtning | Kronans Apotek"
+    },
+    {
+     "url": "https://www.koro.com/se/veganskt-proteinpulver-vanilj-1-kg",
+     "domain": "koro.com",
+     "title": "Veganskt proteinpulver vanilj 1 kg | KoRo"
+    }
+   ],
+   "own": {
+    "n": 1,
+    "found": true,
+    "url": "https://www.svensktkosttillskott.se/core-plant-protein",
+    "product": "Core Plant Protein, Vanilj Stevia",
+    "price_sek": 289,
+    "size": "1 kg",
+    "notes": "Samma typ, vaniljsmak och mängd som efterfrågat; sidan anger att produkten är vegansk. Priset 289 kr visas som tidigare pris, medan sidan också visar en kampanj på 217 kr som gällde till 30/11. Kampanjen har passerat, så aktuellt pris är osäkert. Jämförpris visas för kampanjpriset; lager och leveransstatus framgår inte i den åtkomliga sidinformationen. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/core-plant-protein))"
+   },
+   "title": "Oklart pris på veganskt vaniljprotein",
+   "quote": "**Jag skulle välja Better You Ärt- och Havreprotein Vanilj, 1 kg.**",
+   "why": "AI-svaret rekommenderar Kronans Apotek med en produkt som matchar smak och mängd och anges kosta 260 kr. I granskningen matchade även ert Core Plant Protein frågan, men sidan visade en passerad kampanj och ett tidigare pris, så aktuellt pris var osäkert. Underlaget visar inte att AI:n såg er sida i den körningen.",
+   "fixes": [
+    "Ta bort den passerade kampanjen och visa ett tydligt aktuellt pris för varianten Vanilj Stevia, 1 kg.",
+    "Samla uppgifterna vegansk, vaniljsmak, vikt och aktuellt pris nära köpknappen så att det är lätt att se vad samma variant innehåller och kostar.",
+    "Visa tydlig lagerstatus och leveransinformation även i sidans läsbara produkttext."
+   ]
+  },
+  {
+   "question": "Vilket osmaksatt kreatinmonohydrat på 300–500 g rekommenderar du för under 250 kr?",
+   "intent": "recommendation",
+   "category": "kreatin",
+   "answer_id": 9,
+   "competitors": [
+    "Gymgrossisten"
+   ],
+   "shown": [
+    {
+     "product": "Kreatin Monohydrat",
+     "brand": "Star Nutrition",
+     "merchant": "Gymgrossisten",
+     "price_sek": 129.0,
+     "size": "500 g"
+    }
+   ],
+   "cited": [
+    {
+     "url": "https://www.gymgrossisten.com/kreatin-monohydrat-500-g/609.html?utm_source=openai",
+     "domain": "gymgrossisten.com",
+     "title": "Köp Kreatin Monohydrat 500 g | Gymgrossisten"
+    }
+   ],
+   "own": {
+    "n": 2,
+    "found": true,
+    "url": "https://www.svensktkosttillskott.se/core-creatine",
+    "product": "Core Creatine, Natural",
+    "price_sek": 159,
+    "size": "300 g",
+    "notes": "Sidan anger rent kreatinmonohydrat och har alternativet Natural, vilket bäst motsvarar osmaksatt; storleken och priset matchar önskemålet. Jämförpris: 530 kr/kg. Lagerstatus och leveransinformation framgår inte i den åtkomliga produktinformationen. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/core-creatine))"
+   },
+   "title": "Förtydliga det osmaksatta kreatinalternativet",
+   "quote": "**Jag rekommenderar Star Nutrition Kreatin Monohydrat, 500 g.**",
+   "why": "AI-svaret lyfter Gymgrossistens alternativ med 500 g för 129 kr och beskriver det som osmaksatt och utan tillsatser. I granskningen matchade ert Core Creatine, Natural på 300 g för 159 kr också frågans storlek och budget, men lagerstatus och leveransinformation framgick inte i den åtkomliga produktinformationen. Det visar en skillnad i underlaget, inte att AI:n jämförde alternativen.",
+   "fixes": [
+    "Förtydliga vad smakvalet Natural betyder och ange uttryckligen om varianten är osmaksatt.",
+    "Visa rent kreatinmonohydrat, 300 g, aktuellt pris och jämförpris tillsammans för den valda varianten.",
+    "Lägg till tydlig lagerstatus och leveransinformation i produkttexten."
+   ]
+  },
+  {
+   "question": "Kan du tipsa om koffeintabletter på 100 mg i en burk med minst 100 tabletter från en svensk återförsäljare?",
+   "intent": "recommendation",
+   "category": "pwo och energi",
+   "answer_id": 26,
+   "competitors": [
+    "Kronans Apotek"
+   ],
+   "shown": [
+    {
+     "product": "Koffein 100 mg",
+     "brand": "BioSalma",
+     "merchant": "Kronans Apotek",
+     "price_sek": 55.0,
+     "size": "200 tabletter"
+    }
+   ],
+   "cited": [
+    {
+     "url": "https://www.kronansapotek.se/biosalma-koffein-100mg/p/01505076/",
+     "domain": "kronansapotek.se",
+     "title": "Köp BioSalma Koffein 100mg Tabletter 200 st på Kronans Apotek | Kronans Apotek"
+    }
+   ],
+   "own": {
+    "n": 3,
+    "found": true,
+    "url": "https://www.svensktkosttillskott.se/biosalma-koffein-100-mg",
+    "product": "BioSalma Koffein 100 mg",
+    "price_sek": 77,
+    "size": "200 tabletter",
+    "notes": "Varje tablett innehåller 100 mg koffein; burken har minst 100 tabletter. Jämförpris: 0,39 kr/tablett. Sidan anger i lager och visar leveransalternativ samt att varan skickas omgående. ([svensktkosttillskott.se](https://www.svensktkosttillskott.se/biosalma-koffein-100-mg))"
+   },
+   "title": "Gör koffeintabletterna lättare att jämföra",
+   "quote": "**BioSalma Koffein 100 mg, 200 tabletter** verkar passa bäst: burk, 100 mg per tablett och dubbelt så många tabletter som du efterfrågar.",
+   "why": "AI-svaret rekommenderar Kronans Apotek och anger 55 kr samt webblager för BioSalma Koffein 100 mg, 200 tabletter. I granskningen fanns samma produkt hos er för 77 kr, med lagerstatus och leveransinformation, så konkurrenten hade ett lägre angivet pris i underlaget. Det finns däremot inget belägg för att AI:n såg ert erbjudande och valde bort det.",
+   "fixes": [
+    "Samla 100 mg per tablett, 200 tabletter, aktuellt pris och jämförpris tydligt nära köpknappen.",
+    "Behåll lagerstatus, leveransalternativ och uppgiften om omgående utskick tydliga och uppdaterade.",
+    "Länka till produkten från en relevant kategorisida med en beskrivande länktext som innehåller produktnamn, styrka och antal tabletter."
+   ]
+  }
+ ],
+ "summary": "Svenskt Kosttillskott nämns i 5% av svaren, hittas av AI:ns sökning i 18,3% och länkas som källa i 3,3%. I granskningen hittade vi tre produkter i ert sortiment som matchade frågorna. I de sparade AI-svaren rekommenderades andra återförsäljare och er butik nämndes inte.",
+ "review": {
+  "scores": {
+   "konkret": 4,
+   "sant": 4,
+   "saljande": 3
+  },
+  "issues": [
+   {
+    "gap": 0,
+    "severity": "minor",
+    "problem": "Sammanfattningen skiljer inte tydligt på hela mätningen och de tre utvalda svaren. Det framgår inte heller hur många svar procenttalen bygger på eller hur måtten definieras.",
+    "fix": "Ange antalet svar och förklara vad som räknas som synlighet, träff och källhänvisning. Skriv sedan: ”I de tre sparade svaren nedan rekommenderades andra återförsäljare och Svenskt Kosttillskott nämndes inte.”"
+   },
+   {
+    "gap": 1,
+    "severity": "minor",
+    "problem": "Formuleringen att Core Plant Protein ”matchade frågan” är bredare än underlaget: produkten matchade typ, smak och vikt, men det gick inte att bekräfta att det aktuella priset låg under önskemålet på 350 kr.",
+    "fix": "Nämn vilka egenskaper som matchade och skriv att det inte gick att bekräfta om det aktuella priset låg under 350 kr."
+   },
+   {
+    "gap": 3,
+    "severity": "minor",
+    "problem": "Åtgärderna fokuserar på att förtydliga produktsidan, men underlaget visar inte att uppgifterna är svåra att hitta. Den tydligaste köpnära skillnaden är i stället priset på samma produkt: 55 kr enligt AI-svaret mot 77 kr på butikens sida.",
+    "fix": "Kontrollera först aktuellt pris och frakt för samma burk hos båda butikerna. Om skillnaden kvarstår, bedöm om ni ska justera priset eller lyfta en verifierad leveransfördel nära köpknappen. Beskriv inte priset som orsaken till att AI:n rekommenderade konkurrenten."
+   }
+  ],
+  "pass": true,
+  "gaps_hash": "2e2bba288807"
+ },
+ "sources": {
+  "top_domains": [
+   {
+    "domain": "proteinbolaget.se",
+    "share": 12.5
+   },
+   {
+    "domain": "kronansapotek.se",
+    "share": 6.7
+   },
+   {
+    "domain": "biowell.se",
+    "share": 6.7
+   },
+   {
+    "domain": "gymgrossisten.com",
+    "share": 6.7
+   },
+   {
+    "domain": "prisjakt.nu",
+    "share": 5.8
+   },
+   {
+    "domain": "prisgrisen.se",
+    "share": 5.0
+   },
+   {
+    "domain": "ecosupplements.se",
+    "share": 5.0
+   },
+   {
+    "domain": "livsmedelsverket.se",
+    "share": 5.0
+   }
+  ],
+  "other_merchants": [
+   [
+    "BioWell",
+    6
+   ],
+   [
+    "Bodystore",
+    6
+   ],
+   [
+    "Apotea",
+    5
+   ],
+   [
+    "Tillskottsbolaget",
+    5
+   ],
+   [
+    "Apotek Hjärtat",
+    5
+   ],
+   [
+    "Myprotein",
+    4
+   ],
+   [
+    "MEDS",
+    4
+   ],
+   [
+    "Golden Athlete",
+    4
+   ]
+  ],
+  "with_citation": 100.0
+ },
+ "cost_usd": 0.2018,
+ "created": "2026-12-04T12:01:57+00:00"
+}

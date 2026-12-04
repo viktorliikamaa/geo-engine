@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "audit.json",
+  "type": "object",
+  "required": ["store", "competitors", "panel", "scores", "by_category", "gaps", "summary", "review", "sources", "cost_usd", "created"],
+  "properties": {
+    "store": {"type": "object", "required": ["name", "domain"], "properties": {"name": {"type": "string", "minLength": 1}, "domain": {"type": "string", "minLength": 3}}},
+    "competitors": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "object", "required": ["name"], "properties": {"name": {"type": "string"}, "domain": {"type": ["string", "null"]}}}},
+    "panel": {"type": "object", "required": ["id", "wave", "model", "n_questions", "n_answers"],
+      "properties": {"n_questions": {"type": "integer", "minimum": 1}, "n_answers": {"type": "integer", "minimum": 1}}},
+    "scores": {"type": "object", "minProperties": 4, "additionalProperties": {"type": "object",
+      "required": ["visibility", "visibility_buying", "found", "cited"],
+      "properties": {"visibility": {"type": "number", "minimum": 0, "maximum": 100}, "visibility_buying": {"type": "number"},
+                     "found": {"type": ["number", "null"]}, "cited": {"type": ["number", "null"]}}}},
+    "by_category": {"type": "object"},
+    "gaps": {"type": "array", "maxItems": 3, "items": {"type": "object",
+      "required": ["question", "intent", "category", "answer_id", "quote", "title", "why", "fixes", "shown", "own"],
+      "properties": {"quote": {"type": "string", "minLength": 10}, "fixes": {"type": "array", "minItems": 2, "maxItems": 3}}}},
+    "summary": {"type": "string", "minLength": 20},
+    "review": {"type": "object", "required": ["pass", "scores", "issues"], "properties": {"pass": {"const": true}}},
+    "sources": {"type": "object"},
+    "cost_usd": {"type": "number"},
+    "created": {"type": "string"}
+  }
+}
