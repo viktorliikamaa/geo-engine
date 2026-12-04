@@ -56,3 +56,28 @@ input-tokens (~24 000 tokens per svar). Extraktion och analys är nästan gratis
 2. Kör om med en större OpenAI-modell när rate limit tillåter.
 3. Dubbla antalet pris- och köpfrågor, och upptäck butiker automatiskt.
 4. Spara mätningen veckovis för att se trender (det är där vallgraven byggs).
+
+# Audit 1: Sportgymbutiken, 2026-12-04
+
+30 skräddarsydda köpfrågor × 1 körning mot Gymgrossisten, Proteinbolaget, Tillskottsbolaget.
+Rapport: `reports/audit-sportgymbutiken.html`.
+
+| Steg | Kostnad |
+|---|---:|
+| Sortiment (luna + webbsök på butikens domän) | 0,02 USD |
+| Frågor (sol) | 0,02 USD |
+| 30 AI-svar (luna + webbsök, 3,1 sökningar/svar) | 0,98 USD |
+| Extraktion | 0,004 USD |
+| Luckor: uppslag av egna produktsidor + diagnos (luna + sol) | 0,07 USD |
+| **Totalt** | **1,10 USD** |
+
+Resultat: Sportgymbutiken 0 % synlighet, sajten hittad av sökningen i 3 % av svaren.
+Proteinbolaget 23 % (hittad i 50 %), Gymgrossisten 20 %, Tillskottsbolaget 10 %.
+
+Lärdomar:
+- Luckanalysen är det som säljer. Exempel: samma Delta Nutrition PWO 380 g kostar 248 kr hos
+  Sportgymbutiken och 209 kr hos Gymgrossisten, och Sportgymbutiken visar inte pris per portion
+  medan AI:n använde en jämförelsesajt för just pris per dos.
+- 1 körning per fråga räcker för en säljöppnare (riktningen är tydlig), men inte för att mäta effekt
+  av åtgärder. Bevakningen bör köra 2–3 gånger per fråga.
+- Webbsöket är nästan hela kostnaden (~0,01 USD per sökning). Vill vi under 1 USD: 26 frågor.

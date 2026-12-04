@@ -3,7 +3,8 @@ import json, os, threading, time
 from datetime import datetime, timezone
 from pathlib import Path
 import requests
-from .config import PRICES, WEB_SEARCH_PER_CALL, BUDGET_USD, ROOT
+from . import config
+from .config import PRICES, WEB_SEARCH_PER_CALL, ROOT
 from .db import connect
 
 _lock = threading.Lock()
@@ -35,8 +36,8 @@ def spent_usd():
 
 def check_budget():
     s = spent_usd()
-    if s >= BUDGET_USD:
-        raise BudgetExceeded(f"Budgettaket {BUDGET_USD} USD är nått (förbrukat {s:.2f} USD)")
+    if s >= config.BUDGET_USD:
+        raise BudgetExceeded(f"Budgettaket {config.BUDGET_USD} USD är nått (förbrukat {s:.2f} USD)")
     return s
 
 

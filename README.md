@@ -27,13 +27,37 @@ Viktiga principer:
   (t.ex. "exakt 50 frågor, minst 5 per intention, inga butiksnamn i frågorna").
 - **Rätt modell till rätt jobb.**
   - Planering och granskning (frågor, slutsatser i rapporten): `gpt-6.1-sol`
-  - Den mätta "konsument-AI:n": `gpt-6.1-terra` med webbsök, plats Sverige
+  - Den mätta "konsument-AI:n": `gpt-6-luna` med webbsök, plats Sverige (`gpt-6.1-terra` när kontots gräns tillåter)
   - Smal extraktion och klassning (vår "Haiku"): `gpt-6-luna`
 - **Den dyra delen är vanlig kod**, inte en agent. Den ska vara förutsägbar.
 - **Återupptagbart.** Avbryt när som helst; färdiga svar körs aldrig om.
 - **Brus.** Varje fråga ställs 3 gånger. Vi mäter andel av svaren, inte placering.
 
-## Kör
+## Gratis audit för en butik (säljöppnaren)
+
+Ett kommando: butik + 3 konkurrenter in, en färdig svensk rapport ut.
+
+```bash
+python audit.py --store Sportgymbutiken --domain sportgymbutiken.se \
+    --competitor Gymgrossisten=gymgrossisten.com \
+    --competitor Proteinbolaget=proteinbolaget.se \
+    --competitor Tillskottsbolaget=tillskottsbolaget.se
+```
+
+Steg (samma self loop: kör, kontrollera, max 3 varv, budgettak):
+
+1. **assortment**: AI med webbsök begränsad till butikens domän läser av sortimentet.
+2. **questions**: planeringsmodellen skriver 30 köpfrågor utifrån sortimentet (minst 70 % köpnära, inga butiksnamn).
+3. **observe**: varje fråga ställs till AI:n med webbsök (`--runs` för fler körningar).
+4. **extract**: arbetarmodellen plockar ut butiker, produkter, priser.
+5. **gaps**: de 3 köpnära frågorna där butiken saknas men konkurrenter syns. AI:n letar upp
+   butikens egen motsvarande produktsida, och planeringsmodellen skriver varför + åtgärder.
+6. **report**: `reports/audit-<butik>.html`.
+
+Kostnad: ca 1,10 USD per audit med 30 frågor (tak 1,20 USD, `--budget`). Avbryt och kör
+samma kommando igen för att fortsätta. Data per audit i `data/audits/<butik>/audit.db`.
+
+## Kör hela marknadsstudien (v1)
 
 ```bash
 cp .env.example .env          # lägg in OPENAI_API_KEY
