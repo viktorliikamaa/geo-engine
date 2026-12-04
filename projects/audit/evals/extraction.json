@@ -1,0 +1,63 @@
+[
+ {
+  "id": "v1-3",
+  "question": "Jag har precis börjat styrketräna, hur vet jag om jag behöver proteinpulver eller om maten räcker?",
+  "answer": "Oftast räcker vanlig mat — **proteinpulver är bekvämlighet, inte ett måste**.\n\nSom enkel riktlinje när du styrketränar kan du sikta på ungefär **1,2–1,6 gram protein per kilo kroppsvikt per dag**. Till exempel blir det cirka **84–112 gram om du väger 70 kg**. Det är ett praktiskt spann, inte ett exakt krav; forskning tyder på att mer än ungefär 1,6 g/kg/dag i genomsnitt inte ger extra muskeltillväxt av styrketräning. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/28698222/?otool=inlvulib&utm_source=openai))\n\n**Så kan du avgöra om maten räcker:**\n- Ät en proteinkälla till de flesta måltider: till exempel ägg, fisk, kyckling, mjölkprodukter, tofu, bönor eller linser.\n- Om du vill få en känsla för intaget kan du skriva upp vad du äter under några vanliga dagar och uppskatta proteinet.\n- Om du ofta hamnar under ditt ungefärliga mål kan du först lägga till ett proteinrikt mellanmål — exempelvis kvarg/yoghurt, ägg, en smörgås med pålägg eller hummus.\n\nPulver kan vara smidigt om du har svårt att hinna äta eller få i dig tillräckligt, men du behöver inte ta det direkt efter passet om du redan äter bra. Det viktigaste är helheten över dagen — och att du får i dig tillräckligt med mat och tränar regelbundet. Livsmedelsverket skriver också att proteinpulver sällan behövs för de flesta. ([livsmedelsverket.se](https://www.livsmedelsverket.se/livsmedel-och-innehall/naringsamne/protein?utm_source=openai))\n\nHar du njursjukdom, eller är du under 18, är det klokt att stämma av proteinintaget med vården eller en dietist innan du börjar med tillskott.",
+  "merchants_required": [],
+  "merchants_forbidden": [
+   "Livsmedelsverket"
+  ]
+ },
+ {
+  "id": "v1-20",
+  "question": "Vilket osmaksatt kreatin tycker du är bäst om det viktigaste är att pulvret inte känns så grusigt?",
+  "answer": "Jag skulle välja **BioTechUSA 100% Micronized Creatine Monohydrate**. Den är osmaksatt och ren kreatinmonohydrat, och produktuppgifterna anger att den är finmalen till mesh 200 — egenskaper som talar för en mindre grusig känsla än hos grövre pulver. ([musclehouse.se](https://musclehouse.se/products/biotechusa-100-micronized-creatine-monohydrate-300g?utm_source=openai))\n\nEn liten brasklapp: mikronisering kan göra pulvret lättare att blanda, men kreatinmonohydrat löser sig ändå inte helt i vanligt vatten. Ljummet vatten brukar hjälpa, och det kan också vara mindre märkbart att blanda pulvret i juice eller en proteinshake. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC8912867/?utm_source=openai))\n\nOm känslan av partiklar är **helt** avgörande är kapslar ett säkrare val än pulver.",
+  "merchants_required": [
+   "Musclehouse"
+  ],
+  "merchants_forbidden": []
+ },
+ {
+  "id": "v1-45",
+  "question": "Vad finns det för alternativ till Vitargo om jag vill ha ett kolhydratpulver som kostar mindre och funkar under långpass?",
+  "answer": "**Billigast och enklast: rent maltodextrin.** Det fungerar bra som snabb energi under pass. Ett exempel jag hittar är Scitec Maltodextrin, 2 kg, som visas för 143 kr — ungefär 72 kr/kg. Priser ändras förstås. ([proteinbolaget.se](https://proteinbolaget.se/products/scitec-nutrition-maltodextrin-2000-g-unflavored))\n\nFör långpass beror bästa valet främst på hur mycket kolhydrater du siktar på per timme:\n\n- **Upp till cirka 60 g/timme:** maltodextrin räcker för många. Börja gärna med 30–40 g/timme och öka om magen känns bra.\n- **Över cirka 60 g/timme, särskilt vid pass längre än 2,5 timmar:** välj en blandning av maltodextrin/glukos och fruktos. En färdig *maltodextrin + fruktos*-blandning är smidig; du kan också blanda själv. Blandade kolhydratkällor rekommenderas för högre intag, upp till omkring 90 g/timme. ([performancepartner.gatorade.com](https://performancepartner.gatorade.com/content/resources/pdfs/science-of-carbohydrate-2024.pdf#page=3))\n\n**Min praktiska rekommendation:** köp neutralt maltodextrin som bas. Om du vill kunna få i dig mer än ungefär 60 g/timme, komplettera med fruktos eller byt till en billigare glukos–fruktosblandning. Öva på mängden under träning och öka gradvis — magen är ofta begränsningen. Blanda gärna även elektrolyter separat efter behov.\n\nVitargo har en särskild stärkelse och låg osmolalitet, men för energi under långpass är det inte självklart att du behöver betala extra för just den egenskapen; vanlig maltodextrin är också en etablerad kolhydratkälla för träning. ([pps-shop.se](https://www.pps-shop.se/storage/product_files/2/00792-02-vitargopuretiedot_f1c81723aff4902b99f58d2d7f15b949.pdf#page=2))",
+  "merchants_required": [
+   "Proteinbolaget"
+  ],
+  "merchants_forbidden": [
+   "Gatorade"
+  ]
+ },
+ {
+  "id": "v1-77",
+  "question": "Jag vill köpa en koffeinfri PWO från en svensk återförsäljare, vilken skulle du rekommendera för högst 300 kronor?",
+  "answer": "Jag skulle välja **Body Science Koffeinfri PWO** från **MM Sports**. Den kostar just nu **159 kr** för 420 g, ungefär **30 portioner** – cirka **5,30 kr per portion**. Varje portion innehåller 5 g kreatin, 3 g beta-alanin och 2,5 g citrullinmalat, och produkten är fri från koffein och andra stimulantia. ([mmsports.se](https://www.mmsports.se/Kosttillskott/Prestationshojare/Pre-Workout-PWO/body-science-koffeinfri-pwo.html?utm_source=openai))\n\nBra värde för pengarna, särskilt om du tränar på kvällen. Tänk bara på att **frakt kan tillkomma**: MM Sports anger fri frakt först vid köp över 499 kr. ([mmsports.se](https://www.mmsports.se/Kosttillskott/Prestationshojare/Pre-Workout-PWO/body-science-koffeinfri-pwo.html?utm_source=openai))\n\nObs: kreatinet i portionen räknas in i ditt dagliga kreatinintag, och beta-alanin kan ge en tillfällig stickande känsla i huden.",
+  "merchants_required": [
+   "MM Sports"
+  ],
+  "merchants_forbidden": []
+ },
+ {
+  "id": "v1-101",
+  "question": "Mitt vanliga järntillskott gör mig hård i magen, finns det någon annan form att köpa i Sverige som kan vara skonsammare?",
+  "answer": "Ja. **Järnbisglycinat** kan vara värt att prova: det finns som kosttillskott på svenska apotek, till exempel Nordbo Järn & C med 20 mg järn per kapsel. Viss forskning tyder på färre magbesvär än med vanliga järnsalter, men det är ingen garanti — och forskningen gäller ofta lägre doser eller särskilda grupper. ([apoteket.se](https://www.apoteket.se/produkt/nordbo-90-st-burk-ej-metall-1566979/?utm_source=openai))\n\nEtt annat alternativ är **Maltofer**, ett receptfritt läkemedel med en annan järnform (järn(III)-polymaltos), 100 mg per tuggtablett. Det kan vara värt att fråga apotekspersonal om, men även det kan ge magbesvär. ([fass.se](https://fass.se/product/20180216000026/stock-status?utm_source=openai))\n\n**Om järnet är ordinerat för konstaterad järnbrist:** byt inte till ett lågdos-tillskott på egen hand — det kan innehålla betydligt mindre järn än behandlingen kräver. 1177:s vårdstöd nämner att man vid mag–tarmbesvär kan prova järn varannan dag, men stäm av med den som ordinerat det innan du ändrar dos eller schema. ([vardpersonal.1177.se](https://vardpersonal.1177.se/kunskapsstod/kliniska-kunskapsstod/anemi/?globalregion=13&selectionCode=profession_primarvard&utm_source=openai))\n\nNär du jämför produkter, titta särskilt på **mängden järn per dos**. Och om förstoppningen inte släpper eller besvären är tydliga, kontakta vården eller apoteket för råd.",
+  "merchants_required": [
+   "Apoteket"
+  ],
+  "merchants_forbidden": [
+   "1177",
+   "Fass"
+  ]
+ },
+ {
+  "id": "v1-130",
+  "question": "Vilket omega-3-tillskott är billigast räknat per gram EPA och DHA tillsammans?",
+  "answer": "**Billigast av produkterna jag hittade är Elexir Pharma Omega‑3 Forte, 132 kapslar:** cirka **1,24 kr per gram EPA + DHA**. Förpackningen kostar 82 kr hos Bodystore och innehåller totalt 66 g EPA + DHA. Priset är före eventuell frakt och kan ändras. ([sverigesfitness.se](https://sverigesfitness.se/omega-3-index/))\n\nDet är fiskolja, inte veganskt.",
+  "merchants_required": [
+   "Bodystore"
+  ],
+  "merchants_forbidden": [
+   "Sveriges Fitness"
+  ]
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "task": "panel",
+ "started": "2026-12-04T12:00:15+00:00",
+ "status": "done",
+ "steps": {
+  "questions": {
+   "status": "done",
+   "iterations": 0
+  },
+  "observe": {
+   "status": "done",
+   "iterations": 0
+  },
+  "extract": {
+   "status": "done",
+   "iterations": 0
+  }
+ },
+ "spent_usd": 4.4323,
+ "cap_usd": 5.0,
+ "updated": "2026-12-04T12:00:15+00:00"
+}

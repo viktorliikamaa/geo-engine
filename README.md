@@ -1,92 +1,81 @@
-# GEO Engine: AI Observation Engine v1
+# geo-engine
 
-Mäter hur AI-assistenter (just nu OpenAI med webbsök) rekommenderar svenska
-kosttillskottsbutiker. Svarar på fyra kommersiella frågor:
+Mäter om AI-assistenter (OpenAI med webbsök) rekommenderar svenska nätbutiker, och gör en
+gratis säljrapport per butik där varje påstående visar det sparade AI-svaret ordagrant.
 
-1. Rekommenderar AI oss?
-2. Vilka konkurrenter rekommenderas istället?
-3. Varför (vilka källor och produkter ligger bakom)?
-4. Vad behöver vi ändra?
+Byggd som en **agentisk loop** enligt grundplanen: kontrakt, fasta steg i kod, kontroller i kod
+som avgör när ett steg är klart, tillstånd i filer och SQLite, en separat granskare och en
+eval-svit innan något når en kund, kostnadstak, schemalagda körningar och en nattlig lärdomsfil.
 
-v1 är ett **self loop-experiment**: varje steg körs i en loop som en kontrollfil
-(`check.py`) godkänner, med budgettak.
-
-## Så funkar loopen
-
-```
-för varje steg (questions → observe → extract → analyze → report):
-    kör check.py för steget
-    om inte klart: kör steget, med check-meddelandet som feedback
-    max 3 varv per steg, hårt budgettak (8 USD) över alla steg
-    allt loggas i SQLite (loop_log, cost_ledger)
-```
-
-Viktiga principer:
-
-- **Kontrollen är kod, inte en modell.** `check.py` avgör när ett steg är klart
-  (t.ex. "exakt 50 frågor, minst 5 per intention, inga butiksnamn i frågorna").
-- **Rätt modell till rätt jobb.**
-  - Planering och granskning (frågor, slutsatser i rapporten): `gpt-6.1-sol`
-  - Den mätta "konsument-AI:n": `gpt-6-luna` med webbsök, plats Sverige (`gpt-6.1-terra` när kontots gräns tillåter)
-  - Smal extraktion och klassning (vår "Haiku"): `gpt-6-luna`
-- **Den dyra delen är vanlig kod**, inte en agent. Den ska vara förutsägbar.
-- **Återupptagbart.** Avbryt när som helst; färdiga svar körs aldrig om.
-- **Brus.** Varje fråga ställs 3 gånger. Vi mäter andel av svaren, inte placering.
-
-## Gratis audit för en butik (säljöppnaren)
-
-Ett kommando: butik + 3 konkurrenter in, en färdig svensk rapport ut.
+## Snabbstart
 
 ```bash
-python audit.py --store Sportgymbutiken --domain sportgymbutiken.se \
-    --competitor Gymgrossisten=gymgrossisten.com \
-    --competitor Proteinbolaget=proteinbolaget.se \
-    --competitor Tillskottsbolaget=tillskottsbolaget.se
+pip install -r requirements.txt
+cp .env.example .env                       # OPENAI_API_KEY=...
+
+# 1) En delad panel för branschen (frågor + AI-svar, körs en gång, ~4,5 USD för 60 frågor x 2)
+python geo.py panel --id kosttillskott --vertical "kosttillskott och sportnäring" \
+  --categories "proteinpulver,kreatin,kolhydrater och sportdryck,pwo och energi,aminosyror,vitaminer och mineraler,omega-3,gainer och måltidsersättning,proteinbars och snacks" \
+  --questions 60 --runs 2 --blocklist "Gymgrossisten,Proteinbolaget,Bodystore"
+
+# 2) Gratis-audits för många butiker på panelen (~0,10–0,20 USD per butik)
+python geo.py batch examples/leads.csv --panel kosttillskott --workers 3 --total-cap 30
+
+# 3) En enskild audit (skräddarsydd panel utifrån butikens sortiment, ~1,20 USD)
+python geo.py audit --store Sportgymbutiken --domain sportgymbutiken.se \
+  [--competitor Gymgrossisten=gymgrossisten.com --competitor ... --competitor ...]
+
+python geo.py status      # alla audits: status, synlighet, kostnad
+python geo.py evals       # eval-sviten, kör vid varje ändring av prompt eller modell
+python geo.py nightly     # läser loggarna och skriver projects/audit/lessons.md
+python geo.py monitor --panel kosttillskott   # ny våg med samma frågor + trend per butik
 ```
 
-Steg (samma self loop: kör, kontrollera, max 3 varv, budgettak):
+`leads.csv`: kolumnerna `store,domain` och valfritt `competitors` (`Namn=domän;Namn=domän;Namn=domän`).
+Utan konkurrenter väljs de 3 butiker AI:n nämner oftast i butikens kategorier.
 
-1. **assortment**: AI med webbsök begränsad till butikens domän läser av sortimentet.
-2. **questions**: planeringsmodellen skriver 30 köpfrågor utifrån sortimentet (minst 70 % köpnära, inga butiksnamn).
-3. **observe**: varje fråga ställs till AI:n med webbsök (`--runs` för fler körningar).
-4. **extract**: arbetarmodellen plockar ut butiker, produkter, priser.
-5. **gaps**: de 3 köpnära frågorna där butiken saknas men konkurrenter syns. AI:n letar upp
-   butikens egen motsvarande produktsida, och planeringsmodellen skriver varför + åtgärder.
-6. **report**: `reports/audit-<butik>.html`.
+## Struktur
 
-Kostnad: ca 1,10 USD per audit med 30 frågor (tak 1,20 USD, `--budget`). Avbryt och kör
-samma kommando igen för att fortsätta. Data per audit i `data/audits/<butik>/audit.db`.
-
-## Kör hela marknadsstudien (v1)
-
-```bash
-cp .env.example .env          # lägg in OPENAI_API_KEY
-pip install requests
-python loop.py                # alla steg
-python loop.py --status       # kostnad per steg/modell och status
-python check.py               # bara kontrollerna
+```
+loop/                     # motorn, samma i alla projekt
+  runner.py               # kontrollera -> kör -> kontrollera, max varv, granskare kan skicka tillbaka, progress.json
+  budget.py               # priser, modell per roll, kostnadstak
+  llm.py                  # OpenAI Responses API + kostnadsbok
+  store.py                # SQLite: append-only händelselogg, kostnadsbok, nyckel/värde
+projects/audit/           # projektet: gratis-audit
+  task.md                 # kontraktet: indata, utdata, definition av klart
+  schema.json             # audit.json:s form (valideras i check)
+  checks.py               # kontrollerna i kod (citat ordagrant, inga påhittade priser, procent stämmer)
+  rubric.md               # granskarens checklista
+  reviewer.py             # separat granskare (annan modell än skribenten)
+  evals/                  # kända fall: kontroller, extraktion, granskare + results.jsonl
+  lessons.md              # regler som stegen läser, skrivs av nightly
+  panel.py                # frågor -> AI-svar med webbsök -> extraktion (delas av alla audits)
+  audit.py                # sortiment -> konkurrenter -> poäng -> luckor -> granskning -> rapport
+  report.py               # HTML-rapport med AI-svaren ordagrant och citaten markerade
+  batch.py, monitor.py, nightly.py
+data/panels/<id>/         # panel.db, panel.json, progress.json
+data/audits/<butik>--<panel>/   # audit.db, audit.json, report.html, progress.json
+data/batches/             # sammanställning per batch (CSV)
+scripts/cron.example      # schema för nightly och veckobevakning
 ```
 
-Ändra butiker, kategorier, modeller, priser och budget i `engine/config.py`.
+## Modeller (loop/budget.py)
 
-## Data (data/geo.db)
+| Roll | Modell | Används till |
+|---|---|---|
+| observer | gpt-6-luna + webbsök | den mätta "konsument-AI:n" |
+| worker | gpt-6-luna | extraktion, sortiment, uppslag av butikens egen sida |
+| planner | gpt-6.1-sol | frågor, luckor, sammanfattning, lärdomar |
+| reviewer | gpt-6.2-sol | separat granskning mot rubric.md |
 
-| Tabell | Innehåll |
-|---|---|
-| questions | köpfrågor med intention, kategori, köpnärhet |
-| answers | varje AI-svar, rått JSON, antal sökningar, kostnad |
-| citations | länkar AI:n citerar i svaret (domän, position) |
-| sources | alla sidor webbsöket läste, även ociterade |
-| mentions | märken/butiker (med ordning och om de rekommenderas) och produkter med pris |
-| store_hits | per svar och butik: nämnd, som butik, som märke, citerad, rang |
-| domain_types | källdomäner klassade (prisjämförelse, återförsäljare, forum ...) |
-| cost_ledger | varje API-anrop med tokens, sökningar och kostnad |
-| loop_log | loopens varv och kontrollresultat |
+## När är en audit klar?
 
-## Lägga till Perplexity (v2)
+Se `projects/audit/task.md`. Kort: 3 konkurrenter med poäng, 3 luckor där varje citat finns
+ordagrant i ett sparat AI-svar och inga priser är påhittade, granskaren godkänner, och
+`audit.json` validerar mot `schema.json`. Annars: `needs_human`, och inget skickas till kunden.
 
-Lägg en motor i `ENGINES` i `engine/config.py` och en `_ask`-variant i
-`engine/step2_observe.py` som anropar Perplexitys API och fyller samma tabeller.
-Resten av kedjan är motor-oberoende.
+## v1
 
-Se `NOTES.md` för vad körningen kostade och vad vi lärde oss.
+`loop.py`, `check.py` och `engine/` är den första marknadsstudien (150 svar, 10 butiker).
+Se `NOTES.md`.

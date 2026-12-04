@@ -81,3 +81,28 @@ Lärdomar:
 - 1 körning per fråga räcker för en säljöppnare (riktningen är tydlig), men inte för att mäta effekt
   av åtgärder. Bevakningen bör köra 2–3 gånger per fråga.
 - Webbsöket är nästan hela kostnaden (~0,01 USD per sökning). Vill vi under 1 USD: 26 frågor.
+
+# v2: agentisk loop, delad panel och batch, 2026-12-04
+
+Panel `kosttillskott`: 60 frågor × 2 körningar = 120 svar, 9 kategorier. 4,43 USD
+(webbsöket är ~99 %: 0,036 USD per svar med i snitt ~3,4 sökningar).
+
+Batch med 4 butiker på panelen, automatiska konkurrenter (Proteinbolaget, Gymgrossisten, Kronans Apotek):
+
+| Butik | Synlighet | Kostnad | Varv |
+|---|---:|---:|---|
+| Sportgymbutiken | 0,8 % | 0,08 USD | godkänd direkt |
+| Bodystore | 5,0 % | 0,10 USD | godkänd direkt (efter promptfix) |
+| Tillskottsbolaget | 4,2 % | 0,11 USD | godkänd direkt |
+| Svenskt Kosttillskott | 5,0 % | 0,20 USD | granskaren skickade tillbaka en gång |
+
+100 butiker ≈ 4,4 USD panel + 100 × ~0,12 USD ≈ 16 USD.
+
+Lärdomar från bygget:
+- Granskaren fångade verkliga fel: "AI:n rekommenderade Gymgrossisten" när AI:n rekommenderade en
+  produkt och bara länkade till butiken, och "valde bort er" när butiken bara inte nämndes.
+  Skribentens instruktion har nu den distinktionen.
+- Priskontrollen i kod stoppade påhittade priser, men också frågans egen budget ("under 350 kr").
+  Frågans belopp räknas nu som tillåtna.
+- Eval-sviten hittade en matchningsbugg (`musclehouse.se` ≠ `Musclehouse`) och ett "bra" testfall
+  som faktiskt hade ett felaktigt påstående. Godkänt-gränsen är nu konkret ≥ 4, sant ≥ 4, säljande ≥ 3.

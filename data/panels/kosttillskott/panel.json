@@ -1,0 +1,61 @@
+{
+ "id": "kosttillskott",
+ "vertical": "kosttillskott och sportnäring",
+ "categories": [
+  {
+   "name": "proteinpulver",
+   "products": []
+  },
+  {
+   "name": "kreatin",
+   "products": []
+  },
+  {
+   "name": "kolhydrater och sportdryck",
+   "products": []
+  },
+  {
+   "name": "pwo och energi",
+   "products": []
+  },
+  {
+   "name": "aminosyror",
+   "products": []
+  },
+  {
+   "name": "vitaminer och mineraler",
+   "products": []
+  },
+  {
+   "name": "omega-3",
+   "products": []
+  },
+  {
+   "name": "gainer och måltidsersättning",
+   "products": []
+  },
+  {
+   "name": "proteinbars och snacks",
+   "products": []
+  }
+ ],
+ "n_questions": 60,
+ "runs": 2,
+ "blocklist": [
+  "Gymgrossisten",
+  "Proteinbolaget",
+  "Svenskt Kosttillskott",
+  "Tillskottsbolaget",
+  "Bodystore",
+  "Sportgymbutiken",
+  "Bulk",
+  "Myprotein",
+  "Apotea",
+  "Apohem",
+  "MM Sports",
+  "Star Nutrition",
+  "GAAM",
+  "Gymbutiken"
+ ],
+ "cap": 5.0
+}
