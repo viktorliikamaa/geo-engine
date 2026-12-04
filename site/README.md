@@ -1,5 +1,9 @@
 # Landningssida: gratis AI-synlighetskoll
 
+Varumärke (förslag, ej beslutat): **Kenning**, "AI search studio". Palett: ink #0E1A16, paper #F4F1EA,
+fjord #1F4D45, signal #FF5A1F. Typsnitt: Inter Tight, Instrument Serif (kursiv betoning), Inter, JetBrains Mono.
+Brandbeslut står i kommentaren överst i `<style>`.
+
 Konverteringssida vars huvudmål är att beställa gratiskollen (butikens adress, e-post,
 upp till 3 konkurrenter). Visar prisstegen enligt erbjudande v1 (Growth dolt tills vidare).
 
@@ -17,7 +21,7 @@ python site/server.py        # http://127.0.0.1:8000
 
 ## Före lansering
 
-- Bestäm namn och domän, byt `Arbetsnamn` och `hej@arbetsnamn.se`.
+- Bestäm namn och köp domän. Byt `brand`/`contact` i `SITE`, `<title>`, meta och FAQ-svaret "Vad betyder Kenning?" om namnet ändras.
 - Kontrollera att leveranslöftet "inom två arbetsdagar" går att hålla.
 - Exemplet är anonymiserat (butiken och konkurrenterna i staplarna). AI-svaret visas
   ordagrant och nämner Gymgrossisten och Styrkezonen som källor.
